@@ -25,12 +25,24 @@ Improve your SEO positioning.
 The meta tag is used to specify the important keyword related to the HTML document.    
 used for **viewport**, **SEO**, **charset**.  
     > responsive design: 1, meta tag; 2, css media query.
-1. What is iframe and how it works
-1. SEO
-1. What is Character Encoding
-1. Semantic html 
-1. What’s new in HTML5
-1. Canvas vs SVG
+1. What is iframe and how it works    
+An iframe is used to display a web page within a web page.    
+`<iframe src="demo_iframe.htm" height="200" width="300"></iframe>`
+1. SEO   
+SEO stands for Search Engine Optimization, which is the practice of increasing the quantity and quality of traffic to your website through organic search engine results.    
+全称是搜索引擎优化，通俗点说就是1、让更多的用户通过搜索引擎搜到你的网站2、让更多的用户喜欢你的网站(从而增加粘性与转化率)
+1. What is Character Encoding   
+A character encoding tells the computer how to interpret raw zeroes and ones into real characters. It usually does this by pairing numbers with characters. Words and sentences in text are created from characters and these characters are grouped into a character set. UTF-8， ASCII， unicode.
+1. What’s new in HTML5    
+ `<section>` defines sections of pages.
+`<header>` defines the header of a page.
+`<footer>` defines the footer of a page.
+`<nav>` defines the navigation on a page.
+`<article>` defines the article or primary content on a page.
+`<aside>` defines extra content like a sidebar on a page.
+`<figure>` defines images that annotate an article.    
+1. Canvas vs SVG   
+
 1. Cookie vs SessionStorage vs LocalStorage
 1. What does a DOCTYPE do
 1. Can a web page contain multiple <header> /<footer> elements?
