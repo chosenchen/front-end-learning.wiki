@@ -47,7 +47,7 @@ Doctype stands for Document Type Declaration. It informs the web browser about t
 You can use multiple `<header>` and `<footer>` in only one page, since it's semantically right: the page (`<body>`) itself should contain only one of each at direct child, but you can use other ones in specific containers as `<article>` which can have semantical `<header>` and `<footer>` attached (direct child) of them    
 1. Why is it generally a good idea to position CSS `<link>`s between `<head></head>` and JS `<script>`s just before `</body>`?   
 HTML is loaded line by line. if it was to be added at the top, it would make the page rendering slow and thus it would take more time for page load. Moreover since the DOM won't be rendered fully, JS won't be able to manipulate the elements. CSS files are linked in the head because they get applied regardless of DOM already rendered or not.
-if it is linked at the end, then the page will “flicker”: it will show plain HMTL content and then readjust it, which is not considered good user experience. 
+if it is linked at the end, then the page will “flicker”: it will show plain HTML content and then readjust it, which is not considered good user experience. 
 1. [What are `defer` and `async` attributes on a <script> tag](https://bitsofco.de/async-vs-defer/)   
 The async attribute is used to indicate to the browser that the script file can be executed asynchronously. The HTML parser does not need to pause at the point it reaches the script tag to fetch and execute, the execution can happen whenever the script becomes ready after being fetched in parallel with the document parsing.   
 The defer attribute tells the browser to only execute the script file once the HTML document has been fully parsed.
