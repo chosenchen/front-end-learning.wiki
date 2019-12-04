@@ -70,9 +70,9 @@ The defer attribute tells the browser to only execute the script file once the H
 The DOM is an interface to an HTML document. It is used by browsers as a first step towards determining what to render in the viewport, and by Javascript programs to modify the content, structure, or styling of the page.   
 1. XHTML vs HTML5   
 XHTML is hybrid between HTML and XML, whereas HTML5 is a version of HTML. XHTML and HTML are two different ways of representing markup. ... XHTML has some restrictions about what tags can be nested inside each other. XHTML is stricter version of HTML; HTML5 is an upgrade of HTML.       
-1. Where should we put <link> and <script> and why    
-It is a best practice to put JavaScript <script> tags just before the closing </body> tag.   
-he HTML <link> tag is used for defining a link to an external resource. It is placed in in the <head> section of the HTML document.    
+1. Where should we put `<link>` and `<script>` and why?     
+It is a best practice to put JavaScript `<script>` tags just before the closing `</body>` tag.   
+he HTML `<link>` tag is used for defining a link to an external resource. It is placed in in the `<head>` section of the HTML document.    
 1. 508 policy / accessibility / aria    
 508 requires that all electronic and information technology that is developed by or purchased by the Federal Agencies be accessible by people with disabilities.   
 Accessible Rich Internet Applications (ARIA) is a set of attributes that define ways to make web content and web applications (especially those developed with JavaScript) more accessible to people with disabilities. It supplements HTML so that interactions and widgets commonly used in applications can be passed to assistive technologies when there is not otherwise a mechanism.   
