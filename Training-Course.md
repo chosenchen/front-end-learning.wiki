@@ -43,7 +43,23 @@ A character encoding tells the computer how to interpret raw zeroes and ones int
 `<figure>` defines images that annotate an article.    
 1. Canvas vs SVG   
 ![compare](images/compare.png)
-1. Cookie vs SessionStorage vs LocalStorage
+1. Cookie vs SessionStorage vs LocalStorage   
+LocalStorage
+
+Stores data with no expiration date, and gets cleared only through JavaScript, or clearing the Browser cache / Locally Stored Data
+Storage limit is the maximum amongst the three
+SessionStorage
+
+The sessionStorage object stores data only for a session, meaning that the data is stored until the browser (or tab) is closed.
+Data is never transferred to the server.
+Storage limit is larger than a cookie (at least 5MB).
+Cookie
+
+Stores data that has to be sent back to the server with subsequent requests. Its expiration varies based on the type and the expiration duration can be set from either server-side or client-side (normally from server-side).
+Cookies are primarily for server-side reading (can also be read on client-side), localStorage and sessionStorage can only be read on client-side.
+Size must be less than 4KB.
+Cookies can be made secure by setting the httpOnly flag as true for that cookie. This prevents client-side access to that cookie
+
 1. What does a DOCTYPE do
 1. Can a web page contain multiple <header> /<footer> elements?
 1. Why is it generally a good idea to position CSS <link>s between <head></head> and JS <script>s just before </body>?
