@@ -1,3 +1,5 @@
+1. BEM (Block-Element- Modifier)     
+   
 1. Explain the three main ways to apply CSS styles to a web page    
   external part `<link>`  donn't need to write everything together.   
   style tag   `<style>`  seconde priority.   
