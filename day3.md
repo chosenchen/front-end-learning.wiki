@@ -9,8 +9,7 @@
 universal selector(everything)   
 classname,   with property   
 1. SASS(SCSS)/LESS
-1. CSS box model/ box-sizing
-
+1. CSS box model/ box-sizing   
 1. CSS Flexbox
 1. CSS Grid
 1. CSS resetting
