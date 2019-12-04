@@ -1,1 +1,1 @@
-# [training course](https://github.com/chosenchen/front-end-learning/wiki/Training-Course)
+##  [training course](https://github.com/chosenchen/front-end-learning/wiki/Training-Course)
