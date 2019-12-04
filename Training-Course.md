@@ -56,10 +56,16 @@ Stores data that has to be sent back to the server with subsequent requests. Its
 Cookies are primarily for server-side reading (can also be read on client-side), localStorage and sessionStorage can only be read on client-side.    
 Size must be less than 4KB.    
 Cookies can be made secure by setting the httpOnly flag as true for that cookie. This prevents client-side access to that cookie    
-1. What does a DOCTYPE do
-1. Can a web page contain multiple <header> /<footer> elements?
-1. Why is it generally a good idea to position CSS <link>s between <head></head> and JS <script>s just before </body>?
-1. What are `defer` and `async` attributes on a <script> tag
+1. What does a DOCTYPE do  
+Doctype stands for Document Type Declaration. It informs the web browser about the type and version of HTML used in building the web document. This helps the browser to handle and load it properly.    
+1. Can a web page contain multiple <header> /<footer> elements?      
+You can use multiple <header> and <footer> in only one page, since it's semantically right: the page (<body>) itself should contain only one of each at direct child, but you can use other ones in specific containers as <article> which can have semantical <header> and <footer> attached (direct child) of them    
+1. Why is it generally a good idea to position CSS <link>s between <head></head> and JS <script>s just before </body>?   
+HTML is loaded line by line. if it was to be added at the top, it would make the page rendering slow and thus it would take more time for page load. Moreover since the DOM won't be rendered fully, JS won't be able to manipulate the elements. CSS files are linked in the head because they get applied regardless of DOM already rendered or not.
+if it is linked at the end, then the page will “flicker”: it will show plain HMTL content and then readjust it, which is not considered good user experience. 
+1. [What are `defer` and `async` attributes on a <script> tag](https://bitsofco.de/async-vs-defer/)   
+The async attribute is used to indicate to the browser that the script file can be executed asynchronously. The HTML parser does not need to pause at the point it reaches the script tag to fetch and execute, the execution can happen whenever the script becomes ready after being fetched in parallel with the document parsing.   
+The defer attribute tells the browser to only execute the script file once the HTML document has been fully parsed.
 1. What is DOM
 1. XHTML vs HTML5
 1. Where should we put <link> and <script> and why
