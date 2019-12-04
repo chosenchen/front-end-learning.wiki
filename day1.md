@@ -1,4 +1,6 @@
 ## questions
+1. What is HTTP protocol and how it works?    
+ HTTP is the underlying protocol used by the World Wide Web and this protocol defines how messages are formatted and transmitted, and what actions Web servers and browsers should take in response to various commands.     
 1. What happens when you type an URL in the browser and press enter?     
 The browser checks the cache for a DNS record to find the corresponding IP address of maps.google.com.     
 First, it checks the browser cache. The browser maintains a repository of DNS records for a fixed duration for websites you have previously visited. So, it is the first place to run a DNS query.   
