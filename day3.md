@@ -9,7 +9,7 @@
 universal selector(everything)   
 classname,   with property   
 1. SASS(SCSS)/LESS   
-Sass is a CSS pre-processor.It reduces repetition of CSS and therefore saves time.   
+Sass is a CSS pre-processor.It reduces repetition of CSS saves time.   
 1. CSS box model/ box-sizing   
 1. CSS Flexbox
 1. CSS Grid
