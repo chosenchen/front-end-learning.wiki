@@ -19,6 +19,14 @@ Sass is a CSS pre-processor.It reduces repetition of CSS saves time.
 1. Describe pseudo-elements and discuss what they are used for 
 1. Responsive image in HTML5
 1. **CSS position**     
+  
+1. CSS Z-index     
+layer z-index:1 layer set on the top.       
+1. Display:none vs visibility: hidden
+
+1. What kind of grid system did u use before
+1. coding a website to be responsive vs using a mobile-first strategy
+1. How could you center the items  
 `.form-container{`   
     `position: fixed;`      
     `width:100%;`   
@@ -29,11 +37,4 @@ Sass is a CSS pre-processor.It reduces repetition of CSS saves time.
 `}`    
 margin：auto; only for horizontally centered.    
 flexbox: justify-content: center; align items: center;    
-text-aligh: inline   
-1. CSS Z-index     
-layer z-index:1 layer set on the top.       
-1. Display:none vs visibility: hidden
-
-1. What kind of grid system did u use before
-1. coding a website to be responsive vs using a mobile-first strategy
-1. How could you center the items
+text-aligh: inline    
