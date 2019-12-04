@@ -17,19 +17,19 @@ classname,   with property
 1. How would you approach fixing browser-specific styling issues
 1. Describe pseudo-elements and discuss what they are used for 
 1. Responsive image in HTML5
-1. **CSS position**
-`.form-container{`
-    `position: fixed;`
-    `width:100%;`
-    `max-width: 50rem;`
-    `top:50%;`
-    `left:50%;`
-    `transform: translate(-50%, -50%);`
-`}`
-margin：auto; only for horizontally centered.
-flexbox: justify-content: center; align items: center;
+1. **CSS position**     
+`.form-container{`   
+    `position: fixed;`      
+    `width:100%;`   
+    `max-width: 50rem;`   
+    `top:50%;`   
+    `left:50%;`   
+    `transform: translate(-50%, -50%);`   
+`}`    
+margin：auto; only for horizontally centered.    
+flexbox: justify-content: center; align items: center;    
 text-aligh: inline   
-1. CSS Z-index
+1. CSS Z-index     
 layer z-index:1 layer set on the top.       
 1. Display:none vs visibility: hidden
 
