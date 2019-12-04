@@ -1,1 +1,1 @@
-day1/ day2
+[Day01](https://github.com/chosenchen/front-end-learning/wiki/day1)
