@@ -1,13 +1,12 @@
 1. BEM (Block-Element- Modifier)     
-   
 1. Explain the three main ways to apply CSS styles to a web page    
   external part `<link>`  donn't need to write everything together.   
   style tag   `<style>`  seconde priority.   
   inline `<div style="">`   first priority, hard to debug   
    override        
-1. What is CSS selector? Name some.    
-universal selector(everything)   
-classname,   with property   
+1. What is CSS selector? Name some.   
+  In CSS, selectors are patterns used to select the element(s) you want to style.   with property.     
+ `*` universal selector(everything)  classname, tagname.      
 1. SASS(SCSS)/LESS   
 Sass is a CSS pre-processor.It reduces repetition of CSS saves time.   
 1. CSS box model/ box-sizing   
