@@ -42,7 +42,7 @@ A character encoding tells the computer how to interpret raw zeroes and ones int
 `<aside>` defines extra content like a sidebar on a page.
 `<figure>` defines images that annotate an article.    
 1. Canvas vs SVG   
-
+![compare](images/compare.png)
 1. Cookie vs SessionStorage vs LocalStorage
 1. What does a DOCTYPE do
 1. Can a web page contain multiple <header> /<footer> elements?
