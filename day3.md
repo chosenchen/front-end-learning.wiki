@@ -1,7 +1,8 @@
 1. Explain the three main ways to apply CSS styles to a web page    
-  external part <link>  donn't need to write everything together.
-  style tag   <style>
-  inline <div style="">   first priority, hard to debug
+  * external part <link>  donn't need to write everything together.
+  * style tag   <style>  seconde priority.
+  * inline <div style="">   first priority, hard to debug
+   override
 1. What is CSS selector? Name some.
 1. SASS(SCSS)/LESS
 1. CSS box model/ box-sizing
