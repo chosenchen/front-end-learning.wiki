@@ -1,7 +1,13 @@
 ## questions
-SVN and TFS: centralized version controll system.  
-GIT: distributed version controll; coordinated work between multiple developers; who made what changes and when; revert back at any time. local and remote repos.   
-
+1. SVN and TFS: centralized version controll system.  
+1. GIT: distributed version controll; coordinated work between multiple developers; who made what changes and when; revert back at any time. local and remote repos.   
+1. HTTP method  
+GET is used to request data from a specified resource.  
+POST is used to send data to a server to create/update a resource.    
+PUT is used to send data to a server to create/update a resource.  
+HEAD is almost identical to GET, but without the response body.   
+The DELETE method deletes the specified resource.   
+The OPTIONS method describes the communication options for the target resource.   
 1. What is HTTP protocol and how it works?    
  HTTP is the underlying protocol used by the World Wide Web and this protocol defines how messages are formatted and transmitted, and what actions Web servers and browsers should take in response to various commands.    
 1. git and gitHub        
