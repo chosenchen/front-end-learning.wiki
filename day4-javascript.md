@@ -10,8 +10,8 @@ Promise.prototype.then(onFulfilled, onRejected)
 1. What is coercion in JavaScript  
 Type coercion is the process of converting value from one type to another (such as string to number, object to boolean, and so on).   
 1. What is Scope in JavaScript  
-Local scope： Variables declared within a JavaScript function, become LOCAL to the function.
-Global scope： A variable declared outside a function, becomes GLOBAL.
+Local scope (function)： Variables declared within a JavaScript function, become LOCAL to the function.
+Global scope (block)： A variable declared outside a function, becomes GLOBAL.
 1. Explain equality in JavaScript     
 The equality operator converts the operands if they are not of the same type, then applies strict comparison.  strict equality compares not only value but also type.
 1. Null / Undefined in JavaScript   
@@ -21,7 +21,8 @@ undefined: variables has not been declared
 The statement “use strict”; instructs the browser to use the Strict mode, which is a reduced and safer feature set of JavaScript.   The purpose of "use strict" is to indicate that the code should be executed in "strict mode".With strict mode, you can not, for example, use undeclared variables.
 1. What is a Polyfill  
 A polyfill is a piece of code (usually JavaScript on the Web) used to provide modern functionality on older browsers that do not natively support it.   
-1. Var / let / const
+1. Var / let / const  
+
 1. Explain event bubbling and how one may prevent it.    
 Event Bubbling is the event starts from the deepest element or target element to its parents, then all its ancestors which are on the way to bottom to top. At present, all the modern browsers have event bubbling as the default way of event flow. If you want to stop the event bubbling, this can be achieved by the use of the event.stopPropagation() method.      
 1. How to empty an array in JavaScript    
