@@ -23,12 +23,29 @@ It is a 2-dimensional system, meaning it can handle both columns and rows, unlik
   `grid-template-columns: 1fr 1fr 1fr;`
 `}  `     
 [guide to grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
-1. CSS resetting
+1. CSS resetting   
+it is hard to remember every layout default styles. Using a CSS Reset, CSS authors can force every browser to have all its styles reset to null, thus avoiding cross-browser differences as much as possible. 
+`/* CSS Reset */`
+`#element { margin:0; padding:0; font-size:100%; line-height:1; }`
+`/* #element rules: */`
+`#element { margin:5px 0 10px; font-size:13px; line-height:1.5; }`
 1. What is a Grid System in CSS?
 1. How would you approach fixing browser-specific styling issues?   
 meta tag and media query.   
-1. Describe pseudo-elements and discuss what they are used for 
-1. Responsive image in HTML5
+1. Describe pseudo-elements and discuss what they are used for   
+A CSS pseudo-element is used to style specified parts of an element.   
+For example, it can be used to:   
+Style the first letter, or line, of an element    
+Insert content before, or after, the content of an element    
+1. Responsive image in HTML5  
+`img {`
+  `width: 100%;`
+  `height: auto;`
+`}`
+`img {`
+  `max-width: 100%;`
+  `height: auto;`
+`}`
 1. **CSS position**     
 **static(default)**: normal flow; not affected by the top, bottom, left, and right properties.     
 **relative**: an element with `position: relative;` is positioned relative to its normal position. Setting the top, right, bottom, and left properties of a relatively-positioned element will cause it to be adjusted away from its normal position.  (move)  
