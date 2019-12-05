@@ -8,15 +8,17 @@
   In CSS, selectors are patterns used to select the element(s) you want to style.   with property.     
  `*` universal selector(everything)  classname, tagname.      
 1. SASS(SCSS)/LESS   
-Sass is a CSS pre-processor.It reduces repetition of CSS saves time.   
+Sass is a CSS pre-processor.It reduces repetition of CSS and saves time.   
 1. CSS box model/ box-sizing
 box model consist of element, padding, border.     
-box-sizing property:defines how the width and height of an element are calculated: should they include padding and borders, or not. If you set box-sizing: border-box; on an element padding and border are included in the width and height.    
+box-sizing property:defines how the width and height of an element are calculated: should they include padding and borders, or not. If you set box-sizing: border-box; on an element padding and border are included in the width and height.    content-box, not include.
 1. CSS Flexbox
+
 1. CSS Grid
 1. CSS resetting
 1. What is a Grid System in CSS?
 1. How would you approach fixing browser-specific styling issues
+meta tag and media query.   
 1. Describe pseudo-elements and discuss what they are used for 
 1. Responsive image in HTML5
 1. **CSS position**     
@@ -36,6 +38,6 @@ layer z-index:1 layer set on the top.
     `left:50%;`   
     `transform: translate(-50%, -50%);`   
 `}`    
-margin：auto; only for horizontally centered.    
-flexbox: justify-content: center; align items: center;    
-text-aligh: inline    
+`margin：auto;` only for horizontally centered.    
+`flexbox: justify-content: center; align items: center;`     
+`text-aligh: center `        
