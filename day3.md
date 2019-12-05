@@ -17,14 +17,20 @@ box-sizing property:defines how the width and height of an element are calculate
 1. CSS Grid
 1. CSS resetting
 1. What is a Grid System in CSS?
-1. How would you approach fixing browser-specific styling issues
+1. How would you approach fixing browser-specific styling issues?   
 meta tag and media query.   
 1. Describe pseudo-elements and discuss what they are used for 
 1. Responsive image in HTML5
 1. **CSS position**     
+**static(default)**: normal flow; not affected by the top, bottom, left, and right properties.     
+**relative**: an element with `position: relative;` is positioned relative to its normal position. Setting the top, right, bottom, and left properties of a relatively-positioned element will cause it to be adjusted away from its normal position.  (move)  
+**fixed**: an element with `position: fixed;` is positioned relative to the viewport, which means it always stays in the same place even if the page is scrolled.The top, right, bottom, and left properties are used to position the element.    
+**absolute**: An element with position: absolute; is positioned relative to the nearest **positioned ancestor**.(must positioned except static).  
+**sticky**: An element with `position: sticky;` is positioned based on the user's scroll position.  toggles between relative and fixed. (`position: sticky; top:0;` )     
+Elements are then positioned using the top, bottom, left, and right properties. However, these properties will not work unless the position property is set first. 
  
-1. CSS Z-index     
-layer z-index:1 layer set on the top.       
+1. CSS Z-index   
+z-index property specifies the stack/layer order of an element. default is 0. z-index:1 layer set on the top.       
 1. Display:none vs visibility: hidden
 
 1. What kind of grid system did u use before
