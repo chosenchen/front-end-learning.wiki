@@ -56,10 +56,14 @@ Elements are then positioned using the top, bottom, left, and right properties. 
  
 1. CSS Z-index   
 z-index property specifies the stack/layer order of an element. default is 0. z-index:1 layer set on the top.       
-1. Display:none vs visibility: hidden
+1. Display:none vs visibility: hidden    
+display property to none. hides an element, the page will be displayed as if the element is not there.    
+visibility:hidden; also hides an element. However, the element will still take up the same space as before. The element will be hidden, but still affect the layout.    
 
 1. What kind of grid system did u use before
 1. coding a website to be responsive vs using a mobile-first strategy
+website responsive: add @media screen and (max-width: 800px)  
+mobile-first strategy: add  @media screen and (min-width: 800px)
 1. How could you center the items  
 `.form-container{`   
     `position: fixed;`      
