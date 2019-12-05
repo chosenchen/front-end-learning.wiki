@@ -19,11 +19,18 @@ Event Bubbling is the event starts from the deepest element or target element to
 `A = [1,2,3,4];`  
 `A = []; A.length = 0 A.splice(0,A.length)`   
 1. How to check if an object is an array
-1. How would you use a closure to create a private counter
+1. How would you use a closure to create a private counter  
+A JavaScript closure is when an inner function has access to its outer enclosing function's variables and properties.    
+You can create a function within an outer function (a closure) that allows you to update a private variable but the variable wouldn't be accessible from outside the function without the use of a helper function.   
+[3 common JavaScript closure questions](https://coderbyte.com/algorithm/3-common-javascript-closure-questions)   
 1. Add(5)(10)(8) // return 23
 1. Callback function example      
       > A callback function is a function which is: accessible by another function, and  is invoked after the first function if that first function completes       
-1. How to iterating over object properties and array items?
+1. How to iterating over object properties and array items?     
+for...in  
+Array.prototype.forEach()            
+Array.prototype.map(callback, [thisValue]): Each output array element is the result of applying callback to an input element.    
+Array.prototype.filter(callback, [thisValue]): The output array contains only those input elements for which callback returns true.     
 1. Why we need to avoid touching global scope and how to avoid it.
 1. DOM event DOMContentLoaded
 1. Deep Copy in js
