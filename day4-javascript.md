@@ -22,7 +22,7 @@ Event Bubbling is the event starts from the deepest element or target element to
 1. How would you use a closure to create a private counter
 1. Add(5)(10)(8) // return 23
 1. Callback function example      
-> A callback function is a function which is: accessible by another function, and  is invoked after the first function if that first function completes       
+      > A callback function is a function which is: accessible by another function, and  is invoked after the first function if that first function completes       
 1. How to iterating over object properties and array items?
 1. Why we need to avoid touching global scope and how to avoid it.
 1. DOM event DOMContentLoaded
