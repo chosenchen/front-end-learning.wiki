@@ -18,6 +18,10 @@ parent: display; flex-direction; flex-wrap; justify-content; align-items;
 children: order; flex-grow(ratio/proportion);flex-shrink; flex-basis(width)    
 [guide to flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)     
 1. CSS Grid  
+It is a 2-dimensional system, meaning it can handle both columns and rows, unlike flexbox which is largely a 1-dimensional system.   
+`.container {`
+  `grid-template-columns: 1fr 1fr 1fr;`
+`}  `     
 [guide to grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
 1. CSS resetting
 1. What is a Grid System in CSS?
