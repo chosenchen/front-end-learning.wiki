@@ -41,6 +41,9 @@ Array.prototype.forEach()
 Array.prototype.map(callback, [thisValue]): Each output array element is the result of applying callback to an input element.    
 Array.prototype.filter(callback, [thisValue]): The output array contains only those input elements for which callback returns true.     
 1. Why we need to avoid touching global scope and how to avoid it.
+It’s harder to read the code and reason about it when variables seem to appear.   
+Anyone can update a global variable from any point in the program at any time.  
+It’s probable that you'll encounter global variable name clashes.    
 1. DOM event DOMContentLoaded
 1. Deep Copy in js
 1. ES5 vs ES6
