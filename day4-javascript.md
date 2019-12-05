@@ -3,6 +3,10 @@
 *  CSS to specify the layout of web pages
 
 *  JavaScript to program the behavior of web pages
+
+* promise: A Promise is a proxy for a value not necessarily known when the promise is created. instead of immediately returning the final value, the asynchronous method returns a promise to supply the value at some point in the future.
+Promise.prototype.catch(onRejected)   
+Promise.prototype.then(onFulfilled, onRejected)   
 1. What is coercion in JavaScript  
 Type coercion is the process of converting value from one type to another (such as string to number, object to boolean, and so on).   
 1. What is Scope in JavaScript  
