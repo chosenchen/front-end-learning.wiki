@@ -57,4 +57,13 @@ It’s probable that you'll encounter global variable name clashes.
 1. Undefined vs not defined
 1. Rest operator vs spread operator
 1. What is currrying in js
+`function foo(){`
+    `var a = 5;`
+
+    `return function(){`
+        `console.log(a);`
+    `};`
+`}`
+
+`foo()();  // currrrying`
 1. What is high order function
