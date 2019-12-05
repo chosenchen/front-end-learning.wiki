@@ -1,3 +1,8 @@
+*  HTML to define the content of web pages
+
+*  CSS to specify the layout of web pages
+
+*  JavaScript to program the behavior of web pages
 1. What is coercion in JavaScript  
 Type coercion is the process of converting value from one type to another (such as string to number, object to boolean, and so on).   
 1. What is Scope in JavaScript  
