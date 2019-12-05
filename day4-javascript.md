@@ -8,6 +8,8 @@
 Promise.prototype.catch(onRejected)   
 Promise.prototype.then(onFulfilled, onRejected) .   
 ![js-datatype](images/jsdatatype.png)   
+if object, it's by reference.
+
 1. What is coercion in JavaScript  
 Type coercion is the process of converting value from one type to another (such as string to number, object to boolean, and so on).   
 1. What is Scope in JavaScript  
@@ -15,9 +17,10 @@ Local scope (function)： Variables declared within a JavaScript function, becom
 Global scope (block)： A variable declared outside a function, becomes GLOBAL.
 1. Explain equality in JavaScript     
 The equality operator converts the operands if they are not of the same type, then applies strict comparison.  strict equality compares not only value but also type.
-1. Null / Undefined in JavaScript   
-Null: has defined, but has "no value".
-undefined: variables has not been declared
+1. Null / Undefined / Not defined in JavaScript   
+**Null**: reserved keyword in javascript. Null essentially represents a non-existent or an empty value.   
+**undefined**: Whenever we declare a variable without assigning any value to it, javascript implicitly assigns its value as undefined. (出现了但没有赋值)   
+**Not defined**: A not defined is a variable which is not declared at a given point of time with declaration keyword like var, let or const. (在用之前没有declare)   
 1. What is strict mode in JavaScript    
 The statement “use strict”; instructs the browser to use the Strict mode, which is a reduced and safer feature set of JavaScript.   The purpose of "use strict" is to indicate that the code should be executed in "strict mode".With strict mode, you can not, for example, use undeclared variables.
 1. What is a Polyfill  
