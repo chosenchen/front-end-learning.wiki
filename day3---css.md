@@ -76,7 +76,15 @@ mobile-first strategy: add  @media screen and (min-width: 800px)
 `margin：auto;` only for horizontally centered.    
 `flexbox: justify-content: center; align items: center;`     
 `text-aligh: center ` 
-1. form, table, input
-1. input type="submit"  and input type="button"
-1. input name="x" and label for="x" 
-1. em, rem     
+1. form, table, input  
+form: submit all the data on the form.
+`table {`
+  `border: 1px solid black;`
+`}`
+1. input type="submit" | input type="button"  | <button></button>   
+will trigger submit event, button not.   
+button tag could contain something inside.   
+1. input name="x" and label for="x"    
+combine them together and trigger the same thing.
+1. em, rem   
+While em is relative to the font-size of its direct or nearest parent, rem is only relative to the html (root) font-size.      
