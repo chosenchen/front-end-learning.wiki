@@ -75,4 +75,8 @@ mobile-first strategy: add  @media screen and (min-width: 800px)
 `}`    
 `margin：auto;` only for horizontally centered.    
 `flexbox: justify-content: center; align items: center;`     
-`text-aligh: center `        
+`text-aligh: center ` 
+1. form, table, input
+1. input type="submit"  and input type="button"
+1. input name="x" and label for="x" 
+1. em, rem     
