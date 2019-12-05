@@ -10,10 +10,8 @@
 1. SASS(SCSS)/LESS   
 Sass is a CSS pre-processor.It reduces repetition of CSS saves time.   
 1. CSS box model/ box-sizing
-box model consist of element, padding, border.
- box-sizing:defines how the width and height of an element are calculated: should they include padding and borders, or not.   
-If you set box-sizing: border-box; on an element padding and border are included in the width and height.    
-
+box model consist of element, padding, border.     
+box-sizing property:defines how the width and height of an element are calculated: should they include padding and borders, or not. If you set box-sizing: border-box; on an element padding and border are included in the width and height.    
 1. CSS Flexbox
 1. CSS Grid
 1. CSS resetting
@@ -22,7 +20,7 @@ If you set box-sizing: border-box; on an element padding and border are included
 1. Describe pseudo-elements and discuss what they are used for 
 1. Responsive image in HTML5
 1. **CSS position**     
-  
+ 
 1. CSS Z-index     
 layer z-index:1 layer set on the top.       
 1. Display:none vs visibility: hidden
