@@ -14,7 +14,7 @@ The equality operator converts the operands if they are not of the same type, th
 Null: has defined, but has "no value".
 undefined: variables has not been declared
 1. What is strict mode in JavaScript    
-The statement “use strict”; instructs the browser to use the Strict mode, which is a reduced and safer feature set of JavaScript.   will report an error if you not declare a variable but use it.
+The statement “use strict”; instructs the browser to use the Strict mode, which is a reduced and safer feature set of JavaScript.   The purpose of "use strict" is to indicate that the code should be executed in "strict mode".With strict mode, you can not, for example, use undeclared variables.
 1. What is a Polyfill  
 A polyfill is a piece of code (usually JavaScript on the Web) used to provide modern functionality on older browsers that do not natively support it.   
 1. Var / let / const
