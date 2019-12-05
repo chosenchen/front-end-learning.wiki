@@ -1,0 +1,55 @@
+*  HTML to define the content of web pages
+
+*  CSS to specify the layout of web pages
+
+*  JavaScript to program the behavior of web pages
+
+* promise: A Promise is a proxy for a value not necessarily known when the promise is created. instead of immediately returning the final value, the asynchronous method returns a promise to supply the value at some point in the future.
+Promise.prototype.catch(onRejected)   
+Promise.prototype.then(onFulfilled, onRejected) .   
+![js-datatype](images/jsdatatype.png)   
+1. What is coercion in JavaScript  
+Type coercion is the process of converting value from one type to another (such as string to number, object to boolean, and so on).   
+1. What is Scope in JavaScript  
+Local scope (function)： Variables declared within a JavaScript function, become LOCAL to the function.
+Global scope (block)： A variable declared outside a function, becomes GLOBAL.
+1. Explain equality in JavaScript     
+The equality operator converts the operands if they are not of the same type, then applies strict comparison.  strict equality compares not only value but also type.
+1. Null / Undefined in JavaScript   
+Null: has defined, but has "no value".
+undefined: variables has not been declared
+1. What is strict mode in JavaScript    
+The statement “use strict”; instructs the browser to use the Strict mode, which is a reduced and safer feature set of JavaScript.   The purpose of "use strict" is to indicate that the code should be executed in "strict mode".With strict mode, you can not, for example, use undeclared variables.
+1. What is a Polyfill  
+A polyfill is a piece of code (usually JavaScript on the Web) used to provide modern functionality on older browsers that do not natively support it.   
+1. Var / let / const  
+
+1. Explain event bubbling and how one may prevent it.    
+Event Bubbling is the event starts from the deepest element or target element to its parents, then all its ancestors which are on the way to bottom to top. At present, all the modern browsers have event bubbling as the default way of event flow. If you want to stop the event bubbling, this can be achieved by the use of the event.stopPropagation() method.      
+1. How to empty an array in JavaScript    
+`A = [1,2,3,4];`  
+`A = []; A.length = 0 A.splice(0,A.length)`   
+1. How to check if an object is an array
+1. How would you use a closure to create a private counter  
+A JavaScript closure is when an inner function has access to its outer enclosing function's variables and properties.    
+You can create a function within an outer function (a closure) that allows you to update a private variable but the variable wouldn't be accessible from outside the function without the use of a helper function.   
+[3 common JavaScript closure questions](https://coderbyte.com/algorithm/3-common-javascript-closure-questions)   
+1. Add(5)(10)(8) // return 23
+1. Callback function example      
+      > A callback function is a function which is: accessible by another function, and  is invoked after the first function if that first function completes       
+1. How to iterating over object properties and array items?     
+for...in  
+Array.prototype.forEach()            
+Array.prototype.map(callback, [thisValue]): Each output array element is the result of applying callback to an input element.    
+Array.prototype.filter(callback, [thisValue]): The output array contains only those input elements for which callback returns true.     
+1. Why we need to avoid touching global scope and how to avoid it.
+It’s harder to read the code and reason about it when variables seem to appear.   
+Anyone can update a global variable from any point in the program at any time.  
+It’s probable that you'll encounter global variable name clashes.    
+1. DOM event DOMContentLoaded
+1. Deep Copy in js
+1. ES5 vs ES6
+1. Undefined vs not defined
+1. Rest operator vs spread operator
+1. What is currrying in js
+1. What is high order function
