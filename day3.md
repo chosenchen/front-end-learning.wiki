@@ -12,9 +12,13 @@ Sass is a CSS pre-processor.It reduces repetition of CSS and saves time.
 1. CSS box model/ box-sizing
 box model consist of element, padding, border.     
 box-sizing property:defines how the width and height of an element are calculated: should they include padding and borders, or not. If you set box-sizing: border-box; on an element padding and border are included in the width and height.    content-box, not include.
-1. CSS Flexbox
-
-1. CSS Grid
+1. CSS Flexbox   
+layout
+parent: display; flex-direction; flex-wrap; justify-content; align-items;    
+children: order; flex-grow(ratio/proportion);flex-shrink; flex-basis(width)    
+[guide to flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)     
+1. CSS Grid  
+[guide to grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
 1. CSS resetting
 1. What is a Grid System in CSS?
 1. How would you approach fixing browser-specific styling issues?   
