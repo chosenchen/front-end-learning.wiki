@@ -1,0 +1,36 @@
+1. What is coercion in JavaScript  
+Type coercion is the process of converting value from one type to another (such as string to number, object to boolean, and so on).   
+1. What is Scope in JavaScript  
+Local scope： Variables declared within a JavaScript function, become LOCAL to the function.
+Global scope： A variable declared outside a function, becomes GLOBAL.
+1. Explain equality in JavaScript     
+The equality operator converts the operands if they are not of the same type, then applies strict comparison.  strict equality compares not only value but also type.
+1. Null / Undefined in JavaScript   
+Null: has defined, but has "no value".
+undefined: variables has not been declared
+1. What is strict mode in JavaScript    
+The statement “use strict”; instructs the browser to use the Strict mode, which is a reduced and safer feature set of JavaScript.   will report an error if you not declare a variable but use it.
+1. What is a Polyfill  
+A polyfill is a piece of code (usually JavaScript on the Web) used to provide modern functionality on older browsers that do not natively support it.   
+1. Var / let / const
+1. Explain event bubbling and how one may prevent it.    
+Event Bubbling is the event starts from the deepest element or target element to its parents, then all its ancestors which are on the way to bottom to top. At present, all the modern browsers have event bubbling as the default way of event flow. If you want to stop the event bubbling, this can be achieved by the use of the event.stopPropagation() method.      
+1. How to empty an array in JavaScript    
+`A = [1,2,3,4];`  
+`A = []; A.length = 0 A.splice(0,A.length)`   
+1. How to check if an object is an array
+1. How would you use a closure to create a private counter
+1. Add(5)(10)(8) // return 23
+1. Callback function example    
+>A callback function is a function which is:   
+accessible by another function, and   
+is invoked after the first function if that first function completes    
+1. How to iterating over object properties and array items?
+1. Why we need to avoid touching global scope and how to avoid it.
+1. DOM event DOMContentLoaded
+1. Deep Copy in js
+1. ES5 vs ES6
+1. Undefined vs not defined
+1. Rest operator vs spread operator
+1. What is currrying in js
+1. What is high order function
