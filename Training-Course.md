@@ -1,1 +1,1 @@
-[Day01](https://github.com/chosenchen/front-end-learning/wiki/day1) / [Day02](https://github.com/chosenchen/front-end-learning/wiki/day2) / [day3](https://github.com/chosenchen/front-end-learning/wiki/day3---css) /
+[Day01](https://github.com/chosenchen/front-end-learning/wiki/day1) / [Day02](https://github.com/chosenchen/front-end-learning/wiki/day2) / [Day3](https://github.com/chosenchen/front-end-learning/wiki/day3---css) / [Day4](https://github.com/chosenchen/front-end-learning/wiki/day4-javascript)
