@@ -1,4 +1,3 @@
-## day2-HTML
 1. HTML5
 1. [Semantic HTML](https://medium.com/adalab/the-importance-of-semantic-html-78e74fb75ff0)   
 Clearer code and easier to maintain.     
