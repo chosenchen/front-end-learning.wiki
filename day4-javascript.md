@@ -38,8 +38,8 @@ The statement “use strict”; instructs the browser to use the Strict mode, wh
 1. What is a Polyfill  
 A polyfill is a piece of code (usually JavaScript on the Web) used to provide modern functionality on older browsers that do not natively support it.   
 1. Var / let / const  
-var: hoisting, function scope.
-let: could be changed, function scope     
+var: hoisting, function scope.    
+let: could be changed, block scope.     
 const:  cannot be directly changed, block scope.
 1. Explain event bubbling and how one may prevent it.    
 Event Bubbling is the event starts from the deepest element or target element to its parents, then all its ancestors which are on the way to bottom to top. At present, all the modern browsers have event bubbling as the default way of event flow. If you want to stop the event bubbling, this can be achieved by the use of the event.stopPropagation() method.      
