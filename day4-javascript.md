@@ -26,7 +26,7 @@ call
 Type coercion is the process of converting value from one type to another (such as string to number, object to boolean, and so on).   
 1. What is Scope in JavaScript  
 Local scope (function)： Variables declared within a JavaScript function, become LOCAL to the function.
-Global scope (block)： A variable declared outside a function, becomes GLOBAL.
+Global scope (not block)： A variable declared outside a function, becomes GLOBAL.
 1. Explain equality in JavaScript     
 The equality operator converts the operands if they are not of the same type, then applies strict comparison.  strict equality compares not only value but also type.
 1. Null / Undefined / Not defined in JavaScript   
@@ -46,11 +46,26 @@ Event Bubbling is the event starts from the deepest element or target element to
 1. How to empty an array in JavaScript    
 `A = [1,2,3,4];`  
 `A = []; A.length = 0 A.splice(0,A.length)`   
-1. How to check if an object is an array
+1. How to check if an object is an array   
+`Array.isArray(obj)`
 1. How would you use a closure to create a private counter  
 A JavaScript closure is when an inner function has access to its outer enclosing function's variables and properties.    
 You can create a function within an outer function (a closure) that allows you to update a private variable but the variable wouldn't be accessible from outside the function without the use of a helper function.   
-[3 common JavaScript closure questions](https://coderbyte.com/algorithm/3-common-javascript-closure-questions)   
+[3 common JavaScript closure questions](https://coderbyte.com/algorithm/3-common-javascript-closure-questions)       
+` function Counter(){`    
+     `var counter = 0;`   
+     `return {`   
+         `addOne : function(){`   
+             `counter++;`   
+         `},`   
+         `subOne: function(){`   
+             `counter--;`   
+         `},`    
+         `getCounter:function(){`   
+             `return counter;`   
+         `}`   
+     `}`   
+`}`   
 1. Add(5)(10)(8) // return 23
 1. Callback function example      
       > A callback function is a function which is: accessible by another function, and  is invoked after the first function if that first function completes       
@@ -65,14 +80,12 @@ Anyone can update a global variable from any point in the program at any time.
 It’s probable that you'll encounter global variable name clashes.    
 1. DOM event DOMContentLoaded
 1. Deep Copy in js     
-A shallow copy successfully copies primitive types like numbers and strings, but any object reference will not be recursively copied, but instead the new, copied object will reference the same object.    
+A shallow copy successfully copies primitive types like numbers and strings, but any object reference will not be recursively copied, but instead the new, copied object will reference the same object.  (spread operator)   
 1. ES5 vs ES6
-1. Undefined vs not defined
 1. Rest operator vs spread operator
 1. What is currrying in js
-`function foo(){`
+`function foo(){`   
     `var a = 5;`
-
     `return function(){`
         `console.log(a);`
     `};`
