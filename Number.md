@@ -1,1 +1,2 @@
-Infinity
+Infinity  
+Math.sqrt() 
