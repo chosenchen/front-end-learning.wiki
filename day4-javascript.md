@@ -64,7 +64,8 @@ It’s harder to read the code and reason about it when variables seem to appear
 Anyone can update a global variable from any point in the program at any time.  
 It’s probable that you'll encounter global variable name clashes.    
 1. DOM event DOMContentLoaded
-1. Deep Copy in js
+1. Deep Copy in js     
+A shallow copy successfully copies primitive types like numbers and strings, but any object reference will not be recursively copied, but instead the new, copied object will reference the same object.    
 1. ES5 vs ES6
 1. Undefined vs not defined
 1. Rest operator vs spread operator
