@@ -10,6 +10,14 @@ Promise.prototype.then(onFulfilled, onRejected) .
 ![js-datatype](images/jsdatatype.png)   
 if object, it's by reference.
 
+1. OOP and functional programming.   
+OOP: 
+encapsulation
+inheritance
+data abstraction
+polymorphism example:
+functional programming:
+
 1. What is coercion in JavaScript  
 Type coercion is the process of converting value from one type to another (such as string to number, object to boolean, and so on).   
 1. What is Scope in JavaScript  
