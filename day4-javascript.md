@@ -17,6 +17,10 @@ inheritance
 data abstraction
 polymorphism example:
 functional programming:
+1. this
+bind 
+apply  
+call  
 
 1. What is coercion in JavaScript  
 Type coercion is the process of converting value from one type to another (such as string to number, object to boolean, and so on).   
