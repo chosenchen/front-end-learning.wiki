@@ -84,12 +84,11 @@ A shallow copy successfully copies primitive types like numbers and strings, but
 1. ES5 vs ES6
 1. Rest operator vs spread operator
 1. What is currrying in js
-`function foo(){`   
-    `var a = 5;`
-    `return function(){`
-        `console.log(a);`
-    `};`
-`}`
-
-`foo()();  // currrrying`
+ `function foo(){`   
+     `var a = 5;`
+     `return function(){`
+         `console.log(a);`
+     `};`
+ `}`
+ `foo()();  // currrrying`    
 1. What is high order function
