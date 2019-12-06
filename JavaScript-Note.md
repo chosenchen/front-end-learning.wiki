@@ -6,3 +6,6 @@
 是否存在 includes ：   
 `var fruits = ["Banana", "Orange", "Apple", "Mango"];`
 `var n = fruits.includes("Mango");`
+
+n*n matrix
+Array(n).fill().map(()=> Array(n));
