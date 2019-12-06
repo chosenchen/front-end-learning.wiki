@@ -17,9 +17,9 @@ inheritance
 data abstraction
 polymorphism example:
 functional programming:
-1. this
-bind 
-apply  
+1. this    
+bind    
+apply    
 call  
 
 1. What is coercion in JavaScript  
