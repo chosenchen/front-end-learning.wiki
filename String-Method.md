@@ -7,3 +7,8 @@ Convert a Unicode number into a character:
 
 `sentence.toUpperCase()`
 
+The indexOf() method returns the position of the first occurrence of a specified value in a string.
+string.indexOf(searchvalue, start)
+
+'Blue Whale'.includes('blue'); // returns false
+
