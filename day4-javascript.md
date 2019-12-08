@@ -106,27 +106,22 @@ You can create a function within an outer function (a closure) that allows you t
              `return counter;`   
          `}`   
      `}`   
-`}`   
-1. Add(5)(10)(8) // return 23
-`function myAdd(...a){`
-    `return function(...b){`
-        `return function(...c){`
-            `add = [...a, ...b, ...c];`
-            `sum = add.reduce((a, b)=> a + b , 0);`
-            `console.log(sum);`
-        `}`
-    `}`
-`}`
+`}`    
+`var counter = Counter();`  
+`counter.addOne();`  
+`counter.addOne();`  
+`console.log(counter.getCounter()); `   
 
-`myAdd(5)(6)(5); // output: 16`
-`myAdd(5, 5)(6, 4, 5)(5, 5);`
 1. Callback function example      
       > A callback function is a function which is: accessible by another function, and  is invoked after the first function if that first function completes       
 1. How to iterating over object properties and array items?     
 for...in  
-Array.prototype.forEach()            
-Array.prototype.map(callback, [thisValue]): Each output array element is the result of applying callback to an input element.    
-Array.prototype.filter(callback, [thisValue]): The output array contains only those input elements for which callback returns true.     
+Array.prototype.forEach()   
+`array.forEach(function(currentValue, index, arr), thisValue) `             
+Array.prototype.map(callback, [thisValue]): creates a new array with the results of calling a function for every array element.    
+`array.map(function(currentValue, index, arr), thisValue) `     
+Array.prototype.filter(callback, [thisValue]): The filter() method creates an array filled with all array elements that pass a test (provided as a function). The output array contains only those input elements for which callback returns true.        
+`array.filter(function(currentValue, index, arr), thisValue)`   
 1. Why we need to avoid touching global scope and how to avoid it.
 It’s harder to read the code and reason about it when variables seem to appear.   
 Anyone can update a global variable from any point in the program at any time.  
@@ -145,4 +140,16 @@ Higher-order functions either take other functions as arguments or return them a
          `console.log(a);`   
      `};`   
  `}`   
- `foo()();  // currrrying`      
+ `foo()();  // currrrying`  
+1. Add(5)(10)(8) // return 23
+`function myAdd(...a){`   
+    `return function(...b){`   
+        `return function(...c){`   
+            `add = [...a, ...b, ...c];`   
+            `sum = add.reduce((a, b)=> a + b , 0);`   
+            `console.log(sum);`   
+        `}`   
+    `}`   
+`}`   
+`myAdd(5)(6)(5); // output: 16`   
+`myAdd(5, 5)(6, 4, 5)(5, 5);`       
