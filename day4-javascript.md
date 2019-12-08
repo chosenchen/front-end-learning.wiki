@@ -78,8 +78,8 @@ The statement “use strict”; instructs the browser to use the Strict mode, wh
 1. What is a Polyfill  
 A polyfill is a piece of code (usually JavaScript on the Web) used to provide modern functionality on older browsers that do not natively support it.   
 1. Var / let / const  
-var: hoisting, function scope.  
-In JavaScript, variables are initialized with the value of undefined when they are created.     
+var: hoisting, function scope.   logging a variable before it was declared (you get undefined)   
+hoisting: In JavaScript, variables are initialized with the value of undefined when they are created.     
 let: could be reassigned, block scope.     
 const:  once you’ve assigned a value to a variable using const, you can’t reassign it to a new value, block scope.   
 1. Explain event bubbling and how one may prevent it.    
