@@ -6,7 +6,7 @@ function functionName() {
 functionName(); 
 ```   
 
-class:
+class or constructor function:
 ```
 class Person{
     constructor(name, gender){
@@ -42,3 +42,122 @@ let p= new Person("partrick", "male");
 console.log(p);
 p.say();
 ```
+
+### AJAX = Asynchronous JavaScript And XML.
+AJAX just uses a combination of:    
+A browser built-in XMLHttpRequest object (to request data from a web server)   
+JavaScript and HTML DOM (to display or use the data)   
+```
+var xhttp = new XMLHttpRequest();
+    xhttp.onreadystatechange = function() {
+        if (this.readyState == 4 && this.status == 200) {
+           // Typical action to be performed when the document is ready:
+           console.log(xhttp.response);
+        }
+    };
+    xhttp.open("GET", "https://jsonplaceholder.typicode.com/todos/1", true);
+    xhttp.send();
+```
+
+### three way to do async:
+1. callback
+```  
+var res;
+
+function getDataA(cb){
+    var xhttp = new XMLHttpRequest();
+    xhttp.onreadystatechange = function() {
+        if (this.readyState == 4 && this.status == 200) {
+           // Typical action to be performed when the document is ready:
+           console.log(JSON.parse(xhttp.response)));
+           cb();
+        }
+    };
+    xhttp.open("GET", "https://jsonplaceholder.typicode.com/todos/1", true);
+    xhttp.send();
+}
+
+function getDataB(cb){
+    var xhttp = new XMLHttpRequest();
+    xhttp.onreadystatechange = function() {
+        if (this.readyState == 4 && this.status == 200) {
+           // Typical action to be performed when the document is ready:
+           cb(xhttp.response);         
+        }
+    };
+    xhttp.open("GET", "https://jsonplaceholder.typicode.com/todos/2", true);
+    xhttp.send();
+}
+
+function useData(res){
+    console.log("useData");
+    console.log(res);
+}
+
+getDataA(()=>getDataB(useData));
+```
+1. promise
+```
+function getDataA(cb){
+    var xhttp = new XMLHttpRequest();
+    xhttp.onreadystatechange = function() {
+        if (this.readyState == 4 && this.status == 200) {
+           // Typical action to be performed when the document is ready:
+           cb(JSON.parse(xhttp.response));
+        }
+    };
+    xhttp.open("GET", "https://jsonplaceholder.typicode.com/todos/1", true);
+    xhttp.send();
+}
+
+function getDataB(cb){
+    var xhttp = new XMLHttpRequest();
+    xhttp.onreadystatechange = function() {
+        if (this.readyState == 4 && this.status == 200) {
+           // Typical action to be performed when the document is ready:
+           cb(JSON.parse(xhttp.response));         
+        }
+    };
+    xhttp.open("GET", "https://jsonplaceholder.typicode.com/todos/2", true);
+    xhttp.send();
+}
+
+let p = new Promise((resolve, reject)=>{
+    getDataA(resolve)
+}).then(val => {
+    consolo.log(val);
+    new Promise((resolve, reject)=>{
+        getDataB(resolve)
+    }).then(data => {
+        console.log(data);
+    });
+});
+```
+自己构造promise
+```
+class MyPromise{
+    constructor(callBack){
+        this.value = undefined;
+        this.status = 'pending';
+        this.thenCallBackList =[];
+        callBack(this.resolve.bind(this), this.reject.bind(this));       
+    }
+
+    resolve(val){
+        this.status = "resolved";
+        this.val = val;
+        this.thenCallBackList.forEach(cb =>{
+            cb(this.val);
+        })
+    }
+    reject(){
+        this.status = "rejected";
+    }
+    then(callBackThen){
+        this.thenCallBackList.push(callBackThen);
+        return this
+    } 
+}
+```
+1. async/await
+
