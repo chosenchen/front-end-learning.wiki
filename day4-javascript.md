@@ -11,19 +11,20 @@ Promise.prototype.then(onFulfilled, onRejected) .
 ![js-datatype](images/jsdatatype.png)   
 if object, it's by reference.
 
-1. OOP and functional programming.  
-Object Oriented Programming is a language model that is organized around objects rather than actions and data rather than logic.     
-[four principles and examples for oop](https://medium.com/@benjaminpjacobs/the-four-principle-of-object-oriented-programming-f78600f62608)         
-Abstraction: It helps in letting the useful information or relevant data to a user, which increases the efficiency of the program and make the things simple.   
-Encapsulation: It helps in hiding the irrelevant data from a user and prevents the user from unauthorized access.     
-Inheritance: It helps in inheriting the methods, functions, properties, and fields of a base class in the derived class.   
-Polymorphism( many(poly) forms(morph).): It helps in doing one task in many ways with the help of overloading and overriding which is also known as compile-time and run-time polymorphism respectively.   
-We have defined a simple Person class. We encapsulate the data(first name, last name, age) and the functions needed for that data(getter methods for names and a format method for date) inside the class. We have packaged all relevant information together and only the methods within that package can directly manipulate that information. 
-No longer do we have to call “first_name” and “last_name” on our person instance but rather can simply ask the object who it is or how old it is.    
-If we go back to our Person class and add a new class, Child, that inherits from Person we can illustrate this point. give child an instance named "Jane"; Jane can tell you who she is and how old she is, but she can also tell you what grade she is in. We are able to extend the functionality of a child class without duplicating all the code from the parent. It makes our code reusable and keeps us from repeating ourselves. 
-one of the fundamentally useful aspects of this principle is that affecting or overriding a method in the child class does not change that same method in the parent class  
+## OOP and functional programming.  
+### Object Oriented Programming is a language model that is organized around objects rather than actions and data rather than logic.     
+[four principles and examples for oop](https://medium.com/@benjaminpjacobs/the-four-principle-of-object-oriented-programming-f78600f62608)  
+**Encapsulation**: It helps in hiding the irrelevant data from a user and prevents the user from unauthorized access.  
+Like a hood for a car. We have defined a simple Person class. We encapsulate the data(first name, last name, age) and the functions needed for that data(getter methods for names and a format method for date) inside the class. We have packaged all relevant information together and only the methods within that package can directly manipulate that information.       
+**Abstraction**: It helps in letting the useful information or relevant data to a user, which increases the efficiency of the program and make the things simple.   
+No longer do we have to call “first_name” and “last_name” on our person instance but rather can simply ask the object who it is or how old it is.           
+**Inheritance**: It helps in inheriting the methods, functions, properties, and fields of a base class in the derived class.  
+If we go back to our Person class and add a new class, Child, that inherits from Person we can illustrate this point. give child an instance named "Jane"; Jane can tell you who she is and how old she is, but she can also tell you what grade she is in. We are able to extend the functionality of a child class without duplicating all the code from the parent. It makes our code reusable and keeps us from repeating ourselves.         
+**Polymorphism( many(poly) forms(morph).)** : It helps in doing one task in many ways with the help of overloading and overriding which is also known as compile-time and run-time polymorphism respectively.   
+one of the fundamentally useful aspects of this principle is that affecting or overriding a method in the child class does not change that same method in the parent class.   
+### Functional programming (also called FP) is a way of thinking about software construction by creating pure functions.     
+[Functional Programming vs OOP](https://www.educba.com/functional-programming-vs-oop/)   
 
-functional programming:
 1. this    
 bind    
 apply    
@@ -102,12 +103,13 @@ It’s probable that you'll encounter global variable name clashes.
 A shallow copy successfully copies primitive types like numbers and strings, but any object reference will not be recursively copied, but instead the new, copied object will reference the same object.  (spread operator)   
 1. ES5 vs ES6
 1. Rest operator vs spread operator
-1. What is currrying in js
- `function foo(){`   
-     `var a = 5;`
-     `return function(){`
-         `console.log(a);`
-     `};`
- `}`
- `foo()();  // currrrying`    
-1. What is high order function
+ 
+1. What is high order function  and what is currying?    
+Higher-order functions either take other functions as arguments or return them as results.  Higher-order functions allow partial applications or currying. This technique applies a function to its arguments one at a time, as each application returning a new function which accepts the next argument.  
+ `function foo(){`      
+     `var a = 5;`   
+     `return function(){`   
+         `console.log(a);`   
+     `};`   
+ `}`   
+ `foo()();  // currrrying`      
