@@ -6,16 +6,23 @@
 
 * promise: A Promise is a proxy for a value not necessarily known when the promise is created. instead of immediately returning the final value, the asynchronous method returns a promise to supply the value at some point in the future.
 Promise.prototype.catch(onRejected)   
-Promise.prototype.then(onFulfilled, onRejected) .   
+Promise.prototype.then(onFulfilled, onRejected) . 
+* Data Type  
 ![js-datatype](images/jsdatatype.png)   
 if object, it's by reference.
 
-1. OOP and functional programming.   
-OOP: 
-encapsulation
-inheritance
-data abstraction
-polymorphism example:
+1. OOP and functional programming.  
+Object Oriented Programming is a language model that is organized around objects rather than actions and data rather than logic.     
+[four principles and examples for oop](https://medium.com/@benjaminpjacobs/the-four-principle-of-object-oriented-programming-f78600f62608)         
+Abstraction: It helps in letting the useful information or relevant data to a user, which increases the efficiency of the program and make the things simple.   
+Encapsulation: It helps in hiding the irrelevant data from a user and prevents the user from unauthorized access.     
+Inheritance: It helps in inheriting the methods, functions, properties, and fields of a base class in the derived class.   
+Polymorphism( many(poly) forms(morph).): It helps in doing one task in many ways with the help of overloading and overriding which is also known as compile-time and run-time polymorphism respectively.   
+We have defined a simple Person class. We encapsulate the data(first name, last name, age) and the functions needed for that data(getter methods for names and a format method for date) inside the class. We have packaged all relevant information together and only the methods within that package can directly manipulate that information. 
+No longer do we have to call “first_name” and “last_name” on our person instance but rather can simply ask the object who it is or how old it is.    
+If we go back to our Person class and add a new class, Child, that inherits from Person we can illustrate this point. give child an instance named "Jane"; Jane can tell you who she is and how old she is, but she can also tell you what grade she is in. We are able to extend the functionality of a child class without duplicating all the code from the parent. It makes our code reusable and keeps us from repeating ourselves. 
+one of the fundamentally useful aspects of this principle is that affecting or overriding a method in the child class does not change that same method in the parent class  
+
 functional programming:
 1. this    
 bind    
