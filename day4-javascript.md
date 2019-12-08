@@ -51,22 +51,37 @@ bind: The first parameter to the bind() method sets the value of "this" in the t
 1. What is coercion in JavaScript  
 Type coercion is the process of converting value from one type to another (such as string to number, object to boolean, and so on).   
 1. What is Scope in JavaScript  
-Local scope (function)： Variables declared within a JavaScript function, become LOCAL to the function.
-Global scope (not block)： A variable declared outside a function, becomes GLOBAL.
+function scope (local)： Variables declared within a JavaScript function, become LOCAL to the function.
+block scope： A block scope is the area within if, switch conditions or for and while loops. Generally speaking, whenever you see {curly brackets}, it is a block.
 1. Explain equality in JavaScript     
-The equality operator converts the operands if they are not of the same type, then applies strict comparison.  strict equality compares not only value but also type.
+The equality operator converts the operands if they are not of the same type, then applies strict comparison.  
+`1    ==  1         // true`  
+`'1'  ==  1         // true`   
+`1    == '1'        // true`  
+`0    == false      // true`  
+`0    == null       // false`   
+`var object1 = {'key': 'value'}, object2 = {'key': 'value'}; `   
+`object1.key == object2.key //true`  
+`0    == undefined  // false`   
+`null == undefined  // true`   
+The identity operator returns true if the operands are strictly equal (see above) with no type conversion. 
+`3 === 3   // true`   
+`3 === '3' // false`   
+`var object1 = {'key': 'value'}, object2 = {'key': 'value'};`   
+`object1 === object2 //false `   
 1. Null / Undefined / Not defined in JavaScript   
-**Null**: reserved keyword in javascript. Null essentially represents a non-existent or an empty value.   
-**undefined**: Whenever we declare a variable without assigning any value to it, javascript implicitly assigns its value as undefined. (出现了但没有赋值)   
-**Not defined**: A not defined is a variable which is not declared at a given point of time with declaration keyword like var, let or const. (在用之前没有declare)   
+**Null**: reserved keyword in javascript. Null essentially represents a non-existent or an empty value. `let v = null;`  
+**undefined**: Whenever we declare a variable without assigning any value to it, javascript implicitly assigns its value as undefined. (出现了但没有赋值)  `var v;`  
+**Not defined**: A not defined is a variable which is not declared at a given point of time with declaration keyword like var, let or const. (在用之前没有declare)  `s = v + 5;`  
 1. What is strict mode in JavaScript    
 The statement “use strict”; instructs the browser to use the Strict mode, which is a reduced and safer feature set of JavaScript.   The purpose of "use strict" is to indicate that the code should be executed in "strict mode".With strict mode, you can not, for example, use undeclared variables.
 1. What is a Polyfill  
 A polyfill is a piece of code (usually JavaScript on the Web) used to provide modern functionality on older browsers that do not natively support it.   
 1. Var / let / const  
-var: hoisting, function scope.    
-let: could be changed, block scope.     
-const:  cannot be directly changed, block scope.
+var: hoisting, function scope.  
+In JavaScript, variables are initialized with the value of undefined when they are created.     
+let: could be reassigned, block scope.     
+const:  once you’ve assigned a value to a variable using const, you can’t reassign it to a new value, block scope.   
 1. Explain event bubbling and how one may prevent it.    
 Event Bubbling is the event starts from the deepest element or target element to its parents, then all its ancestors which are on the way to bottom to top. At present, all the modern browsers have event bubbling as the default way of event flow. If you want to stop the event bubbling, this can be achieved by the use of the event.stopPropagation() method.      
 1. How to empty an array in JavaScript    
