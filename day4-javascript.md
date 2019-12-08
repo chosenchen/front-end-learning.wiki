@@ -26,9 +26,27 @@ one of the fundamentally useful aspects of this principle is that affecting or o
 [Functional Programming vs OOP](https://www.educba.com/functional-programming-vs-oop/)   
 
 1. this    
-bind    
-apply    
-call  
+call: The first parameter in call() method sets the "this" value, which is the object, on which the function is invoked upon. The rest of the parameters are the arguments to the actual function.     
+`//Demo with javascript .call()`  
+`var obj = {name:"Niladri"};`   
+`var greeting = function(a,b,c){`   
+    `return "welcome "+this.name+" to "+a+" "+b+" in "+c;`   
+`};`   
+`console.log(greeting.call(obj,"Newtown","KOLKATA","WB"));`     
+`// returns output as welcome Niladri to Newtown KOLKATA in WB  `   
+apply:  first parameter in apply() method sets the "this" value. the second parameter of the apply() method accepts the arguments to the actual function as an array.   
+`var args = ["Newtown","KOLKATA","WB"];`  
+`console.log(greeting.apply(obj,args));`   
+bind: The first parameter to the bind() method sets the value of "this" in the target function when the bound function is called. The rest of the parameters following the first parameter in bind() method are passed as arguments which are prepended to the arguments provided to the bound function when invoking the target function.
+`var obj = {name:"Niladri"};`    
+`var greeting = function(a,b,c){`    
+    `return "welcome "+this.name+" to "+a+" "+b+" in "+c;`   
+`};`   
+`//creates a bound function that has same body and parameters `   
+`var bound = greeting.bind(obj); `   
+`console.dir(bound); ///returns a function`   
+`console.log("Output using .bind() below ");`   
+`console.log(bound("Newtown","KOLKATA","WB")); `   
 
 1. What is coercion in JavaScript  
 Type coercion is the process of converting value from one type to another (such as string to number, object to boolean, and so on).   
