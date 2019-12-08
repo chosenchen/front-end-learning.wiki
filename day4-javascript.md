@@ -67,6 +67,18 @@ You can create a function within an outer function (a closure) that allows you t
      `}`   
 `}`   
 1. Add(5)(10)(8) // return 23
+`function myAdd(...a){`
+    `return function(...b){`
+        `return function(...c){`
+            `add = [...a, ...b, ...c];`
+            `sum = add.reduce((a, b)=> a + b , 0);`
+            `console.log(sum);`
+        `}`
+    `}`
+`}`
+
+`myAdd(5)(6)(5); // output: 16`
+`myAdd(5, 5)(6, 4, 5)(5, 5);`
 1. Callback function example      
       > A callback function is a function which is: accessible by another function, and  is invoked after the first function if that first function completes       
 1. How to iterating over object properties and array items?     
