@@ -126,12 +126,44 @@ Array.prototype.filter(callback, [thisValue]): The filter() method creates an ar
 It’s harder to read the code and reason about it when variables seem to appear.   
 Anyone can update a global variable from any point in the program at any time.  
 It’s probable that you'll encounter global variable name clashes.    
-1. DOM event DOMContentLoaded
+1. DOM event DOMContentLoaded   
+[DOM event](https://www.w3schools.com/jsref/dom_obj_event.asp)  
+The DOMContentLoaded event fires when the initial HTML document has been completely loaded and parsed, without waiting for stylesheets, images, and subframes to finish loading.  
+`document.addEventListener('DOMContentLoaded', (event) => {`   
+    `console.log('DOM fully loaded and parsed');`   
+`}); `   
 1. Deep Copy in js     
 A shallow copy successfully copies primitive types like numbers and strings, but any object reference will not be recursively copied, but instead the new, copied object will reference the same object.  (spread operator)   
-1. ES5 vs ES6
+1. ES5 vs ES6   
+ES6 Features:   
+Arrows: These are a function which is described by the ‘=>’ syntax   
+Objects: Object literals are used to support the prototype assignments.   
+Classes: ES6 classes can be easily implemented over the prototype based object oriented pattern   
+Destructing: It allows binding pattern which is based primarily on the pattern matching.  
+String interpolation   
+Default   
+Spread  
+Module Loaders   
+Weak set   
+Map  
+New Library  
+Promises   
+Proxies   
 1. Rest operator vs spread operator
- 
+ spread operator(...):   
+`var arr1 = [0, 1, 2];`  
+`var arr2 = [3, 4, 5];`   
+`arr1 = [...arr1, ...arr2];`   
+rest operator: The rest parameter syntax allows us to represent an indefinite number of arguments as an array.  
+`function sum(...theArgs) {`   
+  `return theArgs.reduce((previous, current) => {`   
+    `return previous + current;`   
+  `});`   
+`}`   
+`console.log(sum(1, 2, 3));`  
+`// expected output: 6`   
+`console.log(sum(1, 2, 3, 4));`   
+`// expected output: 10`   
 1. What is high order function  and what is currying?    
 Higher-order functions either take other functions as arguments or return them as results.  Higher-order functions allow partial applications or currying. This technique applies a function to its arguments one at a time, as each application returning a new function which accepts the next argument.  
  `function foo(){`      
