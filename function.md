@@ -187,3 +187,15 @@ async function showAvatar() {
 
 showAvatar();
 ```
+```
+async function getData(){
+    let response = await fetch("https://jsonplaceholder.typicode.com/posts");
+    let user = response.json();
+    return user;
+}
+
+getData().then(data => {
+    console.log(data);
+}
+)
+```
