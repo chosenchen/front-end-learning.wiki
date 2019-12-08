@@ -128,7 +128,10 @@ Anyone can update a global variable from any point in the program at any time.
 It’s probable that you'll encounter global variable name clashes.    
 1. DOM event DOMContentLoaded   
 [DOM event](https://www.w3schools.com/jsref/dom_obj_event.asp)  
-The DOMContentLoaded event fires when the initial HTML document has been completely loaded and parsed, without waiting for stylesheets, images, and subframes to finish loading.  
+The lifecycle of an HTML page has three important events:     
+DOMContentLoaded – the browser fully loaded HTML, and the DOM tree is built, but external resources like pictures <img> and stylesheets may be not yet loaded.   
+load – not only HTML is loaded, but also all the external resources: images, styles etc.   
+beforeunload/unload – the user is leaving the page. we can check if the user saved the changes and ask them whether they really want to leave.        
 `document.addEventListener('DOMContentLoaded', (event) => {`   
     `console.log('DOM fully loaded and parsed');`   
 `}); `   
