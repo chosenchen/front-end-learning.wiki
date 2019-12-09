@@ -159,6 +159,8 @@ class MyPromise{
     } 
 }
 ```
+`JSON.parse(string) return object;`
+`JSON.stringify(obj) return string;`
 1. async/await
 ```
 async function showAvatar() {
