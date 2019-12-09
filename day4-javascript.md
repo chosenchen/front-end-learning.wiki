@@ -54,7 +54,7 @@ bind: The first parameter to the bind() method sets the value of "this" in the t
 1. What is coercion in JavaScript  
 Type coercion is the process of converting value from one type to another (such as string to number, object to boolean, and so on).   
 1. What is Scope in JavaScript  
-function scope (local)： Variables declared within a JavaScript function, become LOCAL to the function.
+function scope (local)： Variables declared within a JavaScript function, become LOCAL to the function.   
 block scope： A block scope is the area within if, switch conditions or for and while loops. Generally speaking, whenever you see {curly brackets}, it is a block.
 1. Explain equality in JavaScript     
 The equality operator converts the operands if they are not of the same type, then applies strict comparison.  
