@@ -116,7 +116,7 @@ You can create a function within an outer function (a closure) that allows you t
 `console.log(counter.getCounter()); `   
 
 1. Callback function example      
-      > A callback function is a function which is: accessible by another function, and  is invoked after the first function if that first function completes       
+      >A callback function is a function passed into another function as an argument, which is then invoked inside the outer function to complete some kind of routine or action.        
 1. How to iterating over object properties and array items?     
 for...in  
 Array.prototype.forEach()   
