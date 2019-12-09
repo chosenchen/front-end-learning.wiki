@@ -4,9 +4,12 @@
 
 *  JavaScript to program the behavior of web pages
 
-* promise: A Promise is a proxy for a value not necessarily known when the promise is created. instead of immediately returning the final value, the asynchronous method returns a promise to supply the value at some point in the future.
-Promise.prototype.catch(onRejected)   
-Promise.prototype.then(onFulfilled, onRejected) . 
+* promise: The Promise object represents the eventual completion (or failure) of an asynchronous operation, and its resulting value.    
+A Promise is in one of these states:   
+pending: initial state, neither fulfilled nor rejected.  
+fulfilled: meaning that the operation completed successfully.  
+rejected: meaning that the operation failed.  
+As the Promise.prototype.then() and Promise.prototype.catch() methods return promises, they can be chained.   
 * Data Type  
 ![js-datatype](images/jsdatatype.png)   
 if object, it's by reference.
