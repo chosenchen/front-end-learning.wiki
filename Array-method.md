@@ -18,3 +18,5 @@ Sort numbers in an array in ascending order:
 
 n*n matrix    
 Array(n).fill().map(()=> Array(n));   
+
+array.splice(index, howmany to be removed, item1 to add, ....., itemX to add);  
