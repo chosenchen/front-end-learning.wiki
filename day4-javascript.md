@@ -86,7 +86,9 @@ hoisting: In JavaScript, variables are initialized with the value of undefined w
 let: could be reassigned, block scope.     
 const:  once you’ve assigned a value to a variable using const, you can’t reassign it to a new value, block scope.   
 1. Explain event bubbling and how one may prevent it.    
-Event Bubbling is the event starts from the deepest element or target element to its parents, then all its ancestors which are on the way to bottom to top. At present, all the modern browsers have event bubbling as the default way of event flow. If you want to stop the event bubbling, this can be achieved by the use of the event.stopPropagation() method.      
+Event Bubbling is the event starts from the deepest element or target element to its parents, then all its ancestors which are on the way to bottom to top. At present, all the modern browsers have event bubbling as the default way of event flow. If you want to stop the event bubbling, this can be achieved by the use of the event.stopPropagation() method.  
+event capturing: from window to bottom;
+event delegation:  The whole idea behind event delegation is that instead of listening for a change on the inputs directly, we should look for an HTML element that is going to be on the page when the page initially loads.  
 1. How to empty an array in JavaScript    
 `A = [1,2,3,4];`  
 `A = []; A.length = 0 A.splice(0,A.length)`   
