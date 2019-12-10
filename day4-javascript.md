@@ -13,7 +13,8 @@ As the Promise.prototype.then() and Promise.prototype.catch() methods return pro
 * Data Type  
 ![js-datatype](images/jsdatatype.png)   
 if object, it's by reference.
-
+* prototype:
+help class contructor functions.
 ## OOP and functional programming.  
 ### Object Oriented Programming is a language model that is organized around objects rather than actions and data rather than logic.     
 [four principles and examples for oop](https://medium.com/@benjaminpjacobs/the-four-principle-of-object-oriented-programming-f78600f62608)  
