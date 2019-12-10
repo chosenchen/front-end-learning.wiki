@@ -7,7 +7,7 @@ Improve your SEO positioning.
 
 1. meta tag in HTML     
 The meta tag is used to specify the important keyword related to the HTML document.    
-used for **viewport**, **SEO**, **charset**.  
+used for **viewport** for mobile, **SEO**, **charset**.  
     > responsive design: 1, meta tag; 2, css media query.
 1. What is iframe and how it works    
 An iframe is used to display a web page within a web page.    
