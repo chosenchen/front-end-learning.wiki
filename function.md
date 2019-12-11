@@ -96,7 +96,7 @@ function useData(res){
 
 getDataA(()=>getDataB(useData));
 ```
-1. promise
+1. promise   
 将异步过程转化成promise对象  
 对象有3种状态  
 通过.then注册状态的回调  
