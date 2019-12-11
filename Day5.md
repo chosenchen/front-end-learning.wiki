@@ -16,7 +16,7 @@ _parent	Opens the linked document in the parent frame;
 _top	Opens the linked document in the full body of the window;     
 1. window.location: The window.location object can be used to get the current page address (URL) and to redirect the browser to a new page.      
 window.navigator: The window.navigator object contains information about the visitor's browser.   
-GO location: trace where you are.   
+GEO location: locate a user's position; trace where you are.   
 1. ES5;  
 ES2017 = ES6;  
 1. try catch:       
