@@ -207,6 +207,6 @@ using fetch method we can also get the data and it is the real data. do not need
 fetch("https://jsonplaceholder.typicode.com/todos/1")
     .then(response => response.json())
     .then(json => {
-        data.push(json);
+        console.log(json); // return real data type: object
     });
 ```
