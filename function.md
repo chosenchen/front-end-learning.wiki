@@ -162,6 +162,7 @@ class MyPromise{
 `JSON.parse(string) return object;`
 `JSON.stringify(obj) return string;`
 1. async/await
+await must use inside async function
 ```
 async function showAvatar() {
 
@@ -200,4 +201,12 @@ getData().then(data => {
     console.log(data);
 }
 )
+```
+using fetch method we can also get the data and it is the real data. do not need to resolve, but 3 methods above could handle all the async(like setTimeout()), fetch can only handle data request.
+```
+fetch("https://jsonplaceholder.typicode.com/todos/1")
+    .then(response => response.json())
+    .then(json => {
+        data.push(json);
+    });
 ```
