@@ -6,7 +6,7 @@ facade
 factory  
 module: A Module is a piece of self-contained code so we can update the Module without affecting the other parts of the code. This pattern uses IIFE (immediately-invoked function expression), closures and function scope to simulate this concept.     
 1. MVC/MVVM    
-Model-View-Controller: MVC is an application design model.They include the model (data), the view (user interface), and the controller (processes that handle input). controller establish the connection between the model and input.         
+Model-View-Controller: MVC is an application design model.They include the model (data), the view (user interface), and the controller (processes that handle input). controller establish the connection between the model and view.         
 The Model-View-ViewModel (MVVM) pattern helps to cleanly separate the business and presentation logic of an application from its user interface (UI). There are three core components in the MVVM pattern: the model, the view, and the view model.   
 1. `<a> `    
 `<a target="_blank|_self|_parent|_top|framename">`    
