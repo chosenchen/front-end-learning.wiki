@@ -9,6 +9,10 @@ A Promise is in one of these states:
 pending: initial state, neither fulfilled nor rejected.  
 fulfilled: meaning that the operation completed successfully.  
 rejected: meaning that the operation failed.  
+将异步过程转化成promise对象     
+对象有3种状态    
+通过.then注册状态的回调   
+已完成的状态能触发回调   
 As the Promise.prototype.then() and Promise.prototype.catch() methods return promises, they can be chained.   
 * Data Type  
 ![js-datatype](images/jsdatatype.png)   
