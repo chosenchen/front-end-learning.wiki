@@ -55,7 +55,7 @@ bind: The first parameter to the bind() method sets the value of "this" in the t
 `console.dir(bound); ///returns a function`   
 `console.log("Output using .bind() below ");`   
 `console.log(bound("Newtown","KOLKATA","WB")); ` 
-You can use call() / apply() to invoke the function immediately. bind() returns a bound function that, when executed later,  
+used on a function, You can use call() / apply() to invoke the function immediately. bind() returns a bound function that, when executed later,  
 
 1. What is coercion in JavaScript  
 Type coercion is the process of converting value from one type to another (such as string to number, object to boolean, and so on).   
