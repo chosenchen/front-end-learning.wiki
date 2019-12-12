@@ -17,7 +17,7 @@ SEO stands for Search Engine Optimization, which is the practice of increasing t
 全称是搜索引擎优化，通俗点说就是1、让更多的用户通过搜索引擎搜到你的网站2、让更多的用户喜欢你的网站(从而增加粘性与转化率)
 1. What is Character Encoding   
 A character encoding tells the computer how to interpret raw zeroes and ones into real characters. It usually does this by pairing numbers with characters. Words and sentences in text are created from characters and these characters are grouped into a character set. UTF-8， ASCII， unicode.
-1. What’s new in HTML5 
+1. What’s new in HTML5         
 semantic HTML       
  `<section>` defines sections of pages.
 `<header>` defines the header of a page.
