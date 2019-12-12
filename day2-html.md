@@ -52,8 +52,10 @@ For `<script>`:  if it was to be added at the top, it would make the page render
 For `<link>`: CSS files are linked in the head because they get applied regardless of DOM already rendered or not.
 if it is linked at the end, then the page will “flicker”: it will show plain HTML content and then readjust it, which is not considered good user experience. 
 1. [What are `defer` and `async` attributes on a <script> tag](https://bitsofco.de/async-vs-defer/)   
-The async attribute is used to indicate to the browser that the script file can be executed asynchronously. The HTML parser does not need to pause at the point it reaches the script tag to fetch and execute, the execution can happen whenever the script becomes ready after being fetched in parallel with the document parsing.   
-The defer attribute tells the browser to only execute the script file once the HTML document has been fully parsed.
+The async attribute is used to indicate to the browser that the script file can be executed asynchronously. The HTML parser does not need to pause at the point it reaches the script tag to fetch and execute, the execution can happen whenever the script becomes ready after being fetched in parallel with the document parsing.  
+`<script async src="script.js"> `
+The defer attribute tells the browser to only execute the script file once the HTML document has been fully parsed. 
+
 1. [What is DOM](https://bitsofco.de/what-exactly-is-the-dom/)      
 Document Object Model. The DOM is an object-based representation of the source HTML document. The DOM is an interface to an HTML document. It is used by browsers as a first step towards determining what to render in the viewport, and by Javascript programs to modify the content, structure, or styling of the page.   
 1. XHTML vs HTML5   
