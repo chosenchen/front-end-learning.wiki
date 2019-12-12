@@ -1,19 +1,31 @@
 ## questions
-1. SVN and TFS: centralized version controll system.  
-1. GIT: distributed version controll; coordinated work between multiple developers; who made what changes and when; revert back at any time. local and remote repos.   
+1. SVN and TFS: centralized version controll system.     
+means the version history is stored in a central server.    
+needs two element: the server and the local copy of the file.   
+but, requires you to be connected to the central repo;   
+requires you to resolve conflicts manually.   
+1. GIT:    
+distributed version controll, which keep track of difference in the file system, it records who made what changes and when; revert back at any time;     
+coordinated work between multiple developers;      
+local and remote repos.  
+1. git and gitHub        
+ Despite their similar names, Git and GitHub are not the same thing. They work together, but they are their own distinct beasts. Git allows us to save specific versions of our work in a local repository on our computer. GitHub is an online Git project repository hosting service, which means it holds the directories that contain all the files and folders that make up our projects.
+GitHub also allows teams to work seamlessly together (most of the time) on the same codebase. Everyone on a team can pull down a local version of the repo on GitHub, and then, as work is done, the code is committed and pushed from the developer’s local repo and added to the repo on GitHub.         
+1. What is HTTP protocol and how it works?    
+ HTTP is the underlying protocol used by the World Wide Web and this protocol defines how messages are formatted and transmitted, and what actions Web servers and browsers should take in response to various commands.   
 1. HTTP method  
 GET is used to request data from a specified resource.  
 POST is used to send data to a server to create/update a resource.    
 PUT is used to send data to a server to create/update a resource.  
 HEAD is almost identical to GET, but without the response body.   
 The DELETE method deletes the specified resource.   
-The OPTIONS method describes the communication options for the target resource.   
-1. What is HTTP protocol and how it works?    
- HTTP is the underlying protocol used by the World Wide Web and this protocol defines how messages are formatted and transmitted, and what actions Web servers and browsers should take in response to various commands.    
-1. git and gitHub        
- Despite their similar names, Git and GitHub are not the same thing. They work together, but they are their own distinct beasts. Git allows us to save specific versions of our work in a local repository on our computer. GitHub is an online Git project repository hosting service, which means it holds the directories that contain all the files and folders that make up our projects.
-GitHub also allows teams to work seamlessly together (most of the time) on the same codebase. Everyone on a team can pull down a local version of the repo on GitHub, and then, as work is done, the code is committed and pushed from the developer’s local repo and added to the repo on GitHub.        
- 
+The OPTIONS method describes the communication options for the target resource. 
+1. nvm: node version manager        
+Multiple Node Environments are a Pain to Develop In Locally, NVM is the Easiest Way to Switch Node.js Environments on Your Machine.    
+1. npm: node package manager   
+to install packages in node.js
+world's largest software registry
+contains code package, use it to share package.     
 1. Javascript and Node.js   
 Node.js® is a JavaScript runtime built on Chrome's V8 JavaScript engine. As an asynchronous event-driven JavaScript runtime, Node.js is designed to build scalable network applications.     
 1. What happens when you type an URL in the browser and press enter?     
