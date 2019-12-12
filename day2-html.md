@@ -1,31 +1,29 @@
-1. HTML5
+1. What’s new in HTML5         
+semantic HTML       
+ `<section>` defines sections of pages.   
+`<header>` defines the header of a page.   
+`<footer>` defines the footer of a page.   
+`<nav>` defines the navigation on a page.   
+`<article>` defines the article or primary content on a page.    
+`<aside>` defines extra content like a sidebar on a page.  
+`<figure>` defines images that annotate an article.     
 1. [Semantic HTML](https://medium.com/adalab/the-importance-of-semantic-html-78e74fb75ff0)   
 Clearer code and easier to maintain.     
 Help your site be accessible for screen readers (disabled people).    
 Improve your SEO positioning. 
-    > SEO stands for Search Engine Optimization, which is the practice of increasing the quantity and quality of traffic to your website through organic search engine results.       
-
+1. > SEO stands for Search Engine Optimization, which is the practice of increasing the quantity and quality of traffic to your website through organic search engine results.       全称是搜索引擎优化，通俗点说就是1、让更多的用户通过搜索引擎搜到你的网站2、让更多的用户喜欢你的网站(从而增加粘性与转化率)
 1. meta tag in HTML     
 The meta tag is used to specify the important keyword related to the HTML document.    
 used for **viewport** for mobile, **SEO**, **charset**.  
-    > responsive design: 1, meta tag; 2, css media query.
+    > responsive design: Responsive Web Design is about using HTML and CSS to automatically resize, hide, shrink, or enlarge, a website, to make it look good on all devices (desktops, tablets, and phones):   
+how to realize:   
+1, A <meta> viewport element gives the browser instructions on how to control the page's dimensions and scaling.; 2, css media query.   
+`<meta name="viewport" content="width=device-width, initial-scale=1.0">`
 1. What is iframe and how it works    
 An iframe is used to display a web page within a web page.    
 `<iframe src="demo_iframe.htm" height="200" width="300"></iframe>`
-1. SEO   
-SEO stands for Search Engine Optimization, which is the practice of increasing the quantity and quality of traffic to your website through organic search engine results.    
-全称是搜索引擎优化，通俗点说就是1、让更多的用户通过搜索引擎搜到你的网站2、让更多的用户喜欢你的网站(从而增加粘性与转化率)
 1. What is Character Encoding   
-A character encoding tells the computer how to interpret raw zeroes and ones into real characters. It usually does this by pairing numbers with characters. Words and sentences in text are created from characters and these characters are grouped into a character set. UTF-8， ASCII， unicode.
-1. What’s new in HTML5         
-semantic HTML       
- `<section>` defines sections of pages.
-`<header>` defines the header of a page.
-`<footer>` defines the footer of a page.
-`<nav>` defines the navigation on a page.
-`<article>` defines the article or primary content on a page.
-`<aside>` defines extra content like a sidebar on a page.
-`<figure>` defines images that annotate an article.    
+A character encoding tells the computer how to interpret raw zeroes and ones into real characters. It usually does this by pairing numbers with characters. Words and sentences in text are created from characters and these characters are grouped into a character set. UTF-8， ASCII， unicode.     
 1. Canvas vs SVG   
 ![compare](images/compare.png)
 1. Cookie vs SessionStorage vs LocalStorage   
@@ -52,12 +50,9 @@ if it is linked at the end, then the page will “flicker”: it will show plain
 The async attribute is used to indicate to the browser that the script file can be executed asynchronously. The HTML parser does not need to pause at the point it reaches the script tag to fetch and execute, the execution can happen whenever the script becomes ready after being fetched in parallel with the document parsing.   
 The defer attribute tells the browser to only execute the script file once the HTML document has been fully parsed.
 1. [What is DOM](https://bitsofco.de/what-exactly-is-the-dom/)      
-The DOM is an interface to an HTML document. It is used by browsers as a first step towards determining what to render in the viewport, and by Javascript programs to modify the content, structure, or styling of the page.   
+Document Object Model. The DOM is an object-based representation of the source HTML document. The DOM is an interface to an HTML document. It is used by browsers as a first step towards determining what to render in the viewport, and by Javascript programs to modify the content, structure, or styling of the page.   
 1. XHTML vs HTML5   
 XHTML is hybrid between HTML and XML, whereas HTML5 is a version of HTML. XHTML and HTML are two different ways of representing markup. ... XHTML has some restrictions about what tags can be nested inside each other. XHTML is stricter version of HTML; HTML5 is an upgrade of HTML.       
-1. Where should we put `<link>` and `<script>` and why?     
-It is a best practice to put JavaScript `<script>` tags just before the closing `</body>` tag.   
-he HTML `<link>` tag is used for defining a link to an external resource. It is placed in in the `<head>` section of the HTML document.    
 1. 508 policy / accessibility / aria    
 508 requires that all electronic and information technology that is developed by or purchased by the Federal Agencies be accessible by people with disabilities.   
 Accessible Rich Internet Applications (ARIA) is a set of attributes that define ways to make web content and web applications (especially those developed with JavaScript) more accessible to people with disabilities. It supplements HTML so that interactions and widgets commonly used in applications can be passed to assistive technologies when there is not otherwise a mechanism.   
