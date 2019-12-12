@@ -9,8 +9,10 @@ distributed version controll, which keep track of difference in the file system,
 coordinated work between multiple developers;      
 local and remote repos.  
 1. git and gitHub        
- Despite their similar names, Git and GitHub are not the same thing. They work together, but they are their own distinct beasts. Git allows us to save specific versions of our work in a local repository on our computer. GitHub is an online Git project repository hosting service, which means it holds the directories that contain all the files and folders that make up our projects.
-GitHub also allows teams to work seamlessly together (most of the time) on the same codebase. Everyone on a team can pull down a local version of the repo on GitHub, and then, as work is done, the code is committed and pushed from the developer’s local repo and added to the repo on GitHub.         
+Despite their similar names, Git and GitHub are not the same thing. They work together, but they are their own distinct beasts.     
+Git allows us to save specific versions of our work in a local repository on our computer.     
+GitHub is an online Git project repository hosting service, which means it holds the directories that contain all the files and folders that make up our projects.          
+GitHub also allows teams to work seamlessly together (most of the time) on the same codebase. Everyone on a team can pull down a local version of the repo on GitHub, and then, as work is done, the code is committed and pushed from the developer’s local repo and added to the repo on GitHub.              
 1. What is HTTP protocol and how it works?    
  HTTP is the underlying protocol used by the World Wide Web and this protocol defines how messages are formatted and transmitted, and what actions Web servers and browsers should take in response to various commands.   
 1. HTTP method  
