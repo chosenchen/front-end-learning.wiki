@@ -5,7 +5,7 @@ needs two element: the server and the local copy of the file.
 but, requires you to be connected to the central repo;   
 requires you to resolve conflicts manually.   
 1. GIT:    
-distributed version controll, which keep track of difference in the file system, it records who made what changes and when; revert back at any time;     
+distributed version controll system, which keep track of difference in the file system, it records who made what changes and when; revert back at any time;     
 coordinated work between multiple developers;      
 local and remote repos.  
 1. git and gitHub        
