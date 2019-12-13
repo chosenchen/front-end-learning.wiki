@@ -87,7 +87,7 @@ form: submit all the data on the form.
 `table {`
   `border: 1px solid black;`
 `}`
-1. input type="submit" | input type="button"  | <button></button>   
+1. <input type="submit"> | <`input type="button"> ` | `<button></button> `  
 will trigger submit event, button not.   
 button tag could contain something inside.   
 1. input name="x" and label for="x"    
