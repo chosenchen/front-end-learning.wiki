@@ -80,7 +80,7 @@ mobile-first strategy: add  @media screen and (min-width: 800px)
     `transform: translate(-50%, -50%);`   
 `}`    
 `margin：auto;` only for horizontally centered.    
-`flexbox: justify-content: center; align items: center;`     
+`flexbox: dispaly: flex; justify-content: center; align-items: center;`     
 `text-aligh: center `  for text.
 1. form, table, input  
 form: submit all the data on the form.
