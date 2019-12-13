@@ -35,8 +35,15 @@ meta tag and media query.
 1. Describe pseudo-elements and discuss what they are used for   
 A CSS pseudo-element is used to style specified parts of an element.   
 For example, it can be used to:   
-Style the first letter, or line, of an element    
-Insert content before, or after, the content of an element    
+Style the first letter, or line, of an element.  
+Insert content before, or after, the content of an element.
+`p::first-letter {`
+  `color: #ff0000;`
+  `font-size: xx-large;`
+`}   `
+`h1::before {`
+  `content: url(smiley.gif);`
+`}  //[emoji]This is a heading. ` 
 1. Responsive image in HTML5  
 `img {`
   `width: 100%;`
@@ -53,13 +60,12 @@ Insert content before, or after, the content of an element
 **absolute**: An element with position: absolute; is positioned relative to the nearest **positioned ancestor**.(must positioned except static).  
 **sticky**: An element with `position: sticky;` is positioned based on the user's scroll position.  toggles between relative and fixed. (`position: sticky; top:0;` )     
 Elements are then positioned using the top, bottom, left, and right properties. However, these properties will not work unless the position property is set first. 
- 
+
 1. CSS Z-index   
 z-index property specifies the stack/layer order of an element. default is 0. z-index:1 layer set on the top.       
 1. Display:none vs visibility: hidden    
 display property to none. hides an element, the page will be displayed as if the element is not there.    
 visibility:hidden; also hides an element. However, the element will still take up the same space as before. The element will be hidden, but still affect the layout.    
-
 1. What kind of grid system did u use before
 1. coding a website to be responsive vs using a mobile-first strategy
 website responsive: add @media screen and (max-width: 800px)  
