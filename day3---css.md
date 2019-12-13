@@ -84,24 +84,26 @@ mobile-first strategy: add  @media screen and (min-width: 800px)
 `text-aligh: center `  for text.
 1. form, table, input  
 form: submit all the data on the form.
-`<table style="width:100%">`
-  `<tr>`
-    `<th>Firstname</th>`
-    `<th>Lastname</th>`
-    `<th>Age</th>`
-  `</tr>`
-  `<tr>`
-    `<td>Jill</td>`
-    `<td>Smith</td>`
-    `<td>50</td>`
-  `</tr>`
-  `<tr>`
-    `<td>Eve</td>`
-    `<td>Jackson</td>`
-    `<td>94</td>`
-  `</tr>`
-`</table>`
-1. <input type="submit"> | <`input type="button"> ` | `<button></button> `  
+```
+<table style="width:100%">
+  <tr>
+    <th>Firstname</th>
+    <th>Lastname</th>
+    <th>Age</th>
+  </tr>
+  <tr>
+    <td>Jill</td>
+    <td>Smith</td>
+    <td>50</td>
+  </tr>
+  <tr>
+    <td>Eve</td>
+    <td>Jackson</td>
+    <td>94</td>
+  </tr>
+</table>
+```
+1. `<input type="submit">` vs <`input type="button"> ` vs `<button></button>`     
 will trigger submit event, button not.   
 button tag could contain something inside.   
 1. input name="x" and label for="x"    
