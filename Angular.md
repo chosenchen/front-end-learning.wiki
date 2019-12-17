@@ -25,3 +25,4 @@ event binding<br>
 two way binding:
 `<input [(ngModel)] = "ninjia.name">`
 
+directors
