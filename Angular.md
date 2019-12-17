@@ -22,4 +22,6 @@ string interpolation: `{{title}}`
 property binding: `<input [required] = 'expression'>`
 event binding
 
+two way binding:
+`<input [(ngModel)] = "ninjia.name">`
 
