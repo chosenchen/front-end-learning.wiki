@@ -29,8 +29,8 @@ D - Dependency Inversion Principle
 1. how do you organize your application?
 Domain based.
 
-1. CORS, SQL injection, XSS
+1. CORS, SQL injection, XSS<br>
 ***Cross-Origin Resource Sharing (CORS)*** is a mechanism that uses additional HTTP headers to tell browsers to give a web application running at one origin, access to selected resources from a different origin.<br>
 For security reasons, browsers restrict cross-origin HTTP requests initiated from scripts. For example, XMLHttpRequest and the Fetch API follow the same-origin policy. This means that a web application using those APIs can only request resources from the same origin the application was loaded from, unless the response from other origins includes the right CORS headers.<br>
-***SQL injection*** usually occurs when you ask a user for input, like their username/userid, and instead of a name/id, the user gives you an SQL statement that you will unknowingly run on your database. <br>
-
+***SQL injection*** is a code injection technique that might destroy your database. it usually occurs when you ask a user for input, like their username/userid, and instead of a name/id, the user gives you an SQL statement that you will unknowingly run on your database. <br>
+***Cross-Site Scripting (XSS)*** attacks are a type of injection, in which malicious scripts are injected into otherwise benign and trusted websites. XSS attacks occur when an attacker uses a web application to send malicious code, generally in the form of a browser side script, to a different end user.<br>
