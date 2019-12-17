@@ -11,6 +11,8 @@ superset of JavaScript<br>
 very similar to javascript, with a few additions:<br>
 types; classes; more..<br>
 
+cannot change the type of a variable.
+
 
 
 
