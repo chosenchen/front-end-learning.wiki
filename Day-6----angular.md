@@ -8,12 +8,23 @@ Minification is the process of minimizing code and markup in your web pages and 
 1. bundling
 >Bundling and minification are two techniques you can use in ASP.NET 4.5 to improve request load time. Bundling and minification improves load time by reducing the number of requests to the server and reducing the size of requested assets (such as CSS and JavaScript.)
 [Bundling and minification](https://docs.microsoft.com/en-us/aspnet/mvc/overview/performance/bundling-and-minification)
-1. typescript
-1. compilation
-1. transpilation
+1. typescript  
+The main benefit of Typescript is that it offers the ability to add static types to your Javascript code. Javascript is a dynamically typed language, which is one of its best or one of its worst features, depending on who you ask. Static typing allows you to catch errors earlier in the debugging process.   
+1. compilation and transpilation
+Compiler: is an umbrella term to describe a program that takes source code written in one language and produce a (or many) output file in some other language. In practice we mostly use this term to describe a compiler such as gcc which takes in C code as input and produces a binary executable (machine code) as output.   
+readable code to machine code;  
+Transpilers are also known as source-to-source compilers. So in essence they are a subset of compilers which take in a source code file and convert it to another source code file in some other language or a different version of the same language. The ouput is generally understandable by a human. This output still has to go through a compiler or interpreter to be able to run on the machine. 
+high level language to another high level language.  
 1. bootstrap(verb.)
+start, initiate;
 1. Module
-1. S.O.L.I.D
+1. S.O.L.I.D 
+S - Single-responsiblity principle  
+O - Open-closed principle  
+L - Liskov substitution principle  
+I - Interface segregation principle  
+D - Dependency Inversion Principle  
+[solid](https://scotch.io/bar-talk/s-o-l-i-d-the-first-five-principles-of-object-oriented-design)  
 1. Environment
 
 1. CORS, SQL injection, XSS
