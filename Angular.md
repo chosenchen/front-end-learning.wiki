@@ -5,6 +5,7 @@ written with TypeScript <br>
 ng new app-name<br>
 ng cd app-name<br>
 ng serve<br>
+ng generate component component-name <br>
 
 ### TypeScript
 superset of JavaScript<br>
