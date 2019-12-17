@@ -15,12 +15,12 @@ types; classes; more..<br>
 cannot change the type of a variable.
 ![compare](images/component.png)
 
-ng-content: display the content you write in a component tag.
-data binding: from the template to the component and from the component to the template.
-date flow into view:
-string interpolation: `{{title}}`
-property binding: `<input [required] = 'expression'>`
-event binding
+ng-content: display the content you write in a component tag.<br>
+data binding: from the template to the component and from the component to the template.<br>
+date flow into view:<br>
+string interpolation: `{{title}}`<br>
+property binding: `<input [required] = 'expression'>`<br>
+event binding<br>
 
 two way binding:
 `<input [(ngModel)] = "ninjia.name">`
