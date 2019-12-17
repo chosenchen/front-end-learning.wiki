@@ -1,1 +1,16 @@
-fdg
+Javascript framework for creating dynamic web apps;<br>
+component based `<nav>`<br>
+written with TypeScript <br>
+
+ng new app-name<br>
+ng cd app-name<br>
+ng serve<br>
+
+### TypeScript
+superset of JavaScript<br>
+very similar to javascript, with a few additions:<br>
+types; classes; more..<br>
+
+
+
+
