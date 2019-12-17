@@ -26,5 +26,7 @@ I - Interface segregation principle
 D - Dependency Inversion Principle  
 [solid](https://scotch.io/bar-talk/s-o-l-i-d-the-first-five-principles-of-object-oriented-design)  
 1. Environment
+1. how do you organize your application?
+Domain based.
 
 1. CORS, SQL injection, XSS
