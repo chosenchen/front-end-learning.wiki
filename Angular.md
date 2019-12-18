@@ -25,4 +25,5 @@ event binding<br>
 two way binding:
 `<input [(ngModel)] = "ninjia.name">`
 
-directors
+traverse object property in order:<br>
+`<th *ngFor = "let item of posts[0] | keyvalue: 0">{{item.key}}</th>`
