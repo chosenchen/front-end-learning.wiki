@@ -1,18 +1,15 @@
 system s/w - C
-OS driver, Driver
+OS, Driver
 
 application s/w
 STS, VLC, Piant
-
-1, standalone (JSE java standard edition)
-
+1. standalone (JSE java standard edition)
 when s/w which has to be installed before using them in the computer.
 eg. sts, ide
 2. web based (JEE java enterprise edition)
 facebook, gmail
 
 3. mobile (JME)
-
 
 Programming Models:
 1. structural (function)
@@ -29,6 +26,7 @@ process of binding variables and methods as a single entity.
 class
 adv:
 Maintenance.
+```
 class A {
 int a;
 int b;
@@ -37,7 +35,7 @@ void m1(){}
 void m2(){}
 
 }
-
+```
 syntax:
 datatype variableName;
 returntype methodName(){}
@@ -95,5 +93,31 @@ A --> C
 B --> C
 multiple not supported by java  ambiguity
 
+applicationName
+-src .java
+-bin commands
+-lib .jar
+-classes .class
+-resources 
+
+System.out.print('m1');
+System.out.println('m1');
+
+4.Polymorphism
+a single entity if it is exhibiting multiple behaviors.
+
+1. method overloading: (within class or subclass)
+if a method has same method declaration with different method signature.
+void m1(int a)
+void m1(int a, int b)
+2. method overriding: 
+a method has a same method declaration and  same signature.
+void m1(int a)
+void m1(int a)
+
+
+adv: flexibility
+1. static
+2. dynamic 
 
 
