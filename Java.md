@@ -120,4 +120,104 @@ adv: flexibility
 1. static
 2. dynamic 
 
+types of methods
+1. concrete: both declaration and definition. void m1(){}
+2. abstract method: only declaration, no definition.  void m1();
+
+abstract class: if a class is having both abstract methods and concrete methods.  
+abstract class employer{
+ void m1(){}
+ abstract void m2();
+}
+
+interface
+can only have abstract methods.
+interface IA{
+ void m1();
+ void m2();
+}
+
+interface IA{
+
+  public static final int i = 10;// final cannot be changed/reassigned/modified.
+
+  public abstract void m1();
+  public abstract void m2();
+
+}
+
+class Aimpl implements IA{
+public void m1(){
+System.out.println("m1 from Aimpl");
+}
+public void m2(){
+}
+}
+
+class and class: extends
+class and interface: implements
+interface and interface: extends
+
+
+class A extends B, C{} // not possible
+class A implements IA, IB extends B{
+} // possible
+
+abstract class A{
+  void m1(){};
+  void m2(){};
+}
+
+string
+string in Java is immutable(not changed/modified).
+$, _, Alphabets
+$path
+_path
+9path not valid
+
+String s1 = new String("def");
+alphabets = "acd";
+
+int
+class int
+
+classloader sub system
+
+memory area
+method Area:  store class level code
+Heap: store objects
+Java Stack: store main 
+PC register: will store address of next method
+Native Stack: native method will execute.
+
+Execution Engine
+JIT compiler:
+Interpreter:
+
+native interface
+
+Native Library
+
+string:
+1.stored in method area(string constant pool) 
+
+String str = "abc";  // unreferenced object/ waste object.
+str = "def";
+str = "abc" // check before creating an object, if there is same content, will refer to that object.
+
+new:
+1. stored in heap area
+
+String str = new String("hello"); // unreferenced object/ waste object.
+str = new String("bye");
+str = new String("hello"); // create another object. immutable class.
+
+other classes help create String;
+StringBuilder: nonsynchronized class; mutable
+StringBuffer: synchronized class; mutable
+
+StringBuilder sb = new StringBuilder("hello");
+sb = new SB("bye");
+StringBuffer sbuffer = new StringBuffer("hello");
+
 
