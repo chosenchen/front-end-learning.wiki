@@ -260,7 +260,113 @@ in Java, every class is a subclass of Object.
 garbage collector 
 cleaning the memory within the Java
 
-static
+static  - modifier
+
+class - No
+variable - yes
+method - yes
+
+3 types of variables: 
+1. static
+2. instance
+3. local
+
+class A {
+static int a; -static var
+int b; -instance var
+
+void m1(int a - parameters){
+ int a = 10; local
+}
+}
+
+byte 0
+short 0
+int 0
+long 0
+
+float 0.0
+double 0.0
+char space
+boolean  false
+
+static{
+}
+
+Object class, why do we have equals() and hashCode() methods and why do we override them.
+hashCode() logic address, generate a code bind to the object. It returns the hashcode value as an Integer. Hashcode value is mostly used in hashing based collections like HashMap, HashSet, HashTable….etc. This method must be overridden in every class which overrides equals() method.
+equals() check whether two objects are equal or not. Deep Comparison
+
+
+collections - group of objects in a single entity
+
+int a = 10;
+int s1 = 100;
+
+arrays
+int[] arr = new int[1000];
+1.arrays are fixed in size.
+2.homogeneous
+3.arrays are not having predefined data structure support
+
+collections Api
+
+collection(I)
+List: ArrayList, LinkedList  //duplicates are allowed. order guaranteed
+Set: HashSet, //duplicates are not allowed. order not guaranteed
+
+Map(I): HashMap
+
+### ArrayList
+
+ArrayList list = new ArrayList(); //10
+ArrayList list = new ArrayList(int capacity);
+
+list.add(object);
+list.remove(object);
+list.isEmpty();
+list.clear();
+list.contains(object);
+list.get(index);
+[java SE7](https://docs.oracle.com/javase/7/docs/api/index.html?java/util/Collection.html)
+**Ad: fast in search operation**
+**dis: slow in insertions and deletion.**
+
+### LinkedList
+LinkedList list = new LinkedList();
+DataStructure
+**Ad: fast in insertions and deletion.**
+**dis: slow in search operation**
+
+HashSet hs = new HashSet();
+hs.add(10);
+hs.add(20);
+hs.add(10);
+
+DS
+
+Map 
+if we want to store elements as key and value pair.
+HashMap hs = new HashMap();
+map.put("s1", 10);
+map.put("s2", 20);
+map.get(s1);
+map.size();
+map.containsKey("s1");
+List keys = map.KeySet();
+keys.iterator();
+
+List values = map.values();
+
+
+internal
+linear chaining
+quadratic probing
+linear probing
+
+
+
+
 
 
 
