@@ -220,4 +220,48 @@ StringBuilder sb = new StringBuilder("hello");
 sb = new SB("bye");
 StringBuffer sbuffer = new StringBuffer("hello");
 
+Exception:
+
+checked exceptions: mandatory to handle;
+unchecked exceptions: runtime Exception/compiler. not mandatory.
+
+try
+catch
+finally
+throws
+throw
+
+try{
+  code which causes an exception
+}
+
+exception hierarchy
+    Throwable
+Exception   error
+HeapMemoryOutofBoundError
+ 
+
+final vs. finally vs. finalize
+final is a modifier. 
+used for creating constants in Java.
+
+class - y  final class cannot be inherited
+variable - y  final variable cannot be changed.
+methods - y
+blocks - n
+constructors - n
+
+finally is a block.
+we use finally block for closing resources.
+
+finalize is a method which there in Object. 
+in Java, every class is a subclass of Object.
+
+garbage collector 
+cleaning the memory within the Java
+
+static
+
+
+
 
