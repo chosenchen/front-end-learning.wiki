@@ -45,6 +45,69 @@ how many objects are created and which
 5. global session
 
 
+Spring Boot
+is a module 
+pre defined class provided by spring
+custom classes written by dev
+we need to provide info about our classes to spring IOC.
+
+```
+class Employee{
+ public String name;
+ public String int empId;
+}
+
+@Respository
+class EmployeeDB{
+ @Autowired
+ private JdbcTemplate jdbcTemplate;
+ public boolean insertEmp(Employee emp){
+  jdbcTemplate.save(emp);
+}
+}
+
+@Configuration
+class DBConfig{
+public JbbcTemplate jdbcTemplate(DataSource dataSource){
+  @Bean
+  return new JdbcTemplate(dataSource);
+}
+
+@Bean
+public DataSource dataSource(){
+ BasicDataSource ds = new BasicDataSource();
+ ds.setUrl("jdbc://mysql/localhost:3306/mydb");
+ ds.setDriverClass("com.mysql.mysqlDriver");
+ ds.setUserName("root");
+ ds.setPwd("root");
+
+ return ds;
+}
+}
+```
+
+create the application
+web based
+ApplicationName
+| -src
+| - WEB - INF(private folder)
+   |- classes
+   |- web.xml(deployment descriptor)
+   |- lib
+   |- 
+
+#2 we have get the dependencies that are needed for the application
+#3 we need to set the classpath
+#4 we create our  classes
+#5 we need to configure the classes and spring based classes
+#6 package .jar .war .ear
+#7 deploy server(application server)tomcat, weblogic, websphere, jboss
+
+[springInitializr](https://start.spring.io/)
+
+maven: like npm, all dependencies related to Java.
+snapshot: under testing
+group, artifact, version
 
 
 
