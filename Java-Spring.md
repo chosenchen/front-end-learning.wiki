@@ -35,7 +35,7 @@ Calendar c = Calendar.getInstance();
 <img src="images/springFramework.png">
 ## What is a Core Container 
 
-`[spring core container](https://www.tutorialspoint.com/spring/spring_architecture.htm)`
+[core container](https://www.tutorialspoint.com/spring/spring_architecture.htm)
 
 
 ## Types of DI
