@@ -1,4 +1,4 @@
-# Spring Framework - In par with JEE
+# Spring Framework - In par with JEE 
 
 [Spring](https://www.cnblogs.com/wmyskxz/p/8820371.html)
 
@@ -33,30 +33,66 @@ Calendar c = Calendar.getInstance();
 # Basic Concepts
 
 <img src="images/springFramework.png">
+
 ## What is a Core Container 
 
 [core container](https://www.tutorialspoint.com/spring/spring_architecture.htm)
 
+The Core Container consists of the Core, Beans, Context, and Expression Language modules the details of which are as follows −
 
-## Types of DI
+* The Core module provides the fundamental parts of the framework, including the IoC and Dependency Injection features.
 
-constructor
-setter
+* The Bean module provides BeanFactory, which is a sophisticated implementation of the factory pattern.
+
+* The Context module builds on the solid base provided by the Core and Beans modules and it is a medium to access any objects defined and configured. The ApplicationContext interface is the focal point of the Context module.
+
+* The SpEL module provides a powerful expression language for querying and manipulating an object graph at runtime.
+
+## Introduction to IOC 
+Inversion of Control (IoC) component addresses this concern by providing a formalized means of composing disparate components into a fully working application ready for use.
+不是什么技术，而是一种设计思想，就是将原本在程序中手动创建对象的控制权，交由Spring框架来管理。
+
+## Dependency Injection
+### Types of DI
+#### constructor
+Constructor-based DI is accomplished when the container invokes a class constructor with a number of arguments, each representing a dependency on the other class.
+```
+public class TextEditor {
+   private SpellChecker spellChecker;
+   
+   public TextEditor(SpellChecker spellChecker) {
+      this.spellChecker = spellChecker;
+   }
+}
+```
+#### setter
+Setter-based DI is accomplished by the container calling setter methods on your beans after invoking a no-argument constructor or no-argument static factory method to instantiate your bean.
 
 compulsory dependency  - const
 optional  - setter
 
-Bean Scopes
-how many objects are created and which
+## Bean Scopes
+The objects that form the backbone of your application and that are managed by the Spring IoC container are called beans.
 
-1. singleton *  design pattern: how to make a object to be created only once for a class. 
-2. prototype *
+1. singleton *  if you want Spring to return the same bean instance each time one is needed (default).
+2. prototype * produce a new bean instance each time one is needed
 3. request
 4. session
 5. global session
 
+## Bean Auto wiring
 
-Spring Boot
+The Spring container can autowire relationships between collaborating beans without using <constructor-arg> and <property> elements, which helps cut down on the amount of XML configuration you write for a big Spring-based application.
+
+[Spring - Beans Auto-Wiring](https://www.tutorialspoint.com/spring/spring_beans_autowiring.htm)
+
+## Spring Core Annotations
+
+[spring-framework-annotations](https://springframework.guru/spring-framework-annotations/)
+
+
+# Spring Boot
+
 is a module 
 pre defined class provided by spring
 custom classes written by dev
@@ -107,12 +143,12 @@ ApplicationName
    |- lib
    |- 
 
-#2 we have get the dependencies that are needed for the application
-#3 we need to set the classpath
-#4 we create our  classes
-#5 we need to configure the classes and spring based classes
-#6 package .jar .war .ear
-#7 deploy server(application server)tomcat, weblogic, websphere, jboss
+#2 we have get the dependencies that are needed for the application<br>
+#3 we need to set the classpath<br>
+#4 we create our  classes<br>
+#5 we need to configure the classes and spring based classes<br>
+#6 package .jar .war .ear<br>
+#7 deploy server(application server)tomcat, weblogic, websphere, jboss<br>
 
 [springInitializr](https://start.spring.io/)
 
