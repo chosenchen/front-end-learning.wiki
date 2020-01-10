@@ -1,11 +1,14 @@
 # Spring Framework - In par with JEE
 
-Struts only support web application development.
+[Spring](https://www.cnblogs.com/wmyskxz/p/8820371.html)
 
-- loosely coupled framework: not making objects binding each other.
-adv: 
-make your framework versatile - easily integrate other frameworks.
-noninvasive - even though the framework is removing, still works.
+Struts only support web application development.
+[difference-between-spring-struts-hibernate-javaserver-faces-tape](https://stackoverflow.com/questions/2841212/what-is-the-difference-between-spring-struts-hibernate-javaserver-faces-tape)<br>
+Spring is a framework for dependency-injection which is a pattern that allows to build very decoupled systems.<br>
+loosely coupled framework: not making objects binding each other.<br>
+**Adv**: <br>
+1. make your framework versatile （通用的）- easily integrate other frameworks.<br>
+2. noninvasive - even though the framework is removing, still works.<br>
 
 modiler framework
 
@@ -14,20 +17,25 @@ Object obj = new Object();
 Calendar c = Calendar.getInstance();
 
 
-strategy design pattern
+## strategy design pattern
 1. Always design to interfaces never talk to concrete classes.
 
 2. code should be open for extension closed for modification.
 
 3. Favour composition over inheritance
 
-iwc
+## iwc
 
 1. programatic
 2. configuration
 3. annotation based
 
-Types of DI
+# Basic Concepts
+
+<img src="images/springFramework.png">
+## What is a Core Container
+
+## Types of DI
 
 constructor
 setter
