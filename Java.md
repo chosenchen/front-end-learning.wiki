@@ -193,7 +193,7 @@ _path<br>
 
 two ways to declare a string: <br>
 `String s1 = new String("def");`<br>
-`alphabets = "acd";`<br>
+`String alphabets = "acd";`<br>
 
 <img src="https://javatutorial.net/wp-content/uploads/2017/10/jvm-architecture.png" alt="jvm-architecture" title="jvm-architecture" width="500" />
 
@@ -234,59 +234,62 @@ StringBuilder sb = new StringBuilder("hello");
 sb = new SB("bye");
 StringBuffer sbuffer = new StringBuffer("hello");
 ```
+When to use which one :
 
+If a string is going to remain constant throughout the program, then use **String** class object because a String object is immutable.<br>
+If a string can change (example: lots of logic and operations in the construction of the string) and will only be accessed from a single thread, using a **StringBuilder** is good enough.<br>
+If a string can change, and will be accessed from multiple threads, use a **StringBuffer** because StringBuffer is synchronous so you have thread-safety.<br>
 
-Exception:
-
-checked exceptions: mandatory to handle;
-unchecked exceptions: runtime Exception/compiler. not mandatory.
+# Exception handling try-catch-finally
+checked exceptions: mandatory to handle;<br>
+unchecked exceptions: runtime Exception/compiler. not mandatory.<br>
 
 try
 catch
 finally
 throws
 throw
-
+```
 try{
   code which causes an exception
 }
+```
 
-exception hierarchy
-    Throwable
-Exception   error
-HeapMemoryOutofBoundError
+## exception hierarchy
+    Throwable<br>
+Exception   error<br>
+HeapMemoryOutofBoundError<br>
  
 
-final vs. finally vs. finalize
-final is a modifier. 
-used for creating constants in Java.
+## final vs. finally vs. finalize
+### final is a modifier, used for creating constants in Java.
 
-class - y  final class cannot be inherited
-variable - y  final variable cannot be changed.
-methods - y
-blocks - n
-constructors - n
+class - y  final class cannot be inherited<br>
+variable - y  final variable cannot be changed.<br>
+methods - y<br>
+blocks - n<br>
+constructors - n<br>
 
-finally is a block.
+### finally is a block.
 we use finally block for closing resources.
 
-finalize is a method which there in Object. 
+### finalize is a method which there in Object. 
 in Java, every class is a subclass of Object.
 
-garbage collector 
+# garbage collector 
 cleaning the memory within the Java
 
-static  - modifier
+# static  - modifier
 
-class - No
-variable - yes
-method - yes
+class - No <br>
+variable - yes <br>
+method - yes <br>
 
-3 types of variables: 
+## 3 types of variables: 
 1. static
 2. instance
 3. local
-
+```
 class A {
 static int a; -static var
 int b; -instance var
@@ -295,46 +298,50 @@ void m1(int a - parameters){
  int a = 10; local
 }
 }
+```
+### Default
+byte 0 <br>
+short 0 <br>
+int 0 <br>
+long 0 <br>
 
-byte 0
-short 0
-int 0
-long 0
-
-float 0.0
-double 0.0
-char space
-boolean  false
+float 0.0<br>
+double 0.0<br>
+char space<br>
+boolean  false<br>
 
 static{
 }
 
-Object class, why do we have equals() and hashCode() methods and why do we override them.
-hashCode() logic address, generate a code bind to the object. It returns the hashcode value as an Integer. Hashcode value is mostly used in hashing based collections like HashMap, HashSet, HashTable….etc. This method must be overridden in every class which overrides equals() method.
-equals() check whether two objects are equal or not. Deep Comparison
+# Object class, why do we have equals() and hashCode() methods and why do we override them.
+## hashCode() 
+logic address, generate a code bind to the object. It returns the hashcode value as an Integer. Hashcode value is mostly used in hashing based collections like HashMap, HashSet, HashTable….etc. This method must be overridden in every class which overrides equals() method.
+## equals() 
+check whether two objects are equal or not. Deep Comparison
 
 
-collections - group of objects in a single entity
+# collections 
+- group of objects in a single entity
 
 int a = 10;
 int s1 = 100;
 
-arrays
-int[] arr = new int[1000];
+## arrays
+`int[] arr = new int[1000];`<br>
 1.arrays are fixed in size.
 2.homogeneous
 3.arrays are not having predefined data structure support
 
-collections Api
+## collections Api
 
-collection(I)
-List: ArrayList, LinkedList  //duplicates are allowed. order guaranteed
-Set: HashSet, //duplicates are not allowed. order not guaranteed
+### collection(I)<br>
+List: ArrayList, LinkedList  //duplicates are allowed. order guaranteed<br>
+Set: HashSet, //duplicates are not allowed. order not guaranteed<br>
 
-Map(I): HashMap
+### Map(I): HashMap
 
-### ArrayList
-
+# ArrayList
+```
 ArrayList list = new ArrayList(); //10
 ArrayList list = new ArrayList(int capacity);
 
@@ -344,25 +351,31 @@ list.isEmpty();
 list.clear();
 list.contains(object);
 list.get(index);
+```
 [java SE7](https://docs.oracle.com/javase/7/docs/api/index.html?java/util/Collection.html)
-**Ad: fast in search operation**
-**dis: slow in insertions and deletion.**
+**Ad: fast in search operation** <br>
+**dis: slow in insertions and deletion.** <br>
 
-### LinkedList
-LinkedList list = new LinkedList();
-DataStructure
-**Ad: fast in insertions and deletion.**
-**dis: slow in search operation**
+# LinkedList
+`LinkedList list = new LinkedList();`
 
+## DataStructure
+**Ad: fast in insertions and deletion.** <br>
+**dis: slow in search operation** <br>
+
+# HashSet
+```
 HashSet hs = new HashSet();
 hs.add(10);
 hs.add(20);
 hs.add(10);
+``
 
-DS
+## DS
 
-Map 
+# Map 
 if we want to store elements as key and value pair.
+```
 HashMap hs = new HashMap();
 map.put("s1", 10);
 map.put("s2", 20);
@@ -373,7 +386,7 @@ List keys = map.KeySet();
 keys.iterator();
 
 List values = map.values();
-
+```
 
 internal
 linear chaining
