@@ -109,5 +109,9 @@ maven: like npm, all dependencies related to Java.
 snapshot: under testing
 group, artifact, version
 
-
+bootstraping
+auto configurations
+boiler plate
+starters
+production classes
 
