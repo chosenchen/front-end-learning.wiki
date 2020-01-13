@@ -162,3 +162,58 @@ boiler plate
 starters
 production classes
 
+# Webservices
+webservice is used for developing interoperable distributed application.
+
+DA: 
+4 gb Ram  - 1000$
+2.3GHZ processor  - 2500$
+
+1 - 10 Req
+
+8 GB - 2000$
+3.4 GHZ -3500$
+
+100 - 10mins
+
+100 - 8 mins
+
+16 GB - 4000$
+5.0GHZ - 10000$
+
+100 - 7 mins
+
+CORBA - MOM server
+        scripting
+        security
+        JMS
+        
+RMI - classes
+      security
+      Mail
+
+EJB - beans
+
+Java Syntax
+Java Objects
+Java
+
+.net Objects
+.net
+
+WSI
+BP 1.0 Specification
+JAX-RPC API
+SI
+Axis 1.0
+oracle web logic
+IBM websphere
+
+BP 1.1
+JAX-WS API
+RI
+
+Apache Axix 2
+apache cfx
+
+
