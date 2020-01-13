@@ -219,3 +219,38 @@ apache cfx
 Resource
 
 ProductIntventory
+
+Java 8 features
+
+what is Lambda Expression?
+LE is a anonymous function
+no name
+return type
+modifiers
+
+(a, b) -> {}
+a -> {
+ System.out.println("lambda Expression");
+ System.out.println("lambda Expression");
+}
+
+public int add(int a, int b){
+  return a + b;
+}
+
+(a, b) -> a + b ;
+
+
+Functional Interface
+interface IAdd{
+ int add(int a, int b);
+}
+
+Streams
+
+filter
+map
+foreach
+
+List<Integer> marks = new AL<Integer>();
+marks.stream.filter(marks -> marks >= 40);
