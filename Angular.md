@@ -89,11 +89,17 @@ Observable are just that — things you wish to observe and take action on. Angu
 promise:A Promise handles a single event when an async operation completes or fails.<br>
 observable: An Observable is like a Stream (in many languages) and allows to pass zero or more events where the callback is called for each event.Observable also has the advantage over Promise to be cancelable. [what-is-the-difference-between-promises-and-observables](https://stackoverflow.com/questions/37364973/what-is-the-difference-between-promises-and-observables)
 
-1. What is bootstrapping module
+1. What is bootstrapping module<br>
+The application launches by bootstrapping the root AppModule, which is also referred to as an entryComponent. Among other things, the bootstrapping process creates the component(s) listed in the bootstrap array and inserts each one into the browser DOM.
+
 1. What are angular component life cycle hooks?
 1. Why should ngOnInit be used, if we already have a constructor?
 1. How to bundle an Angular app for production?
-1. What is difference between “declarations”,”providers” and “import” in NgModule?
+1. What is difference between “declarations”,”providers” and “import” in NgModule?<br>
+imports makes the exported declarations of other modules available in the current module<br>
+declarations are to make directives (including components and pipes) from the current module available to other directives in the current module. Selectors of directives, components or pipes are only matched against the HTML if they are declared or imported.<br>
+providers are to make services and values known to DI (dependency injection). They are added to the root scope and they are injected to other services or directives that have them as dependency.
+
 1. What is Reactive programming and how to use it with Angular?
 1. Why would you use a spy in a test?
 1. What is TestBed?
