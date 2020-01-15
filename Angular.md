@@ -34,16 +34,61 @@ traverse object property in order:<br>
 The Angular router’s navigation guards allow to grant or remove access to certain parts of the navigation. Another route guard, the CanDeactivate guard, even allows you to prevent a user from accidentally leaving a component with unsaved changes.
 
 1. What is a module in angular, and what does it contain?  
-In Angular, a module is a mechanism to group components, directives, pipes and services that are related, in such a way that can be combined with other modules to create an application. An Angular application can be thought of as a puzzle where each piece (or each module) is needed to be able to see the full picture.
+In Angular, a **module** is a mechanism to group components, directives, pipes and services that are related, in such a way that can be combined with other modules to create an application. An Angular application can be thought of as a puzzle where each piece (or each module) is needed to be able to see the full picture.
 
-1. What are pipes? Give me an customized Pipe example that u write for your most recent project
-1. Differences between Angular JS /angular 4 /angular 6
-1. What is a component? Why would you use it.
-1. Difference between component and directive.
-1. What is a service in angular, and when will you use it.
-1. How can I select an element in a component template?
-1. How would you protect a component being activated through the router?
-1. What is an observable? Observable vs Promise
+1. What are pipes? Give me an customized Pipe example that u write for your most recent project<br>
+A **pipe** is a class decorated with pipe metadata. The pipe class implements the PipeTransform interface's transform method that accepts an input value followed by optional parameters and returns the transformed value. A pipe takes in data as input and transforms it to a desired output. built-in pipes: date, uppercase, keyvalue: originalOrder<br>
+customized pipe:  shrink(if the text content is too long only display the first 10 words), reverseStr, adds a string before and after our provided string;
+
+1. Differences between Angular JS /angular 4 /angular 6<br>
+AngularJS: based on JavaScript, architecture uses the model-view-controller design.
+angular2: complete rewrite of its counterpart, component based approach, typescript.
+angular4: typescript based open-source and front-end web app development framework, enhancement of structural directives of ngif and ngFor, use if/else design syntax for your templates.
+angular 6: it has a closure compiler that generated small bundles. It provides added support for native elements.<br>
+[angular-versions-difference](https://mindmajix.com/angular-versions)
+
+1. What is a component? Why would you use it.<br>
+**Components** are basically classes that interact with the .html file of the component, which gets displayed on the browser. <br>
+Reusability, since every component is normally independent of other components and can easily be pluggable into the application. enhance development speed and easy integration.
+
+1. Difference between component and directive.<br>
+**Component** is a tree structure for the application. It interacts with HTML file and performs the data-bind. Components are a subset of directives.<br>
+**Directives** are simply the instructions in DOM. It specifies how to place your components and business logic in Angular. It is also a class. But, Decorator (@ Directive) makes it a Directive to stand out and perform its operations.<br>
+There are three types of Directives in Angular:<br>
+Component Directive<br>
+Structural Directive: ngIf, ngFor<br>
+Attribute Directive: ngClass, ngStyle<br>
+[components-vs-directives-in-angular](https://www.agiratech.com/components-vs-directives-in-angular/)
+
+1. What is a service in angular, and when will you use it.<br>
+Angular services are singleton objects which get instantiated only once during the lifetime of an application. They contain methods that maintain data throughout the life of an application.<br>
+The separation of concerns is the main reason. functions can be invoked from any component of Angular, like Controllers, Directives, etc. This helps in dividing the web application into small, different logical units which can be reused.<br>
+[what-is-a-service-in-angular-js-why-to-use-it](https://dzone.com/articles/what-is-a-service-in-angular-js-why-to-use-it)
+
+1. How can I select an element in a component template?<br>
+Instead of injecting ElementRef and using querySelector or similar from there, a declarative way can be used instead to access elements in the view directly:<br>
+`<input #myname>`<br>
+`@ViewChild('myname') input; `<br>
+`ngAfterViewInit() {`
+  `console.log(this.input.nativeElement.value);`
+`}`<br>
+[how-can-i-select-an-element-in-a-component-template](https://stackoverflow.com/questions/32693061/how-can-i-select-an-element-in-a-component-template)
+
+1. How would you protect a component being activated through the router?<br>
+There are four different guard types we can use to protect our routes:
+* CanActivate - Decides if a route can be activated
+* CanActivateChild - Decides if children routes of a route can be activated
+* CanDeactivate - Decides if a route can be deactivated
+* CanLoad - Decides if a module can be loaded lazily<br>
+[guards-in-angular-2.html](https://blog.thoughtram.io/angular/2016/07/18/guards-in-angular-2.html)<br>
+[router-guards](https://codecraft.tv/courses/angular/routing/router-guards/)
+
+1. What is an observable? Observable vs Promise<br>
+[angular-and-observable](https://medium.com/fuzzycloud/angular-and-observable-4bf890b2a282)<br>
+Observable are just that — things you wish to observe and take action on. Angular uses the Observer pattern which simply means — Observable objects are registered, and other objects observe (in Angular using the subscribe method) them and take action when the observable object is acted on in some way. They are similar to promises, but with some differences. Promises execute once and then are done. Observable continue to be observed after the event occurs. Observable can also be cancelled (you can stop observing an object during runtime). Promises cannot be cancelled — which makes sense, since you’re only executing the promise one time.<br>
+promise:A Promise handles a single event when an async operation completes or fails.<br>
+observable: An Observable is like a Stream (in many languages) and allows to pass zero or more events where the callback is called for each event.Observable also has the advantage over Promise to be cancelable. [what-is-the-difference-between-promises-and-observables](https://stackoverflow.com/questions/37364973/what-is-the-difference-between-promises-and-observables)
+
 1. What is bootstrapping module
 1. What are angular component life cycle hooks?
 1. Why should ngOnInit be used, if we already have a constructor?
