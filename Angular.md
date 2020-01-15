@@ -30,10 +30,12 @@ traverse object property in order:<br>
 
 # FAQ on Angular: 
 
-1. What are Route Guards in Angular?
+1. What are Route Guards in Angular?<br>
+The Angular router’s navigation guards allow to grant or remove access to certain parts of the navigation. Another route guard, the CanDeactivate guard, even allows you to prevent a user from accidentally leaving a component with unsaved changes.
 
+1. What is a module in angular, and what does it contain?  
+In Angular, a module is a mechanism to group components, directives, pipes and services that are related, in such a way that can be combined with other modules to create an application. An Angular application can be thought of as a puzzle where each piece (or each module) is needed to be able to see the full picture.
 
-1. What is a module in angular, and what does it contain?
 1. What are pipes? Give me an customized Pipe example that u write for your most recent project
 1. Differences between Angular JS /angular 4 /angular 6
 1. What is a component? Why would you use it.
