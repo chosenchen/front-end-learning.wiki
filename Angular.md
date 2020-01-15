@@ -121,3 +121,61 @@ providers are to make services and values known to DI (dependency injection). Th
 1. What is the difference between authentication and authorization?
 1. How do you do JWT authentication?
 1. How do you do authorization in Angular?
+
+
+# software development lifecycle(SDLC) 
+
+Requirement Gathering -> analysis -> Development -> Testing -> deployment -> Requirement...
+
+Requirement Gathering(product backlog): product owner, end users, stakeholders.
+
+Team Member ( 8 - 13): 20% Business Analyst(1:2), 60% Developers, 20% QA(quality assurance) Testers, Project manager, Scrum Master(calculate efficiency)
+
+Analysis: understand how to develop, how long, cost,
+
+Design: involved, architectures/design pattern   decision (ngrx for state management)
+
+Development: mainly involved, unit testing. white-box testing.
+blackbox testing.  
+
+Agile methodology
+Agile scrum 
+at the beginning waterfall  inflexible 
+Sprint line (2 week/ 3 week) 
+      patch(6 - 5 sprints)
+Sprint Planning meeting: who will get the which requirement/user stories, commit
+Sprint Standup meeting: what you did yesterday, what you plan to do today, do you have any dependency?
+Sprint Review meeting: demo, what you did this week
+sprint Retrospecture Meeting: talk about how sprint works, how to increase the efficiency.  once a sprint
+Grooming Meeting: clarify the requirement.  every week.
+code review: one commits, one review.
+
+JIRA
+project tracking tool.
+notify others what to do.
+
+CICD (continuously integration, continuously deployment) tools
+commit, 
+genkins
+
+Master -- stable
+e.g. Feature Branch after finishing sprint, merge to the master.
+
+how to do production bug/errors?
+freeze 1.0.0
+same 
+
+# Environment:
+DEV: 
+Integration Server: test end to end connect front end and back end
+QA Server: work independently to avoid issues
+UAT Server: user acceptance testing.
+-> PRODUCTION
+
+
+
+
+
+
+
+
