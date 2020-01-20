@@ -90,7 +90,7 @@ promise:A Promise handles a single event when an async operation completes or fa
 observable: An Observable is like a Stream (in many languages) and allows to pass zero or more events where the callback is called for each event.Observable also has the advantage over Promise to be cancelable. [what-is-the-difference-between-promises-and-observables](https://stackoverflow.com/questions/37364973/what-is-the-difference-between-promises-and-observables)
 
 1. What is bootstrapping module<br>
-The application launches by bootstrapping the root AppModule, which is also referred to as an entryComponent. Among other things, the bootstrapping process creates the component(s) listed in the bootstrap array and inserts each one into the browser DOM.
+Every application has at least one Angular module, the root module that you bootstrap to launch the application is called as bootstrapping module. It is commonly known as AppModule. 
 
 1. What are angular component life cycle hooks?
 1. Why should ngOnInit be used, if we already have a constructor?
