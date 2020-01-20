@@ -92,35 +92,108 @@ observable: An Observable is like a Stream (in many languages) and allows to pas
 1. What is bootstrapping module<br>
 Every application has at least one Angular module, the root module that you bootstrap to launch the application is called as bootstrapping module. It is commonly known as AppModule. 
 
-1. What are angular component life cycle hooks?
+1. What are angular component lifecycle hooks?<br>
+[what-are-lifecycle-hooks-available](https://github.com/sudheerj/angular-interview-questions#what-are-lifecycle-hooks-available)
+
 1. Why should ngOnInit be used, if we already have a constructor?
-1. How to bundle an Angular app for production?
+[what-is-the-difference-between-constructor-and-ngoninit](https://github.com/sudheerj/angular-interview-questions#what-is-the-difference-between-constructor-and-ngoninit)
+it is preferred to move all of your Angular bindings to ngOnInit method. resuable method.
+```
+export class App implements OnInit{
+  constructor(){
+     //called first time before the ngOnInit()
+  }
+
+  ngOnInit(){
+     //called after the constructor and called  after the first ngOnChanges()
+  }
+}
+```
+1. How to bundle an Angular app for production?<br>
+The AOT compiler is part of a build process that produces a small, fast, ready-to-run application package, typically for production. It converts your Angular HTML and TypeScript code into efficient JavaScript code during the build phase before the browser downloads and runs that code.
+
 1. What is difference between “declarations”,”providers” and “import” in NgModule?<br>
+The NgModule decorator has three options<br>
+The imports option is used to import other dependent modules. The BrowserModule is required by default for any web based angular application<br>
+The declarations option is used to define components in the respective module<br>
+The bootstrap option tells Angular which Component to bootstrap in the application<br>
+
 imports makes the exported declarations of other modules available in the current module<br>
 declarations are to make directives (including components and pipes) from the current module available to other directives in the current module. Selectors of directives, components or pipes are only matched against the HTML if they are declared or imported.<br>
 providers are to make services and values known to DI (dependency injection). They are added to the root scope and they are injected to other services or directives that have them as dependency.
 
-1. What is Reactive programming and how to use it with Angular?
-1. Why would you use a spy in a test?
-1. What is TestBed?
-1. What is Protractor?
-1. What is AOT?
-1. What is Redux and how does it relate to an Angular App?
-1. What is Angular Universal?
-1. How do you perform Error handling for HttpClient?
-1. How do you do data binding in Angular?
-1. How to set headers for every request in Angular?
-1. How to detect a route change in Angular?
+1. What is Reactive programming and how to use it with Angular?<br>
+An Angular application is a reactive system. The user clicks on a button, the application reacts to this event and updates the model. The model gets updated, the application propagates the changes through the component tree.
+
+1. Why would you use a spy in a test?<br>
+asmine spies are used to track or stub functions or methods. Spies are an easy way to check if a function was called or to provide a custom return value. We can use spies to test components that depend on a service and avoid actually calling the service's methods to get a value.
+
+1. What is TestBed?<br>
+TestBed is an api for writing unit tests for Angular applications and it's libraries. Even though We still write our tests in Jasmine and run using Karma, this API provides an easier way to create components, handle injection, test asynchronous behaviour and interact with our application.
+
+1. What is Protractor?<br>
+Protractor is an end-to-end test framework for Angular and AngularJS applications. It runs tests against your application running in a real browser, interacting with it as a user would.
+
+1. What is AOT?<br>
+The AOT compiler is part of a build process that produces a small, fast, ready-to-run application package, typically for production. It converts your Angular HTML and TypeScript code into efficient JavaScript code during the build phase before the browser downloads and runs that code.
+
+1. What is Redux and how does it relate to an Angular App?<br>
+Redux is a state management tool.Redux is a predictable state container for JavaScript applications. It helps you write applications that behave consistently, run in different environments (client, server, and native), and are easy to test.
+
+1. What is Angular Universal?<br>
+Angular Universal is a server-side rendering module for Angular applications in various scenarios. This is a community driven project and available under @angular/platform-server package. Recently Angular Universal is integrated with Angular CLI.
+
+1. How do you perform Error handling for HttpClient?<br>
+```
+this.httpClient.get('https://jsonplaceholder.typicode.com/users').pipe(
+ map(response => response as UserResults),
+ catchError(err => throwError(err))
+)
+```
+1. How do you do data binding in Angular?<br>
+i.From the Component to the DOM: Interpolation: {{ value }}<br>
+Property binding: [property]=”value”<br>
+ii. From the DOM to the Component: Event binding: (event)=”function”: <br>
+iii. Two-way binding: Two-way data binding: [(ngModel)]=”value”:<br>
+
+1. How to set headers for every request in Angular?<br>
+To set headers for every request in Angular, we will create a class that implements HttpInterceptor. Once the interceptor is created, we need to declare it in providers of our app.module.ts.
+
+1. How to detect a route change in Angular?<br>
+In Angular7, you can subscribe to router to detect the changes. 
+
 1. Name some security best practices in Angular?
-1. What is tree-shaking?
-1. What are Subjects and what are the different types of Subjects?
-1. What is the difference between Subject and Observable?
-1. What is the difference between BehaviorSubject vs Subject?
-1. What is Content Projection in Angular?
-1. What is dependency injection and how does Angular incorporate dependency injection into its framework?
-1. What is the difference between authentication and authorization?
-1. How do you do JWT authentication?
-1. How do you do authorization in Angular?
+Prevent cross-site scripting (XSS).<br>
+Block HTTP-related vulnerabilities.<br>
+Avoid risky Angular APIs.<br>
+Don't customize Angular files.<br>
+Stay updated with the latest Angular library.
+
+1. What is tree-shaking? <br>
+Tree shaking is a step in a build process that removes unused code from a code base. Removing unused code can be thought as “tree shaking,” or you can visualize the physical shaking of a tree and the remaining dead leaves falling off of the tree.
+
+1. What are Subjects and what are the different types of Subjects?<br>
+An RxJS Subject is a special type of Observable that allows values to be multicasted to many Observers. While plain Observables are unicast (each subscribed Observer owns an independent execution of the Observable), Subjects are multicast.
+
+1. What is the difference between Subject and Observable?<br>
+Probably a more important distinction between Subject and Observable is that a Subject has state, it keeps a list of observers. On the other hand, an Observable is really just a function that sets up observation. While Subjects are Observables, Subjects also implement an Observer interface.
+
+1. What is the difference between BehaviorSubject vs Subject?<br>
+A BehaviorSubject holds one value. When it is subscribed it emits the value immediately. A Subject doesn't hold a value.
+1. What is Content Projection in Angular?<br>
+Content projection allows you to insert a shadow DOM in your component. To put it simply, if you want to insert HTML elements or other components in a component, then you do that using the concept of content projection. In Angular, you achieve content projection using `<ng-content></ng-content>`.
+
+1. What is dependency injection and how does Angular incorporate dependency injection into its framework?<br>
+Dependency injection (DI), is an important application design pattern in which a class asks for dependencies from external sources rather than creating them itself. Angular comes with its own dependency injection framework for resolving dependencies( services or objects that a class needs to perform its function).So you can have your services depend on other services throughout your application.
+
+1. What is the difference between authentication and authorization?<br>
+Authentication confirms your identity to grant access to the system. Authorization determines whether you are authorized to access the resources. 
+
+1. How do you do JWT authentication?<br>
+JSON Web Token (JWT) is an open standard (RFC 7519) that defines a compact and self-contained way for securely transmitting information between parties as a JSON object.
+
+1. How do you do authorization in Angular?<br>
+If they are logged in and authorized the canActivate() method reutrns true , otherwise it returns false and redirects the user to the login page. Angular route guards are attached to routes in the router config, this auth guard is used in app.routing.ts to protect the home page and admin page routes.
 
 
 # software development lifecycle(SDLC) 
