@@ -245,9 +245,35 @@ QA Server: work independently to avoid issues
 UAT Server: user acceptance testing.
 -> PRODUCTION
 
+authentication
+user-based:
+
+authorization
+
+encryption/decryption 加密/解密
+for safety. password
+encode/decode 编码/解码
+```
+HEADER:ALGORITHM & TOKEN TYPE
+{
+  "alg": "HS256",
+  "typ": "JWT"
+}
+PAYLOAD:DATA
+{
+  "sub": "1234567890",
+  "name": "John Doe",
+  "iat": 1516239022
+  "role": ["user", "manager", "admin"]
+}
+VERIFY SIGNATURE
+```
+why do we send JWT code again and again?
+Because Http is stateless. send the the request and get the response. then disconnect.
+put the jwt into the header of Http.
 
 
-
+### interceptor
 
 
 
