@@ -61,6 +61,7 @@ Attribute Directive: ngClass, ngStyle<br>
 [components-vs-directives-in-angular](https://www.agiratech.com/components-vs-directives-in-angular/)
 
 1. What is a service in angular, and when will you use it.<br>
+A service is used when a common functionality needs to be provided to various modules.
 Angular services are singleton objects which get instantiated only once during the lifetime of an application. They contain methods that maintain data throughout the life of an application.<br>
 The separation of concerns is the main reason. functions can be invoked from any component of Angular, like Controllers, Directives, etc. This helps in dividing the web application into small, different logical units which can be reused.<br>
 [what-is-a-service-in-angular-js-why-to-use-it](https://dzone.com/articles/what-is-a-service-in-angular-js-why-to-use-it)
