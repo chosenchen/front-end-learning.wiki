@@ -191,6 +191,7 @@ Authentication confirms your identity to grant access to the system. Authorizati
 
 1. How do you do JWT authentication?<br>
 JSON Web Token (JWT) is an open standard (RFC 7519) that defines a compact and self-contained way for securely transmitting information between parties as a JSON object.
+login - send request - if it is in database, created jwt code and wrapped in header, send back the response - decodeJWT and save the name and userid in the localStorage - then if client post an another request, use the jwt code in the header.
 
 1. How do you do authorization in Angular?<br>
 If they are logged in and authorized the canActivate() method reutrns true , otherwise it returns false and redirects the user to the login page. Angular route guards are attached to routes in the router config, this auth guard is used in app.routing.ts to protect the home page and admin page routes.
