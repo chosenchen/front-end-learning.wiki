@@ -85,6 +85,7 @@ There are four different guard types we can use to protect our routes:
 [router-guards](https://codecraft.tv/courses/angular/routing/router-guards/)
 
 1. What is an observable? Observable vs Promise<br>
+Observables are declarative which provide support for passing messages between publishers and subscribers in your application. <br>
 [angular-and-observable](https://medium.com/fuzzycloud/angular-and-observable-4bf890b2a282)<br>
 Observable are just that — things you wish to observe and take action on. Angular uses the Observer pattern which simply means — Observable objects are registered, and other objects observe (in Angular using the subscribe method) them and take action when the observable object is acted on in some way. They are similar to promises, but with some differences. Promises execute once and then are done. Observable continue to be observed after the event occurs. Observable can also be cancelled (you can stop observing an object during runtime). Promises cannot be cancelled — which makes sense, since you’re only executing the promise one time.<br>
 promise:A Promise handles a single event when an async operation completes or fails.<br>
