@@ -5,7 +5,7 @@
   inline `<div style="">`   first priority, hard to debug   
    override        
 1. What is CSS selector? Name some.   
-  In CSS, selectors are patterns used to select the element(s) you want to style.   with property.     
+  In CSS, selectors are patterns used to select the element(s) you want to style.   with property.<br>     
  `*` universal selector(everything)  classname, tagname.      
 1. SASS(SCSS)/LESS   
 Sass is a CSS pre-processor.It reduces repetition of CSS and saves time.   
@@ -18,17 +18,32 @@ parent: display; flex-direction; flex-wrap; justify-content; align-items;
 children: order; flex-grow(ratio/proportion);flex-shrink; flex-basis(width)    
 [guide to flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)     
 1. CSS Grid  
-It is a 2-dimensional system, meaning it can handle both columns and rows, unlike flexbox which is largely a 1-dimensional system.   
-`.container {`
-  `grid-template-columns: 1fr 1fr 1fr;`
-`}  `     
+It is a 2-dimensional system, meaning it can handle both columns and rows, unlike flexbox which is largely a 1-dimensional system.
+```   
+.container {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+```   
 [guide to grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
 1. CSS resetting   
 it is hard to remember every layout default styles. Using a CSS Reset, CSS authors can force every browser to have all its styles reset to null, thus avoiding cross-browser differences as much as possible. 
-`/* CSS Reset */`
-`#element { margin:0; padding:0; font-size:100%; line-height:1; }`
-`/* #element rules: */`
-`#element { margin:5px 0 10px; font-size:13px; line-height:1.5; }`
+```
+/* CSS Reset */
+#element { 
+margin:0; 
+padding:0; 
+font-size:100%; 
+line-height:1; 
+}
+```
+```
+/* #element rules: */
+#element { 
+margin:5px 0 10px; 
+font-size:13px; 
+line-height:1.5; 
+}
+```
 1. What is a Grid System in CSS?
 1. How would you approach fixing browser-specific styling issues?   
 meta tag and media query.   
@@ -37,22 +52,26 @@ A CSS pseudo-element is used to style specified parts of an element.
 For example, it can be used to:   
 Style the first letter, or line, of an element.  
 Insert content before, or after, the content of an element.
-`p::first-letter {`
-  `color: #ff0000;`
-  `font-size: xx-large;`
-`}   `
-`h1::before {`
-  `content: url(smiley.gif);`
-`}  //[emoji]This is a heading. ` 
+```
+p::first-letter {
+  color: #ff0000;
+  font-size: xx-large;
+}
+h1::before {
+  content: url(smiley.gif);
+}  //[emoji]This is a heading. 
+```
 1. Responsive image in HTML5  
-`img {`
-  `width: 100%;`
-  `height: auto;`
-`}`
-`img {`
-  `max-width: 100%;`
-  `height: auto;`
-`}`
+```
+img {
+  width: 100%;
+  height: auto;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+```
 1. **CSS position**     
 **static(default)**: normal flow; not affected by the top, bottom, left, and right properties.     
 **relative**: an element with `position: relative;` is positioned relative to its normal position. Setting the top, right, bottom, and left properties of a relatively-positioned element will cause it to be adjusted away from its normal position.  (move)  
@@ -71,14 +90,16 @@ visibility:hidden; also hides an element. However, the element will still take u
 website responsive: add @media screen and (max-width: 800px)  
 mobile-first strategy: add  @media screen and (min-width: 800px)
 1. How could you center the items  
-`.form-container{`   
-    `position: fixed;`      
-    `width:100%;`   
-    `max-width: 50rem;`   
-    `top:50%;`   
-    `left:50%;`   
-    `transform: translate(-50%, -50%);`   
-`}`    
+```
+.form-container{   
+    position: fixed;      
+    width:100%;   
+    max-width: 50rem;   
+    top:50%;   
+    left:50%;  
+    transform: translate(-50%, -50%);   
+}
+```    
 `margin：auto;` only for horizontally centered.    
 `flexbox: dispaly: flex; justify-content: center; align-items: center;`     
 `text-aligh: center `  for text.
