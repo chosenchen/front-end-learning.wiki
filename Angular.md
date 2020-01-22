@@ -198,6 +198,9 @@ login - send request - if it is in database, created jwt code and wrapped in hea
 1. How do you do authorization in Angular?<br>
 If they are logged in and authorized the canActivate() method reutrns true , otherwise it returns false and redirects the user to the login page. Angular route guards are attached to routes in the router config, this auth guard is used in app.routing.ts to protect the home page and admin page routes.
 
+1. lazy-loading in Angular?<br>
+Lazy loading is one of the most useful concepts of Angular Routing. It helps us to download the web pages in chunks instead of downloading everything in a big bundle. It is used for lazy loading by asynchronously loading the feature module for routing whenever required using the property `loadChildren`.
+
 
 # software development lifecycle(SDLC) 
 
