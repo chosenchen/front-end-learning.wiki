@@ -201,6 +201,45 @@ If they are logged in and authorized the canActivate() method reutrns true , oth
 1. lazy-loading in Angular?<br>
 Lazy loading is one of the most useful concepts of Angular Routing. It helps us to download the web pages in chunks instead of downloading everything in a big bundle. It is used for lazy loading by asynchronously loading the feature module for routing whenever required using the property `loadChildren`.
 
+1. Explain rxjs<br>
+RxJS is a library for composing asynchronous and callback-based code using Observables. Many APIs such as HttpClient produce and consume RxJS Observables and also uses operators for processing observables. 
+```
+import { Observable, throwError } from 'rxjs';
+import { catchError, retry } from 'rxjs/operators';
+```
+RxJS is a library that provides below utility functions for creating and working with observables.<br>
+Converting existing code for async operations into observables<br>
+Iterating through the values in a stream<br>
+Mapping values to different types<br>
+Filtering streams<br>
+Composing multiple streams
+
+3. difference observables and promise
+computation does not start until subscription/execute immediately on creation
+Multiple values over time/ one value
+
+5. Object Loop the property. 
+For in loop,
+Object.keys
+
+1. How do you optimize a website assets?<br>
+Name the assets.<br>
+Use a content delivery network.<br>
+Host assets on different domains but reduce dns lookups.<br>
+2. What are three ways to reduce page load time?
+3. What kind of things must you be wary of when design or developing for multilingual sites?
+
+1. 15 Angular Performance Tips & Tricks
+[15 Angular Performance Tips & Tricks](https://angular-guru.com/blog/angular-performance-tips)
+1. Production Builds: AOT Compilation/Minification <br>
+1. Lazy Loading Modules <br>
+1. Avoid Function Calls in Views <br>
+1. Pure Pipes: A pure pipe is a pipe that given the same input value will always return the same output, and this is a very important differentiation when it comes to optimization. note pipes are pure by default.and Angular now knows, if the value passed into the pipe does not change then we do not need to called the function. <br>
+1.Check your ngDoCheck <br>
+1. Async Pipe: It essentially allows us to use RxJS observables directly in our view.  <br>
+1. Unsubscribe: Observables are great, but you need to ensure once you are finished with them that you  unsubscribe, otherwise memory leaks can occur and this can cause performance issues. Unsubscribing is easy, you store the subscription, and then use the ngOnDestroy lifecycle hook to unsubscribe.<br>
+
+
 
 # software development lifecycle(SDLC) 
 
