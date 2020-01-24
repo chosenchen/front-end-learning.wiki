@@ -75,13 +75,14 @@ Instead of injecting ElementRef and using querySelector or similar from there, a
 `}`<br>
 [how-can-i-select-an-element-in-a-component-template](https://stackoverflow.com/questions/32693061/how-can-i-select-an-element-in-a-component-template)
 
-1. How would you protect a component being activated through the router?<br>
-There are four different guard types we can use to protect our routes:
-* CanActivate - Decides if a route can be activated
-* CanActivateChild - Decides if children routes of a route can be activated
-* CanDeactivate - Decides if a route can be deactivated
-* CanLoad - Decides if a module can be loaded lazily<br>
-[guards-in-angular-2.html](https://blog.thoughtram.io/angular/2016/07/18/guards-in-angular-2.html)<br>
+1. How would you protect a component being activated through the router?
+
+    There are four different guard types we can use to protect our routes:
+    * CanActivate - Decides if a route can be activated
+    * CanActivateChild - Decides if children routes of a route can be activated
+    * CanDeactivate - Decides if a route can be deactivated
+    * CanLoad - Decides if a module can be loaded lazily<br>
+    [guards-in-angular-2.html](https://blog.thoughtram.io/angular/2016/07/18/guards-in-angular-2.html)<br>
 [router-guards](https://codecraft.tv/courses/angular/routing/router-guards/)
 
 1. What is an observable? Observable vs Promise<br>
@@ -218,6 +219,8 @@ Angular Universal is a server-side rendering module for Angular applications in 
 
     If they are logged in and authorized the canActivate() method reutrns true , otherwise it returns false and redirects the user to the login page. Angular route guards are attached to routes in the router config, this auth guard is used in app.routing.ts to protect the home page and admin page routes.
 
+# Interview Questions in Marketing
+ 
 1. lazy-loading in Angular?
 
     Lazy loading is one of the most useful concepts of Angular Routing. It helps us to download the web pages in chunks instead of downloading everything in a big bundle. It is used for lazy loading by asynchronously loading the feature module for routing whenever required using the property `loadChildren`.
