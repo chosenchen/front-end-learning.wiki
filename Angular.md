@@ -214,22 +214,24 @@ Mapping values to different types<br>
 Filtering streams<br>
 Composing multiple streams
 
-3. difference observables and promise
+3. difference observables and promise<br>
 computation does not start until subscription/execute immediately on creation
 Multiple values over time/ one value
 
-5. Object Loop the property. 
+5. Object Loop the property. <br>
 For in loop,
 Object.keys
 
 1. How do you optimize a website assets?<br>
 Name the assets.<br>
 Use a content delivery network.<br>
-Host assets on different domains but reduce dns lookups.<br>
-2. What are three ways to reduce page load time?
-3. What kind of things must you be wary of when design or developing for multilingual sites?
+Host assets on different domains but reduce dns lookups.
 
-1. 15 Angular Performance Tips & Tricks
+2. What are three ways to reduce page load time?<br>
+
+3. What kind of things must you be wary of when design or developing for multilingual sites?<br>
+
+1. 15 Angular Performance Tips & Tricks<br>
 [15 Angular Performance Tips & Tricks](https://angular-guru.com/blog/angular-performance-tips)
 1. Production Builds: AOT Compilation/Minification <br>
 1. Lazy Loading Modules <br>
@@ -238,6 +240,8 @@ Host assets on different domains but reduce dns lookups.<br>
 1.Check your ngDoCheck <br>
 1. Async Pipe: It essentially allows us to use RxJS observables directly in our view.  <br>
 1. Unsubscribe: Observables are great, but you need to ensure once you are finished with them that you  unsubscribe, otherwise memory leaks can occur and this can cause performance issues. Unsubscribing is easy, you store the subscription, and then use the ngOnDestroy lifecycle hook to unsubscribe.<br>
+
+
 
 
 
