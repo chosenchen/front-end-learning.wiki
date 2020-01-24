@@ -278,6 +278,8 @@ Angular Universal is a server-side rendering module for Angular applications in 
 
 1. process of ngrx and redux
 
+    ![compare](images/ngrx.png)
+
     [managing-state-in-angular-with-ngrx-store](https://auth0.com/blog/managing-state-in-angular-with-ngrx-store/)
 
     Redux: Some developers are using Redux with AngularJS or Angular. Redux is a "predictable state container for JavaScript apps" and supports a single, immutable data store. Redux is best-known for its use with React, but it can be utilized with any view library.
