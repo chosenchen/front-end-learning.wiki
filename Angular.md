@@ -98,31 +98,36 @@ Every application has at least one Angular module, the root module that you boot
 [what-are-lifecycle-hooks-available](https://github.com/sudheerj/angular-interview-questions#what-are-lifecycle-hooks-available)
 
 1. Why should ngOnInit be used, if we already have a constructor?
-[what-is-the-difference-between-constructor-and-ngoninit](https://github.com/sudheerj/angular-interview-questions#what-is-the-difference-between-constructor-and-ngoninit)
-it is preferred to move all of your Angular bindings to ngOnInit method. resuable method.
-```
-export class App implements OnInit{
-  constructor(){
-     //called first time before the ngOnInit()
-  }
 
-  ngOnInit(){
-     //called after the constructor and called  after the first ngOnChanges()
-  }
-}
-```
-1. How to bundle an Angular app for production?<br>
-The AOT compiler is part of a build process that produces a small, fast, ready-to-run application package, typically for production. It converts your Angular HTML and TypeScript code into efficient JavaScript code during the build phase before the browser downloads and runs that code.
+    [what-is-the-difference-between-constructor-and-ngoninit](https://github.com/sudheerj/angular-interview-questions#what-is-the-difference-between-constructor-and-ngoninit)
 
-1. What is difference between “declarations”,”providers” and “import” in NgModule?<br>
-The NgModule decorator has three options<br>
-The imports option is used to import other dependent modules. The BrowserModule is required by default for any web based angular application<br>
-The declarations option is used to define components in the respective module<br>
-The bootstrap option tells Angular which Component to bootstrap in the application<br>
+   it is preferred to move all of your Angular bindings to ngOnInit method. resuable method.
 
-imports makes the exported declarations of other modules available in the current module<br>
-declarations are to make directives (including components and pipes) from the current module available to other directives in the current module. Selectors of directives, components or pipes are only matched against the HTML if they are declared or imported.<br>
-providers are to make services and values known to DI (dependency injection). They are added to the root scope and they are injected to other services or directives that have them as dependency.
+    ```typescript
+    export class App implements OnInit{
+      constructor(){
+         //called first time before the ngOnInit()
+      }
+      ngOnInit(){
+         //called after the constructor and called  after the first ngOnChanges()
+      }
+    }
+    ```
+
+1. How to bundle an Angular app for production?
+
+    The AOT compiler is part of a build process that produces a small, fast, ready-to-run application package, typically for production. It converts your Angular HTML and TypeScript code into efficient JavaScript code during the build phase before the browser downloads and runs that code.
+
+1. What is difference between “declarations”,”providers” and “import” in NgModule?
+
+    The NgModule decorator has three options<br>
+    The imports option is used to import other dependent modules. The BrowserModule is required by default for any 
+    web based angular application<br>
+    The declarations option is used to define components in the respective module<br>
+    The bootstrap option tells Angular which Component to bootstrap in the application<br>
+    imports makes the exported declarations of other modules available in the current module<br>
+    declarations are to make directives (including components and pipes) from the current module available to other directives in the current module. Selectors of directives, components or pipes are only matched against the HTML if they are declared or imported.<br>
+    providers are to make services and values known to DI (dependency injection). They are added to the root scope and they are injected to other services or directives that have them as dependency.
 
 1. What is Reactive programming and how to use it with Angular?<br>
 An Angular application is a reactive system. The user clicks on a button, the application reacts to this event and updates the model. The model gets updated, the application propagates the changes through the component tree.
@@ -146,100 +151,119 @@ Redux is a state management tool.Redux is a predictable state container for Java
 Angular Universal is a server-side rendering module for Angular applications in various scenarios. This is a community driven project and available under @angular/platform-server package. Recently Angular Universal is integrated with Angular CLI.
 
 1. How do you perform Error handling for HttpClient?<br>
-```
-this.httpClient.get('https://jsonplaceholder.typicode.com/users').pipe(
- map(response => response as UserResults),
- catchError(err => throwError(err))
-)
-```
+
+    ```typescript
+    this.httpClient.get('https://jsonplaceholder.typicode.com/users').pipe(
+     map(response => response as UserResults),
+     catchError(err => throwError(err))
+    )
+    ```
 1. How do you do data binding in Angular?<br>
-i.From the Component to the DOM: Interpolation: {{ value }}<br>
-Property binding: [property]=”value”<br>
-ii. From the DOM to the Component: Event binding: (event)=”function”: <br>
-iii. Two-way binding: Two-way data binding: [(ngModel)]=”value”:<br>
 
-1. How to set headers for every request in Angular?<br>
-To set headers for every request in Angular, we will create a class that implements HttpInterceptor. Once the interceptor is created, we need to declare it in providers of our app.module.ts.
+    1. From the Component to the DOM: Interpolation: {{ value }}<br>
+      Property binding: [property]=”value”<br>
+    1. From the DOM to the Component: Event binding: (event)=”function”: <br>
+    1. Two-way binding: Two-way data binding: [(ngModel)]=”value”:<br>
 
-1. How to detect a route change in Angular?<br>
-In Angular7, you can subscribe to router to detect the changes. 
+1. How to set headers for every request in Angular?
+
+    To set headers for every request in Angular, we will create a class that implements HttpInterceptor. Once the interceptor is created, we need to declare it in providers of our app.module.ts.
+
+1. How to detect a route change in Angular?
+
+    In Angular7, you can subscribe to router to detect the changes. 
 
 1. Name some security best practices in Angular?
-Prevent cross-site scripting (XSS).<br>
-Block HTTP-related vulnerabilities.<br>
-Avoid risky Angular APIs.<br>
-Don't customize Angular files.<br>
-Stay updated with the latest Angular library.
 
-1. What is tree-shaking? <br>
-Tree shaking is a step in a build process that removes unused code from a code base. Removing unused code can be thought as “tree shaking,” or you can visualize the physical shaking of a tree and the remaining dead leaves falling off of the tree.
+    1. Prevent cross-site scripting (XSS).
+    1. Block HTTP-related vulnerabilities.
+    1. Avoid risky Angular APIs.
+    1. Don't customize Angular files.
+    1. Stay updated with the latest Angular library.
 
-1. What are Subjects and what are the different types of Subjects?<br>
-An RxJS Subject is a special type of Observable that allows values to be multicasted to many Observers. While plain Observables are unicast (each subscribed Observer owns an independent execution of the Observable), Subjects are multicast.
+1. What is tree-shaking? 
 
-1. What is the difference between Subject and Observable?<br>
-Probably a more important distinction between Subject and Observable is that a Subject has state, it keeps a list of observers. On the other hand, an Observable is really just a function that sets up observation. While Subjects are Observables, Subjects also implement an Observer interface.
+    Tree shaking is a step in a build process that removes unused code from a code base. Removing unused code can be thought as “tree shaking,” or you can visualize the physical shaking of a tree and the remaining dead leaves falling off of the tree.
 
-1. What is the difference between BehaviorSubject vs Subject?<br>
-A BehaviorSubject holds one value. When it is subscribed it emits the value immediately. A Subject doesn't hold a value.
-1. What is Content Projection in Angular?<br>
-Content projection allows you to insert a shadow DOM in your component. To put it simply, if you want to insert HTML elements or other components in a component, then you do that using the concept of content projection. In Angular, you achieve content projection using `<ng-content></ng-content>`.
+1. What are Subjects and what are the different types of Subjects?
 
-1. What is dependency injection and how does Angular incorporate dependency injection into its framework?<br>
-Dependency injection (DI), is an important application design pattern in which a class asks for dependencies from external sources rather than creating them itself. Angular comes with its own dependency injection framework for resolving dependencies( services or objects that a class needs to perform its function).So you can have your services depend on other services throughout your application.
+    An RxJS Subject is a special type of Observable that allows values to be multicasted to many Observers. While plain Observables are unicast (each subscribed Observer owns an independent execution of the Observable), Subjects are multicast.
 
-1. What is the difference between authentication and authorization?<br>
-Authentication confirms your identity to grant access to the system. Authorization determines whether you are authorized to access the resources. 
+1. What is the difference between Subject and Observable?
 
-1. How do you do JWT authentication?<br>
-JSON Web Token (JWT) is an open standard (RFC 7519) that defines a compact and self-contained way for securely transmitting information between parties as a JSON object.
-login - send request - if it is in database, created jwt code and wrapped in header, send back the response - decodeJWT and save the name and userid in the localStorage - then if client post an another request, use the jwt code in the header.
+    Probably a more important distinction between Subject and Observable is that a Subject has state, it keeps a list of observers. On the other hand, an Observable is really just a function that sets up observation. While Subjects are Observables, Subjects also implement an Observer interface.
 
-1. How do you do authorization in Angular?<br>
-If they are logged in and authorized the canActivate() method reutrns true , otherwise it returns false and redirects the user to the login page. Angular route guards are attached to routes in the router config, this auth guard is used in app.routing.ts to protect the home page and admin page routes.
+1. What is the difference between BehaviorSubject vs Subject?
 
-1. lazy-loading in Angular?<br>
-Lazy loading is one of the most useful concepts of Angular Routing. It helps us to download the web pages in chunks instead of downloading everything in a big bundle. It is used for lazy loading by asynchronously loading the feature module for routing whenever required using the property `loadChildren`.
+    A BehaviorSubject holds one value. When it is subscribed it emits the value immediately. A Subject doesn't hold a value.
 
-1. Explain rxjs<br>
-RxJS is a library for composing asynchronous and callback-based code using Observables. Many APIs such as HttpClient produce and consume RxJS Observables and also uses operators for processing observables. 
-```
-import { Observable, throwError } from 'rxjs';
-import { catchError, retry } from 'rxjs/operators';
-```
-RxJS is a library that provides below utility functions for creating and working with observables.<br>
-Converting existing code for async operations into observables<br>
-Iterating through the values in a stream<br>
-Mapping values to different types<br>
-Filtering streams<br>
-Composing multiple streams
+1. What is Content Projection in Angular?
 
-3. difference observables and promise<br>
-computation does not start until subscription/execute immediately on creation
-Multiple values over time/ one value
+    Content projection allows you to insert a shadow DOM in your component. To put it simply, if you want to insert HTML elements or other components in a component, then you do that using the concept of content projection. In Angular, you achieve content projection using `<ng-content></ng-content>`.
 
-5. Object Loop the property. <br>
-For in loop,
-Object.keys
+1. What is dependency injection and how does Angular incorporate dependency injection into its framework?
 
-1. How do you optimize a website assets?<br>
-Name the assets.<br>
-Use a content delivery network.<br>
-Host assets on different domains but reduce dns lookups.
+    Dependency injection (DI), is an important application design pattern in which a class asks for dependencies from external sources rather than creating them itself. Angular comes with its own dependency injection framework for resolving dependencies( services or objects that a class needs to perform its function).So you can have your services depend on other services throughout your application.
 
-2. What are three ways to reduce page load time?<br>
+1. What is the difference between authentication and authorization?
+
+    Authentication confirms your identity to grant access to the system. Authorization determines whether you are authorized to access the resources. 
+
+1. How do you do JWT authentication?
+
+    JSON Web Token (JWT) is an open standard (RFC 7519) that defines a compact and self-contained way for securely transmitting information between parties as a JSON object.
+    login - send request - if it is in database, created jwt code and wrapped in header, send back the response - decodeJWT and save the name and userid in the localStorage - then if client post an another request, use the jwt code in the header.
+
+1. How do you do authorization in Angular?
+
+    If they are logged in and authorized the canActivate() method reutrns true , otherwise it returns false and redirects the user to the login page. Angular route guards are attached to routes in the router config, this auth guard is used in app.routing.ts to protect the home page and admin page routes.
+
+1. lazy-loading in Angular?
+
+    Lazy loading is one of the most useful concepts of Angular Routing. It helps us to download the web pages in chunks instead of downloading everything in a big bundle. It is used for lazy loading by asynchronously loading the feature module for routing whenever required using the property `loadChildren`.
+
+1. Explain rxjs
+    RxJS is a library for composing asynchronous and callback-based code using Observables. Many APIs such as HttpClient produce and consume RxJS Observables and also uses operators for processing observables. 
+    ```typescript
+    import { Observable, throwError } from 'rxjs';
+    import { catchError, retry } from 'rxjs/operators';
+    ```
+    RxJS is a library that provides below utility functions for creating and working with observables.
+    Converting existing code for async operations into observables<br>
+    Iterating through the values in a stream<br>
+    Mapping values to different types<br>
+    Filtering streams<br>
+    Composing multiple streams
+
+3. difference observables and promise
+
+    computation does not start until subscription/execute immediately on creation
+    Multiple values over time/ one value
+
+5. Object Loop the property.
+
+    For in loop,
+    Object.keys
+
+1. How do you optimize a website assets?
+
+    Name the assets.
+    Use a content delivery network.
+    Host assets on different domains but reduce dns lookups.
+
+2. What are three ways to reduce page load time?
 
 3. What kind of things must you be wary of when design or developing for multilingual sites?<br>
 
-1. 15 Angular Performance Tips & Tricks<br>
-[15 Angular Performance Tips & Tricks](https://angular-guru.com/blog/angular-performance-tips)
-1. Production Builds: AOT Compilation/Minification <br>
-1. Lazy Loading Modules <br>
-1. Avoid Function Calls in Views <br>
-1. Pure Pipes: A pure pipe is a pipe that given the same input value will always return the same output, and this is a very important differentiation when it comes to optimization. note pipes are pure by default.and Angular now knows, if the value passed into the pipe does not change then we do not need to called the function. <br>
-1.Check your ngDoCheck <br>
-1. Async Pipe: It essentially allows us to use RxJS observables directly in our view.  <br>
-1. Unsubscribe: Observables are great, but you need to ensure once you are finished with them that you  unsubscribe, otherwise memory leaks can occur and this can cause performance issues. Unsubscribing is easy, you store the subscription, and then use the ngOnDestroy lifecycle hook to unsubscribe.<br>
+1. 15 Angular Performance Tips & Tricks.
+    [15 Angular Performance Tips & Tricks](https://angular-guru.com/blog/angular-performance-tips)
+    1. Production Builds: AOT Compilation/Minification <br>
+    1. Lazy Loading Modules <br>
+    1. Avoid Function Calls in Views <br>
+    1. Pure Pipes: A pure pipe is a pipe that given the same input value will always return the same output, and this is a very important differentiation when it comes to optimization. note pipes are pure by default.and Angular now knows, if the value passed into the pipe does not change then we do not need to called the function. <br>
+    1.Check your ngDoCheck <br>
+    1. Async Pipe: It essentially allows us to use RxJS observables directly in our view.  <br>
+    1. Unsubscribe: Observables are great, but you need to ensure once you are finished with them that you  unsubscribe, otherwise memory leaks can occur and this can cause performance issues. Unsubscribing is easy, you store the subscription, and then use the ngOnDestroy lifecycle hook to unsubscribe.<br>
 
 
 
