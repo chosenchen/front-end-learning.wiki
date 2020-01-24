@@ -256,17 +256,39 @@ Angular Universal is a server-side rendering module for Angular applications in 
 
 2. What are three ways to reduce page load time?
 
-3. What kind of things must you be wary of when design or developing for multilingual sites?<br>
-
 1. 15 Angular Performance Tips & Tricks.
     [15 Angular Performance Tips & Tricks](https://angular-guru.com/blog/angular-performance-tips)
     1. Production Builds: AOT Compilation/Minification <br>
     1. Lazy Loading Modules <br>
     1. Avoid Function Calls in Views <br>
     1. Pure Pipes: A pure pipe is a pipe that given the same input value will always return the same output, and this is a very important differentiation when it comes to optimization. note pipes are pure by default.and Angular now knows, if the value passed into the pipe does not change then we do not need to called the function. <br>
-    1.Check your ngDoCheck <br>
+    1. Check your ngDoCheck <br>
     1. Async Pipe: It essentially allows us to use RxJS observables directly in our view.  <br>
     1. Unsubscribe: Observables are great, but you need to ensure once you are finished with them that you  unsubscribe, otherwise memory leaks can occur and this can cause performance issues. Unsubscribing is easy, you store the subscription, and then use the ngOnDestroy lifecycle hook to unsubscribe.<br>
+
+3. What kind of things must you be wary of when design or developing for multilingual sites?<br>
+
+    1. How will users to be directed to their native language?
+    1. Restrictive Word / Sentence length
+    1. Text In Images Won’t Scale.
+    1. Completely remove text content from templates.
+    1. Formatting Dates
+
+1. process of ngrx and redux
+
+    [managing-state-in-angular-with-ngrx-store](https://auth0.com/blog/managing-state-in-angular-with-ngrx-store/)
+
+    Redux: Some developers are using Redux with AngularJS or Angular. Redux is a "predictable state container for JavaScript apps" and supports a single, immutable data store. Redux is best-known for its use with React, but it can be utilized with any view library.
+
+    Ngrx/store is an "RxJS powered state management library for Angular applications, inspired by Redux".It shares Redux's core fundamentals but uses RxJS, which implements the observer pattern in JS and comes packaged with Angular.
+    * **State** is a single, immutable data structure
+    * **Actions** describe state changes： Actions are information payloads that send data from the application to the reducer
+    * Pure functions called **reducers** take the previous state and the next action to compute the new state：  specify how the state changes in response to actions.
+    * State accessed with the **Store**, an observable of state and an observer of actions： We can use Store to dispatch actions. We can also subscribe to observe and react to state changes over time with Store's select() method, which returns an observable.
+
+
+
+
 
 
 
