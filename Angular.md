@@ -85,12 +85,19 @@ Instead of injecting ElementRef and using querySelector or similar from there, a
     [guards-in-angular-2.html](https://blog.thoughtram.io/angular/2016/07/18/guards-in-angular-2.html)<br>
 [router-guards](https://codecraft.tv/courses/angular/routing/router-guards/)
 
-1. What is an observable? Observable vs Promise<br>
-Observables are declarative which provide support for passing messages between publishers and subscribers in your application. <br>
-[angular-and-observable](https://medium.com/fuzzycloud/angular-and-observable-4bf890b2a282)<br>
-Observable are just that — things you wish to observe and take action on. Angular uses the Observer pattern which simply means — Observable objects are registered, and other objects observe (in Angular using the subscribe method) them and take action when the observable object is acted on in some way. They are similar to promises, but with some differences. Promises execute once and then are done. Observable continue to be observed after the event occurs. Observable can also be cancelled (you can stop observing an object during runtime). Promises cannot be cancelled — which makes sense, since you’re only executing the promise one time.<br>
-promise:A Promise handles a single event when an async operation completes or fails.<br>
-observable: An Observable is like a Stream (in many languages) and allows to pass zero or more events where the callback is called for each event.Observable also has the advantage over Promise to be cancelable. [what-is-the-difference-between-promises-and-observables](https://stackoverflow.com/questions/37364973/what-is-the-difference-between-promises-and-observables)
+1. What is an observable? Observable vs Promise
+
+    Observables are declarative which provide support for passing messages between publishers and subscribers in your application. 
+
+    [angular-and-observable](https://medium.com/fuzzycloud/angular-and-observable-4bf890b2a282)
+
+    Observble are just that — things you wish to observe and take action on. Angular uses the Observer pattern which simply means — Observable objects are registered, and other objects observe (in Angular using the subscribe method) them and take action when the observable object is acted on in some way. They are similar to promises, but with some differences.
+    
+    * Promises execute once and then are done. Observable continue to be observed after the event occurs. 
+    * Observable can also be cancelled (you can stop observing an object during runtime). Promises cannot be cancelled — which makes sense, since you’re only executing the promise one time.<br>
+    * promise:A Promise handles a single event when an async operation completes or fails. observable: An Observable is like a Stream (in many languages) and allows to pass zero or more events where the callback is called for each event. Observable also has the advantage over Promise to be cancelable.  
+    
+    [what-is-the-difference-between-promises-and-observables](https://stackoverflow.com/questions/37364973/what-is-the-difference-between-promises-and-observables)
 
 1. What is bootstrapping module<br>
 Every application has at least one Angular module, the root module that you bootstrap to launch the application is called as bootstrapping module. It is commonly known as AppModule. 
@@ -240,13 +247,13 @@ Angular Universal is a server-side rendering module for Angular applications in 
 
 3. difference observables and promise
 
-    computation does not start until subscription/execute immediately on creation
-    Multiple values over time/ one value
+    * computation does not start until subscription / execute immediately on creation
+    *  Multiple values over time / one value
 
 5. Object Loop the property.
 
-    For in loop,
-    Object.keys
+    * For in loop
+    * Object.keys
 
 1. How do you optimize a website assets?
 
@@ -312,6 +319,24 @@ Angular Universal is a server-side rendering module for Angular applications in 
     ```
 
     impure pipe: aync pipe,  JsonPipe and SlicePipe.
+
+1. Differences between Javascript and Typescript
+
+    TypeScript is a typed superset of JavaScript created by Microsoft that adds optional types, classes, async/await, and many other features, and compiles to plain JavaScript. Angular built entirely in TypeScript and used as a primary language. 
+
+1. Differences bw normalization and denormalization
+
+    * Normalization is used to remove redundant data from the database and to store non-redundant and consistent data into it. 
+    * Denormalization is used to combine multiple table data into one so that it can be queried quickly.
+
+1. What is dependency injection in Angular?
+
+    Dependency injection (DI), is an important application design pattern in which a class asks for dependencies from external sources rather than creating them itself. 
+
+1. 
+
+
+
 
 
 
