@@ -333,7 +333,20 @@ Angular Universal is a server-side rendering module for Angular applications in 
 
     Dependency injection (DI), is an important application design pattern in which a class asks for dependencies from external sources rather than creating them itself. 
 
+1. Difference between reactive forms and template-driven forms.
+
+    |              | Reactive Forms | Template-driven forms |
+    |  ----------- | ----------- |  ----------- |
+    | Setup (form model)     | More explicit, created in component class | Less explicit, created by directives |
+    | Data model   | Structured | Unstructured |
+    | Predictability   | Synchronous | Asynchronous |
+    | Form validation   | Functions | Directives |
+    | Mutability   | Immutable | Mutable |
+    | Scalability   | Low-level API access | Abstraction on top of APIs |
+
 1. 
+
+    
 
 
 
