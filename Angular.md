@@ -290,7 +290,7 @@ Angular Universal is a server-side rendering module for Angular applications in 
     * Pure functions called **reducers** take the previous state and the next action to compute the new state：  specify how the state changes in response to actions.
     * State accessed with the **Store**, an observable of state and an observer of actions： We can use Store to dispatch actions. We can also subscribe to observe and react to state changes over time with Store's select() method, which returns an observable.
 
-1.impure pipe vs pure pipe vs async pipe in angular
+1. impure pipe vs pure pipe vs async pipe in angular
     [the-essential-difference-between-pure-and-impure-pipes-in-angular-and-why-that-matters](https://indepth.dev/the-essential-difference-between-pure-and-impure-pipes-in-angular-and-why-that-matters/)
 
     Pure: 
