@@ -358,6 +358,26 @@ Angular Universal is a server-side rendering module for Angular applications in 
     <div class="footer">
         <ng-content></ng-content>
     </div>
+    ```
+
+1. Master page
+
+    [ngular-master-pages](https://www.radzen.com/blog/angular-master-pages/)
+    
+    a page that defines the layout of the web application and has placeholders for the content. The actual pages defined components that live in those placeholders.
+
+1. Angular Material
+
+    Angular Material is a UI component library for Angular JS developers. 
+
+ 1. create rest api
+
+    Create End point using sprint boot ,
+    Answer: Process,
+    Controller 
+    Data access object
+    Basic logic , connect to database using jdbc,
+
     
 
 
