@@ -257,9 +257,9 @@ Angular Universal is a server-side rendering module for Angular applications in 
 2. What are three ways to reduce page load time?
 
 1. 15 Angular Performance Tips & Tricks.
+
     [15 Angular Performance Tips & Tricks](https://angular-guru.com/blog/angular-performance-tips)
 
-    <img src="images/ngrx.png">
     1. Production Builds: AOT Compilation/Minification <br>
     1. Lazy Loading Modules <br>
     1. Avoid Function Calls in Views <br>
