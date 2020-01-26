@@ -373,10 +373,10 @@ Angular Universal is a server-side rendering module for Angular applications in 
  1. create rest api
 
     Create End point using sprint boot ,
-    Answer: Process,
-    Controller 
-    Data access object
-    Basic logic , connect to database using jdbc,
+    Answer: 
+    * Controller 
+    * Data access object
+    * Basic logic , connect to database using jdbc.
 
     
 
