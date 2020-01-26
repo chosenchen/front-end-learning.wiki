@@ -344,8 +344,20 @@ Angular Universal is a server-side rendering module for Angular applications in 
     | Mutability   | Immutable | Mutable |
     | Scalability   | Low-level API access | Abstraction on top of APIs |
 
-1. 
+1. Ng-content, what circumstances
 
+    Content projection allows you to insert a shadow DOM in your component. To put it simply, if you want to insert HTML elements or other components in a component, then you do that using the concept of content projection. In Angular, you achieve content projection using < ng-content >< /ng-content >.
+
+    ```typecsript
+    // in app component.html
+    <project-content>
+        <div>This is custom footer</div>
+    </project-content>
+
+    //in project-content componet.html
+    <div class="footer">
+        <ng-content></ng-content>
+    </div>
     
 
 
