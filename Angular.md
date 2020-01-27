@@ -233,11 +233,14 @@ Angular Universal is a server-side rendering module for Angular applications in 
     Lazy loading is one of the most useful concepts of Angular Routing. It helps us to download the web pages in chunks instead of downloading everything in a big bundle. It is used for lazy loading by asynchronously loading the feature module for routing whenever required using the property `loadChildren`.
 
 1. Explain rxjs
+
     RxJS is a library for composing asynchronous and callback-based code using Observables. Many APIs such as HttpClient produce and consume RxJS Observables and also uses operators for processing observables. 
+
     ```typescript
     import { Observable, throwError } from 'rxjs';
     import { catchError, retry } from 'rxjs/operators';
     ```
+
     RxJS is a library that provides below utility functions for creating and working with observables.
     Converting existing code for async operations into observables<br>
     Iterating through the values in a stream<br>
@@ -249,6 +252,7 @@ Angular Universal is a server-side rendering module for Angular applications in 
 
     * computation does not start until subscription / execute immediately on creation
     *  Multiple values over time / one value
+    * can be cancelled / cannot be cancelled
 
 5. Object Loop the property.
 
