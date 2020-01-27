@@ -372,11 +372,15 @@ Angular Universal is a server-side rendering module for Angular applications in 
 
  1. create rest api
 
+    <img src="images/rest_api.png">
+
     Create End point using sprint boot ,
     Answer: 
     * Controller 
     * Data access object
     * Basic logic , connect to database using jdbc.
+
+    submit a request, these request could be get, post, delete. we will take the request within the api layer or controller layer where we receive the request, we gonna to send it to the service layer which handle all the business logic,  after you perform some business logic, you may decide to use the database, to perform some various operations, data access layer is responsible to connect to the databse, the request go through all the layer and get a response.
 
     
 
