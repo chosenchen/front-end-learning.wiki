@@ -252,6 +252,7 @@ Angular Universal is a server-side rendering module for Angular applications in 
 
     * computation does not start until subscription / execute immediately on creation
     *  Multiple values over time / one value
+    * can be cancelled / cannot be cancelled
 
 5. Object Loop the property.
 
