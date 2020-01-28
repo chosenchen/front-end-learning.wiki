@@ -328,6 +328,16 @@ Angular Universal is a server-side rendering module for Angular applications in 
 
     TypeScript is a typed superset of JavaScript created by Microsoft that adds optional types, classes, async/await, and many other features, and compiles to plain JavaScript. Angular built entirely in TypeScript and used as a primary language. 
 
+    Typescript benefits: 
+    * strong type to reduce runtime error
+    * helps you dealing with growing teams.
+    * visual studio code: Autocomplete
+
+1. Interface / how to create optional member?
+
+    ?: question mark
+
+
 1. Differences bw normalization and denormalization
 
     * Normalization is used to remove redundant data from the database and to store non-redundant and consistent data into it. 
