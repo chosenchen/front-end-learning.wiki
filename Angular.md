@@ -248,6 +248,23 @@ Angular Universal is a server-side rendering module for Angular applications in 
     Filtering streams<br>
     Composing multiple streams
 
+1. rxjs operators
+
+    Operators are functions. There are two kinds of operators:
+
+    * pipable operator
+
+        A Pipeable Operator is a function that takes an Observable as its input and returns another Observable. It is a pure operation: the previous Observable stays unmodified.
+        the operator that canbe piped to observables buy using .pipe() function.
+        the pipable operator do not change the existing observable instance, they return a new one. such as filter.
+
+    * creation operator
+
+        functions that used to create an observable with some common predefined behavior.
+
+        like of(), from()
+
+
 3. difference observables and promise
 
     * computation does not start until subscription / execute immediately on creation
@@ -301,6 +318,11 @@ Angular Universal is a server-side rendering module for Angular applications in 
     * Pure functions called **reducers** take the previous state and the next action to compute the new state：  specify how the state changes in response to actions.
     * State accessed with the **Store**, an observable of state and an observer of actions： We can use Store to dispatch actions. We can also subscribe to observe and react to state changes over time with Store's select() method, which returns an observable.
 
+
+    ngrx/effects
+
+    Effects are an RxJS powered side effect model for Store. Effects use streams to provide new sources of actions to reduce state based on external interactions such as network requests, web socket messages and time-based events.
+
 1. impure pipe vs pure pipe vs async pipe in angular
     [the-essential-difference-between-pure-and-impure-pipes-in-angular-and-why-that-matters](https://indepth.dev/the-essential-difference-between-pure-and-impure-pipes-in-angular-and-why-that-matters/)
 
@@ -336,6 +358,13 @@ Angular Universal is a server-side rendering module for Angular applications in 
 1. Interface / how to create optional member?
 
     ?: question mark
+
+1. Typescript generally use javascript, so what is Javascript prototype?
+
+    All JavaScript objects inherit properties and methods from a prototype.
+
+    implements inheritance, extending
+
 
 
 1. Differences bw normalization and denormalization
