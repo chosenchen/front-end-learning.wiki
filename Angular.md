@@ -19,8 +19,9 @@ ng generate component component-name <br>
 ### TypeScript
 superset of JavaScript, created by Microsoft<br>
 very similar to javascript, with a few additions:<br>
-types; classes; async/await, and many other features, and compiles to plain JavaScript. <br>
+types; classes; and many other features, and compiles to plain JavaScript. <br>
 
+types can be added to variables, functions, properties. It help developer know what type of the data the variable is  or what the APIs expect.
 cannot change the type of a variable.
 ![compare](images/component.png)
 
