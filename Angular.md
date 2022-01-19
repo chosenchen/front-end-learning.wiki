@@ -1,6 +1,7 @@
 Javascript framework for creating dynamic web apps;<br>
 component based `<nav>`<br>
 written with TypeScript <br>
+Angular is a typescript-based front end framework. It is used for building applications for web/mobile/desktop.
 
 ng new app-name<br>
 cd app-name<br>
