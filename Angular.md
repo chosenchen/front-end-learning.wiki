@@ -1,7 +1,15 @@
 Javascript framework for creating dynamic web apps;<br>
 component based `<nav>`<br>
 written with TypeScript <br>
-Angular is a typescript-based front end framework. It is used for building applications for web/mobile/desktop.
+Angular is a typescript-based front end framework. It is used for building applications for web/mobile/desktop. It provides all solutions for front end problems such as router, HttpClient. We can also use observables to transfer data inside the application, which helps handle the complete logic.
+
+long-term support: google support angular, Microsoft support typescript and rxjs.
+
+Follow up: The difference between angular and react?
+React is a Library, angular is a framework. 
+Angular has the highest learning curve, good at complex projects.
+React used for some projects, easy to learn and build.
+
 
 ng new app-name<br>
 cd app-name<br>
