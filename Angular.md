@@ -17,9 +17,9 @@ ng serve<br>
 ng generate component component-name <br>
 
 ### TypeScript
-superset of JavaScript<br>
+superset of JavaScript, created by Microsoft<br>
 very similar to javascript, with a few additions:<br>
-types; classes; more..<br>
+types; classes; async/await, and many other features, and compiles to plain JavaScript. <br>
 
 cannot change the type of a variable.
 ![compare](images/component.png)
