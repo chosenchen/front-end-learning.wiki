@@ -58,7 +58,7 @@ angular 6: it has a closure compiler that generated small bundles. It provides a
 [angular-versions-difference](https://mindmajix.com/angular-versions)
 
 1. What is a component? Why would you use it.<br>
-**Components** are basically classes that interact with the .html file of the component, which gets displayed on the browser. <br>
+**Components** are basically classes that interact with the .html file of the component, and control HTML views. <br>
 Reusability, since every component is normally independent of other components and can easily be pluggable into the application. enhance development speed and easy integration.
 
 1. Difference between component and directive.<br>
