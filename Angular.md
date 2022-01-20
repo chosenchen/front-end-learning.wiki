@@ -435,7 +435,7 @@ Angular Universal is a server-side rendering module for Angular applications in 
 
     submit a request, these request could be get, post, delete. we will take the request within the api layer or controller layer where we receive the request, we gonna to send it to the service layer which handle all the business logic,  after you perform some business logic, you may decide to use the database, to perform some various operations, data access layer is responsible to connect to the databse, the request go through all the layer and get a response.
 
-   ** Create rest controller to handle http request used @restcontroller annotation, create service to write business logic and used data access object to separate the database from other layers. Used jdbc to connect to the database and do some operations for database**
+   **Create rest controller to handle http request used @restcontroller annotation, create service to write business logic and used data access object to separate the database from other layers. Used jdbc to connect to the database and do some operations for database**
 
     
 
