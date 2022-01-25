@@ -1,3 +1,4 @@
+## CVS Questions
 ### 1. Responsive Design
        1. Responsive Web Design is about using HTML and CSS to automatically resize, hide, shrink, or enlarge, a website, to make it look good on all devices (desktops, tablets, and phones):
        2. set a master layout, flex box, Grid, fluid layouts, media queries.
@@ -7,7 +8,8 @@
        3. CSS Reset - Every browser has different default CSS rules that they follow. Use Frameworks like Bootstrap.
 ### 4. can you explain hit the link and what happens next? 
        After put url, browser will check the cache for DNS server 
-### 5. Deployment process. After local development, coding, unit test, git commit push to GitHub. After you merge, what happened? How do you deploy your code?
+### 5. Deployment process. After you merge, what happened? How do you deploy your code?
+       After local development, coding, unit test, git commit push to GitHub. 
 ### 7. Unit test, Ngrx, how update state. 
      Store state in the store. store will dispatch the action to reducer.
 ### 8. Coding: show me how to create service. By angular cli
