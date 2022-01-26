@@ -17,11 +17,12 @@ _First, it checks the browser cache. Second, the browser checks the OS cache. Th
 4. The browser sends an HTTP request to the web server.   
 5. The server handles the request and sends back a response.The browser displays the HTML content.  
 ### 5. Deployment process. After you merge, what happened? How do you deploy your code?
-       After local development, coding, unit test, git commit push to GitHub. 
-### 7. Unit test, Ngrx, how update state. 
-     Store state in the store. store will dispatch the action to reducer.
-### 8. Coding: show me how to create service. By angular cli
-### 9. Get api, inside service, inject HttpClient,
+After local development, unit test, git add, git commit, git push to GitHub and deploy on Jenkins. 
+### 7. Ngrx, how to update state. 
+Store state in the store. store will dispatch the action to reducer.
+### 9. Get api, and output only id and login;
+`get(url).pipe(map (res => res.map( ele => ({ id: ele.id, login: ele.login}) )), catchError(err => throwError(new Error(err))) )`
 ### 10. How do you use angular lifecycle hook?
-### 11. Reduce Valunability as a developer? Safety: route guard.
+### 11. Reduce Vulnerability as a developer? 
+Safety: route guard.
 ### 12. Any questions for us. A brief introduction for the project.
