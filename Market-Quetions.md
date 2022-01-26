@@ -25,4 +25,5 @@ Store state in the store. store will dispatch the action to reducer.
 ### 7. How do you use angular lifecycle hook?
 ### 8. Reduce Vulnerability as a developer? 
 Safety: route guard.
-### 9. Any questions for us. A brief introduction for the project.
+### 9. Any questions for us. 
+A brief introduction for the project.
