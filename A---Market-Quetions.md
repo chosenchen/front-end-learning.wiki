@@ -2,8 +2,8 @@
 #### 1. Responsive Design
 1. Responsive Web Design is about using HTML and CSS to automatically resize, hide, shrink, or enlarge, a website, to make it look good on all devices (desktops, tablets, and phones);
 2. how to realize:      
-2.1. A viewport element gives the browser instructions on how to control the page's dimensions and scaling; 
-     `<meta name="viewport" content="width=device-width, initial-scale=1.0">`   
+2.1. A viewport element gives the browser instructions on how to control the page's dimensions and scaling;   
+    `<meta name="viewport" content="width=device-width, initial-scale=1.0">. `     
 2.2. css media query. set a master layout, flex box, Grid, fluid layouts.
 #### 2. How to handle Cross-browser issue
 1. Polyfills in angular makes the application compatible for different browsers.
@@ -22,7 +22,7 @@ After local development, unit test, git add, git commit, git push to GitHub and 
 #### 5. Ngrx, how to update state. 
 Store state in the store. store will dispatch the action to reducer.
 #### 6. Get api, and output only id and login;
-`get(url).pipe(map (res => res.map( ele => ({ id: ele.id, login: ele.login}) )), catchError(err => throwError(new Error(err))) )`
+    get(url).pipe(map (res => res.map( ele => ({ id: ele.id, login: ele.login}) )), catchError(err => throwError(new Error(err))) ). 
 #### 7. How do you use angular lifecycle hook?
 #### 8. Reduce Vulnerability as a developer? 
 Safety: route guard.
