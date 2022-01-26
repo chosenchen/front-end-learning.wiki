@@ -20,7 +20,10 @@ _First, it checks the browser cache. Second, the browser checks the OS cache. Th
 #### 4. Deployment process. After you merge, what happened? How do you deploy your code?
 After local development, unit test, git add, git commit, git push to GitHub and deploy on Jenkins. 
 #### 5. Ngrx, how to update state. 
-Store state in the store. store will dispatch the action to reducer.
+Ngrx use redux principles with Rxjs underly library.
+UI shows data, user performs actions will change the state of the data, the way to change the state is to dispatch the action, once the action is dispatched, it will go to reducer function, which will copy the current state of application along with the data changes to a new js object, the state is immutable. once the new state is created, it gets saved in a data store, we treat it as observable so we can subscribe to it from anywhere of the application.
+
+
 #### 6. Get api, and output only id and login;
     http.get(url).pipe(map (res => res.map( ele => ({ id: ele.id, login: ele.login}) )), catchError(err => throwError(new Error(err))) ). 
 #### 7. How do you use angular lifecycle hook?
