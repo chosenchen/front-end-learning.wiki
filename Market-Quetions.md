@@ -2,11 +2,9 @@
 ### 1. Responsive Design
 1. Responsive Web Design is about using HTML and CSS to automatically resize, hide, shrink, or enlarge, a website, to make it look good on all devices (desktops, tablets, and phones);
 2. how to realize: 
-2.1. A viewport element gives the browser instructions on how to control the page's dimensions and scaling.; 
-2.2. css media query.
-     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-set a master layout, flex box, Grid, fluid layouts, media queries.
+2.1. A viewport element gives the browser instructions on how to control the page's dimensions and scaling; 
+     `<meta name="viewport" content="width=device-width, initial-scale=1.0">`   
+2.2. css media query. set a master layout, flex box, Grid, fluid layouts.
 ### 2. How to handle Cross-browser issue
 1. Polyfills in angular makes the application compatible for different browsers.
 1. Do cross-browser testing, Using mobile/desktop browser emulators for each browser.
