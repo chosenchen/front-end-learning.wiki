@@ -7,15 +7,12 @@
 1. Do cross-browser testing, Using mobile/desktop browser emulators for each browser.
 3. CSS Reset - Every browser has different default CSS rules that they follow. Use Frameworks like Bootstrap.
 ### 4. can you explain hit the link and what happens next? 
-The browser checks the cache for a DNS record to find the corresponding IP address of maps.google.com.   
-_First, it checks the browser cache._   
-_Second, the browser checks the OS cache._  
-_Third, it checks the router cache._   
-_Fourth, it checks the ISP cache._        
-If the requested URL is not in the cache, ISP’s DNS server initiates a DNS query to find the IP address of the server that hosts maps.google.com.    
-Browser initiates a TCP connection with the server.   
-The browser sends an HTTP request to the web server.   
-The server handles the request and sends back a response.The browser displays the HTML content.  
+1. The browser checks the cache for a DNS record to find the corresponding IP address of maps.google.com.   
+_First, it checks the browser cache. Second, the browser checks the OS cache. Third, it checks the router cache. Fourth, it checks the ISP cache.       
+2. If the requested URL is not in the cache, ISP’s DNS server initiates a DNS query to find the IP address of the server that hosts maps.google.com.    
+3. Browser initiates a TCP connection with the server.   
+4. The browser sends an HTTP request to the web server.   
+5. The server handles the request and sends back a response.The browser displays the HTML content.  
 ### 5. Deployment process. After you merge, what happened? How do you deploy your code?
        After local development, coding, unit test, git commit push to GitHub. 
 ### 7. Unit test, Ngrx, how update state. 
