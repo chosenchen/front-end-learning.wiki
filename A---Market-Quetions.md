@@ -24,5 +24,14 @@ Store state in the store. store will dispatch the action to reducer.
 #### 6. Get api, and output only id and login;
     get(url).pipe(map (res => res.map( ele => ({ id: ele.id, login: ele.login}) )), catchError(err => throwError(new Error(err))) ). 
 #### 7. How do you use angular lifecycle hook?
+* **ngOnChanges: When the value of a data-bound property changes, then this method is called.**. 
+* **ngOnInit: This is called whenever the initialization of the directive/component after Angular first displays the data-bound properties happens.**. 
+* ngDoCheck: This is for the detection and to act on changes that Angular can't or won't detect on its own.  
+* ngAfterContentInit: This is called in response after Angular projects external content into the component's view.  
+* ngAfterContentChecked: This is called in response after Angular checks the content projected into the component.  
+* ngAfterViewInit: This is called in response after Angular initializes the component's views and child views.  
+* ngAfterViewChecked: This is called in response after Angular checks the component's views and child views.  
+* **ngOnDestroy: This is the cleanup phase just before Angular destroys the directive/component. do unsubscription.**. 
+
 #### 8. Reduce Vulnerability as a developer? 
-Safety: route guard.
+Safety: router guard.
