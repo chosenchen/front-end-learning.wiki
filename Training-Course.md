@@ -1,5 +1,4 @@
 # Day 1
-## questions
 1. SVN and TFS: centralized version controll system.     
 means the version history is stored in a central server.    
 needs two element: the server and the local copy of the file.   
