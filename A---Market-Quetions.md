@@ -35,3 +35,22 @@ Store state in the store. store will dispatch the action to reducer.
 
 #### 8. Reduce Vulnerability as a developer? 
 Safety: router guard.
+
+#### 9. How to bind the value in your html? Data binding. 
+1. parenthesis , two-way binding, ngModel
+#### 4. Have you heard formControlName, FormGroup?  Reactive Form.
+1. firstName and lastName, bind the value to .ts file and update
+2. formName = this.updateName , initalName: ronal,  update the name to bill `<input formControl=“name”>`.
+
+         this.form.get('name').valueChanges.subscribe(value => {this.formName = value})
+#### 5. Transfer data between components.  
+1. @input  @Output with eventEmitter
+2. Service behaviorSubject to hold the value
+3. Ngrx share data between components
+#### 6. Decorator
+1. Component, directive, module, pipe
+2. Have you decorated your service? @Injectable({providedIn: 'root'})
+3. Type of filter in angular filter ,  date pipe. mmddyy => ddmmyyyy , without
+#### 7. How share data between child and parent and vice versa.
+1.  Input -from parent to child
+2. Output form child to parent
