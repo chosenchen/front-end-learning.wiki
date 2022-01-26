@@ -22,7 +22,7 @@ After local development, unit test, git add, git commit, git push to GitHub and 
 #### 5. Ngrx, how to update state. 
 Store state in the store. store will dispatch the action to reducer.
 #### 6. Get api, and output only id and login;
-    get(url).pipe(map (res => res.map( ele => ({ id: ele.id, login: ele.login}) )), catchError(err => throwError(new Error(err))) ). 
+    http.get(url).pipe(map (res => res.map( ele => ({ id: ele.id, login: ele.login}) )), catchError(err => throwError(new Error(err))) ). 
 #### 7. How do you use angular lifecycle hook?
 * **ngOnChanges: When the value of a data-bound property changes, then this method is called.**. 
 * **ngOnInit: This is called whenever the initialization of the directive/component after Angular first displays the data-bound properties happens.**. 
