@@ -1,22 +1,22 @@
 ## CVS Questions
-###Responsive Design
+### Responsive Design
 1. Responsive Web Design is about using HTML and CSS to automatically resize, hide, shrink, or enlarge, a website, to make it look good on all devices (desktops, tablets, and phones);
 2. how to realize:      
 2.1. A viewport element gives the browser instructions on how to control the page's dimensions and scaling; 
      `<meta name="viewport" content="width=device-width, initial-scale=1.0">`   
 2.2. css media query. set a master layout, flex box, Grid, fluid layouts.
-###How to handle Cross-browser issue
+### How to handle Cross-browser issue
 1. Polyfills in angular makes the application compatible for different browsers.
 1. Do cross-browser testing, Using mobile/desktop browser emulators for each browser.
 3. CSS Reset - Every browser has different default CSS rules that they follow. Use Frameworks like Bootstrap.
-###can you explain hit the link and what happens next? 
+### Can you explain hit the link and what happens next? 
 1. The browser checks the cache for a DNS record to find the corresponding IP address of maps.google.com.   
 _First, it checks the browser cache. Second, the browser checks the OS cache. Third, it checks the router cache. Fourth, it checks the ISP cache._ (see details in [Day 1](https://github.com/chosenchen/front-end-learning/wiki/day1))       
 2. If the requested URL is not in the cache, ISP’s DNS server initiates a DNS query to find the IP address of the server that hosts maps.google.com.    
 3. Browser initiates a TCP connection with the server.   
 4. The browser sends an HTTP request to the web server.   
 5. The server handles the request and sends back a response.The browser displays the HTML content.  
-### 5. Deployment process. After you merge, what happened? How do you deploy your code?
+### Deployment process. After you merge, what happened? How do you deploy your code?
 After local development, unit test, git add, git commit, git push to GitHub and deploy on Jenkins. 
 ### 7. Ngrx, how to update state. 
 Store state in the store. store will dispatch the action to reducer.
