@@ -57,3 +57,10 @@ Safety: router guard.
 #### 7. How share data between child and parent and vice versa.
 1.  Input -from parent to child
 2. Output form child to parent
+
+#### 8. What is metadata.
+* Metadata is used to decorate a class, to make it can configure the expected behavior of the class. The metadata is represented by decorators @...  
+* Class decorators, e.g. @Component and @NgModule.  
+* Property decorators Used for properties inside classes, e.g. @Input and @Output.  
+* Method decorators Used for methods inside classes, e.g. @HostListener.  
+* Parameter decorators Used for parameters inside class constructors, e.g. @Inject, @Optional.  
