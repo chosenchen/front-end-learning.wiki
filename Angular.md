@@ -221,7 +221,7 @@ Angular Universal is a server-side rendering module for Angular applications in 
 
 1. What is dependency injection and how does Angular incorporate dependency injection into its framework?
 
-    Dependency injection (DI), is an important application design pattern in which a class asks for dependencies from external sources rather than creating them itself. Angular comes with its own dependency injection framework for resolving dependencies( services or objects that a class needs to perform its function).So you can have your services depend on other services throughout your application.
+    Dependency injection (DI), is an important application design pattern in which a class asks for dependencies from external sources rather than creating them itself. usually inject dependency in the component constructor function. Angular comes with its own dependency injection framework for resolving dependencies( services or objects that a class needs to perform its function).So you can have your services depend on other services throughout your application.
 
 1. What is the difference between authentication and authorization?
 
