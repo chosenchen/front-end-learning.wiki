@@ -6,4 +6,11 @@ super fast and highly scalable.
 Javascript everywhere.  
 cleaner and more consistent codebase.  
 
-Non-blocking or asynchronous architecture.
+Non-blocking or asynchronous architecture.   
+In Node, we don't have window or document object which is provided by browser.
+
+#### Node Module System
+        //global object setTimeout(); clearTimeout();setInterval(); clearInterval()
+
+#### module wrapper function
+        (function (exports, require, module, __filename, __dirname) {})
