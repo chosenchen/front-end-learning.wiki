@@ -230,7 +230,7 @@ Angular Universal is a server-side rendering module for Angular applications in 
 1. How do you do JWT authentication?
 
     JSON Web Token (JWT) is an open standard (RFC 7519) that defines a compact and self-contained way for securely transmitting information between parties as a JSON object.
-    login - send request - if it is in database, created jwt code (using okta) and wrapped in header, send back the response - decodeJWT and save the name and userid in the localStorage - then if client post an another request, use the jwt code in the header.To make sure that the user who is sending request to your server is the same user that’s logged in. It is authorizing that this user has access to this system. 
+    login - send request - if it is in database, created jwt code and wrapped in header, send back the response - decodeJWT and save the name and userid in the localStorage - (using okta in discovery Project) then if client post an another request, use the jwt code in the header.To make sure that the user who is sending request to your server is the same user that’s logged in. It is authorizing that this user has access to this system. 
 
 1. How do you do authorization in Angular?
 
