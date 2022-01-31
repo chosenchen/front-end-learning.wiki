@@ -3,8 +3,10 @@
 1. Responsive Web Design is about using HTML and CSS to automatically resize, hide, shrink, or enlarge, a website, to make it look good on all devices (desktops, tablets, and phones);
 2. how to realize:      
 2.1. A viewport element gives the browser instructions on how to control the page's dimensions and scaling;   
-    `<meta name="viewport" content="width=device-width, initial-scale=1.0">. `     
+    `<meta name="viewport" content="width=device-width, initial-scale=1.0">. ` 
 2.2. css media query. set a master layout, flex box, Grid, fluid layouts.
+3. 12 columns in the table and 1 row, covered with 6 columns with 2 rows, how to design this? parent div and two children div, use display flex, and give each of the children a min-width. 
+
 #### 2. How to handle Cross-browser issue
 1. Polyfills in angular makes the application compatible for different browsers.
 1. Do cross-browser testing, Using mobile/desktop browser emulators for each browser.
@@ -64,6 +66,15 @@ Safety: router guard.
 * Property decorators Used for properties inside classes, e.g. @Input and @Output.  
 * Method decorators Used for methods inside classes, e.g. @HostListener.  
 * Parameter decorators Used for parameters inside class constructors, e.g. @Inject, @Optional.  
+
+## Tesla
+#### Any issue of slow browser might crush. Waiting so long. Why cause it?
+* memory leak > didn’t unsubscribe > cause the memory crush.
+* Comflx observavle in the logic.
+
+#### Interceptor
+* Angular client service to the server, handle the error in the APi call, use interceptor to handle this, httprequest and hanle error.
+* For the authentication, add token like jwt, take the token to the server, check if the user is authenticaded.
 
 
 # React
