@@ -64,3 +64,13 @@ Safety: router guard.
 * Property decorators Used for properties inside classes, e.g. @Input and @Output.  
 * Method decorators Used for methods inside classes, e.g. @HostListener.  
 * Parameter decorators Used for parameters inside class constructors, e.g. @Inject, @Optional.  
+
+
+# React
+#### 1.   In your own words, explain the differences between React hooks and lifecycle methods.
+* Before React 16.8 we used class components to address the life cycle methods. But when react hooks were introduced, functional components are now able to take advantage of life cycle methods. For class components we had methods such as componentDidMoun, componentDidUpdate() and componentWillUnmount. But for functional components, we can do it neatly within a useEffect. An advantage of this is that you can write functions for both mounting and unmounting in the same place.
+
+#### 2. How do you decide when to use a state management tool (e.g., Redux) in your app? When using one, is there any data you store in other places, and why?
+* when an app component structure is complicated and there are lot of data being shared across different components and updated frequently. The logic to update the states may be complex. Also, if the app is worked on by many developer, Redux would be a good option as a standard way to update and centralize state.
+* for the state only being used in a single component, I will store in local state. the main purpose of using Redux is to share the state across the components. if no need for that, can just store it locally
+
