@@ -15,7 +15,8 @@ rejected: meaning that the operation failed.
 已完成的状态能触发回调   
 As the Promise.prototype.then() and Promise.prototype.catch() methods return promises, they can be chained.   
 * Data Type  
-![js-datatype](images/jsdatatype.png)   
+![js-datatype](images/jsdatatype.png)  
+primitive also has Symbol. 
 if object, it's by reference.
 * prototype:
 help class contructor functions.
