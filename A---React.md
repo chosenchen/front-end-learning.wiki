@@ -1,5 +1,5 @@
 #### 1. Why function components not class-based components?
-* function components: We can use Hooks in the function component. we can inject the reusable logic into our component without having to create HOCs by simply using customized hooks that contain the logic that it needs. hooks was introduced in React 16.8. The lastest is 16.13.1 which in this update they revert some warning inside of class render lifecycles.
+* Because we can use Hooks in the function component. we can create custom hooks and inject the reusable logic into our component without having to create HOCs by simply using customized hooks that contain the logic that it needs. hooks was introduced in React 16.8. The lastest is 16.13.1 which in this update they revert some warning inside of class render lifecycles.
 * class-based components:The main way to inject reusable logic to our component is by wrapping it in another component, which is called HOC. For example, withRouter, connect, withAuth, withUrlLoader, withError. When we want to reuse multiple pieces of these HOCs, it will lead to callback hell, we call it like a HOC hell.
 
 #### 2. React Native
@@ -18,8 +18,14 @@
 * JWT is only for authentication. To make sure that the user who is sending request to your server is the same user that’s logged in.
 
 #### 7. What is a pure component?
+* components which do not re-renders when the value of state and props has been updated with the same values.
 * It is similar to React.Component. The difference is that React.Component does not implement shouldComponentUpdate(), but React.PureComponent implements a shallow prop and state comparison.
 * It is a performance booster since only the things that need to be re-rendered are re-rendered.
+
+React Components re-renders in the following scenarios:
+“setState” is called in Component
+“props” values are updated
+this.forceUpdate() is called
 
 #### 8. Redux
 * It is a global state management tool which follows Flux structure. It is useful when we have large amounts of application state that are needed in many places in the application. 
