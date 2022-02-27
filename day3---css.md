@@ -25,6 +25,30 @@ It is a 2-dimensional system, meaning it can handle both columns and rows, unlik
 }
 ```   
 [guide to grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
+
+### grid with responsive square
+```
+.square-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(30%, 1fr));
+  grid-gap: 10px;
+}
+
+.square {
+  background: cadetblue;
+  padding-top: 100%; /* padding trick directly on the grid item */
+  box-sizing: border-box;
+  position: relative;
+}
+
+.square .content { /* absolutely positioned */
+  position: absolute;
+  top: 0;
+  right:0;
+  left: 0;
+  bottom: 0;
+}
+```
 1. CSS resetting   
 it is hard to remember every layout default styles. Using a CSS Reset, CSS authors can force every browser to have all its styles reset to null, thus avoiding cross-browser differences as much as possible. 
 ```
