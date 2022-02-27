@@ -98,3 +98,8 @@ Safety: router guard.
 
 #### TCP vs UDP
 * TCP is more reliable than UDP. It transfers your data packets from your device to a web server. UDP is faster and simpler, but it doesn't guarantee the delivery of packets. TCP is a connection-oriented protocol, whereas UDP is a connectionless protocol
+
+### Display: inline vs inline-block vs block
+* inline: default. Displays an element as an inline element (like <span>). Any height and width properties will have no effect
+* inline-block: inline-block allows to set a width and height on the element.
+* block: It starts on a new line, and takes up the whole width.
