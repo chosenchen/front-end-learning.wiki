@@ -85,3 +85,7 @@ Safety: router guard.
 * when an app component structure is complicated and there are lot of data being shared across different components and updated frequently. The logic to update the states may be complex. Also, if the app is worked on by many developer, Redux would be a good option as a standard way to update and centralize state.
 * for the state only being used in a single component, I will store in local state. the main purpose of using Redux is to share the state across the components. if no need for that, can just store it locally
 
+#### http vs https
+* HTTPS is HTTP with encryption. HTTPS is far more secure than HTTP. HTTP data is not encrypted, so can be intercepted by third parties to gather data passed between the two systems. HTTPS involves the use of an SSL (Secure Sockets Layer) certificate, which creates a secure encrypted connection between the web server and the web browser.
+* HTTP/2 allows for multiplexing (requesting multiple files at the same time). This significantly improves both site performance and server efficiency. It is available over unencrypted (http://) and encrypted (https://) channels but web browsers only support it over HTTPS.
+
