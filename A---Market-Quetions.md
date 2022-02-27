@@ -95,3 +95,6 @@ Safety: router guard.
 * Redirection messages (300–399)
 * Client error responses (400–499)
 * Server error responses (500–599)
+
+#### TCP vs UDP
+* TCP is more reliable than UDP. It transfers your data packets from your device to a web server. UDP is faster and simpler, but it doesn't guarantee the delivery of packets
