@@ -35,6 +35,7 @@ React Components re-renders in the following scenarios:
 * Disadvantage: HOC could be nested and there could be a lot HOC nested each other like a callback hell which is not readable and maintainable, After React 16.8  we could use react function hooks to solve this problem.
 
 #### 10. Lifecycle methods in react
+[react-lifecycle-methods-diagram](https://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/)
 * The main phases are mounting, update and unmount.
 1. Constructor() is initialize the objects and states.
 1. static getDerivedStateFromProps() is called just before calling render() method. It returns an object to update state or null if there’s no changes.
