@@ -62,7 +62,7 @@ Server side: using set cookie response header
 
 #### 14. Benefits of using SCSS
 2. it allows you to nest selectors within selectors. When you change the "name" of an element, you only need to change it in one place (the outer selector) instead of in numerous places like you would when writing CSS.
-3. SCSS encourages more modular code with @extend, because nesting is harder in SCSS I find myself using @extend a lot more frequently. I tend to write code that is nested 1 - 2 levels deep underneath an abstract or virtual class name that is then extended by other selectors.
+3. @extend: one selector should inherit the styles of another.
 4. Use mixin to reuse the css logic.
 
 #### 15. declarative vs imperative
