@@ -23,9 +23,9 @@
 * It is a performance booster since only the things that need to be re-rendered are re-rendered.
 
 React Components re-renders in the following scenarios:
-“setState” is called in Component
-“props” values are updated
-this.forceUpdate() is called
+* “setState” is called in Component
+* “props” values are updated
+* this.forceUpdate() is called
 
 #### 8. Redux
 * It is a global state management tool which follows Flux structure. It is useful when we have large amounts of application state that are needed in many places in the application. 
