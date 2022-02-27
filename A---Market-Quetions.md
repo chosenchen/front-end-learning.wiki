@@ -89,3 +89,9 @@ Safety: router guard.
 * HTTPS is HTTP with encryption. HTTPS is far more secure than HTTP. HTTP data is not encrypted, so can be intercepted by third parties to gather data passed between the two systems. HTTPS involves the use of an SSL (Secure Sockets Layer) certificate, which creates a secure encrypted connection between the web server and the web browser.
 * HTTP/2 allows for multiplexing (requesting multiple files at the same time). This significantly improves both site performance and server efficiency. It is available over unencrypted (http://) and encrypted (https://) channels but web browsers only support it over HTTPS.
 
+#### http error codes
+Informational responses (100–199)
+Successful responses (200–299)
+Redirection messages (300–399)
+Client error responses (400–499)
+Server error responses (500–599)
