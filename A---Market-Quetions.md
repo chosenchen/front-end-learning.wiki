@@ -103,3 +103,8 @@ Safety: router guard.
 * inline: default. Displays an element as an inline element (like <span>). Any height and width properties will have no effect
 * inline-block: inline-block allows to set a width and height on the element.
 * block: It starts on a new line, and takes up the whole width.
+
+## LLLM
+#### A/B testing
+* A/B testing is the process of comparing two variations of a page element, usually by testing users' response to variant A vs. variant B and concluding which of the two variants is more effective.
+
