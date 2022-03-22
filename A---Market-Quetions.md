@@ -108,3 +108,12 @@ Safety: router guard.
 #### A/B testing
 * A/B testing is the process of comparing two variations of a page element, usually by testing users' response to variant A vs. variant B and concluding which of the two variants is more effective.
 
+## Amazon
+#### How do you troubleshoot a site that just returns a blank white screen?
+1. checking the networks
+2. browser dev tool to check the request, http response code if 500(server error), 400(client error).
+3. check the console.log if any error
+3. if response code is 200, check if any of the request takes a long time.
+
+#### click a button in the DOM, what will happen for the DOM and scripting?
+
