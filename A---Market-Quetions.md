@@ -117,3 +117,15 @@ Safety: router guard.
 
 #### click a button in the DOM, what will happen for the DOM and scripting?
 
+#### this keyword
+* In JavaScript, the this keyword refers to an object.
+* In an object method, this refers to the object.
+* Alone, this refers to the global object.In a function, this refers to the global object.In a function, in strict mode, this is undefined.
+* In an event, this refers to the HTML element that received the event.
+
+1. function.call(): first argument specify this object, the rest the argument of the function;
+1. function.apply(): similar to call, call takes arguments separately, apply takes arguments as an array;
+1. function.bind() method has to be used to prevent loosing this.
+
+
+
