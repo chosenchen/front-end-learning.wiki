@@ -127,5 +127,22 @@ Safety: router guard.
 1. function.apply(): similar to call, call takes arguments separately, apply takes arguments as an array;
 1. function.bind() method has to be used to prevent loosing this.
 
+#### Give us example of great software library that you have worked with. What made it great? What did you not like about it?
+* React(library): Advantages:
+1. It's easy to learn and use. It's a library.
+2. We can build reusable components. 
+3. It's using virtual DOM (use a diffing algorithm to compare the previous virtual DOM and the next virtual DOM and figure out a best way to update the real DOM )
+4. it's using JSX, which is a mix of html and js. It helps prevent injection attacks, while angular is vulnerable to injection attacks.
+* Disadvantages:
+1. Lack of proper documentation.
+2. JSX is making html not clean.
 
+Angular (framework)
+* Advantages:
+1. angular is using typescript,  which will reduce the runtime error and is great for growing teams.
+2.  It provides all solutions for front end problems such as router, HttpClient. We can also use observables to transfer data inside the application, which helps handle the complete logic.
+3. long-term support: google support angular, Microsoft support typescript and rxjs.
+* Disadvantages:
+1.  It has a high learning curve because it provides a lot of front end solutions that need to be learnt.
+2. I personally think that my js skill will get weak if I continue using angular.
 
