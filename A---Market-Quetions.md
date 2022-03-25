@@ -146,3 +146,9 @@ Angular (framework)
 1.  It has a high learning curve because it provides a lot of front end solutions that need to be learnt.
 2. I personally think that my js skill will get weak if I continue using angular.
 
+#### why the page is loading slowly?
+* Minify Resources;
+* Reduce the Number of Server Calls;
+* Compress Files;
+#### how to optimize request when server is far away?
+* reduce payload
