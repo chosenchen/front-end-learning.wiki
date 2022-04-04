@@ -86,6 +86,7 @@ low interaction, complex data
 * useEffect: allows you to perform side effects in functional components. For example, data fetching, setting up subscription, and manually changing the DOM in react components… it is the combination of componentDidMount, componentDidUpdate, and componentWillUnmount.
 * useReducer: an alternative to useState, it accepts a reducer of type (state, action) => new State and returns the current state paired with a dispatch method. useReducer is usually preferable to useState when you have complex state logic that involves multiple sub-values or when the next state depends on the previous one.
 * useRef: it is essentially a “box” that can hold a mutable value in its .current property, which is initialized to the passed argument(initialValue). It is handy for keeping any mutable value around.
+* useMemo： The React useMemo Hook returns a memoized value. The useMemo Hook only runs when one of its dependencies update.This can improve performance.
 
 #### 20. what would happen if set state in render?
 * Infinite loop. We should never modify component state within a render function.
