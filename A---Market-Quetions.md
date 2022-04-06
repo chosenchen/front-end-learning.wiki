@@ -152,3 +152,8 @@ Angular (framework)
 * Compress Files;
 #### how to optimize request when server is far away?
 * reduce payload
+
+#### how to measure if UI effectiveness(if there is a crash)?
+* Average Time on Task.
+* Task Completion Rate.
+* Error Occurrence Rate.
