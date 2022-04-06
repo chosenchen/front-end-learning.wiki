@@ -157,3 +157,13 @@ Angular (framework)
 * Average Time on Task.
 * Task Completion Rate.
 * Error Occurrence Rate.
+
+#### How to reduce page loading time?
+* first-time loading: server-side rendering(the ability of an application to contribute by displaying the web-page on the server instead of rendering it in the browser.)
+* second-time loading: caching, prefetching,
+* long-list of data: lazy loading or server side pagination.
+
+#### How would you check the performance
+* Chrome Dev tools to check the network.
+* Lighthouse to generate the report.
+* React profiler components to wrap the components that we want to test on. To check the render time of these components.
