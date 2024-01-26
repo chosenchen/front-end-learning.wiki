@@ -137,6 +137,17 @@ Safety: router guard.
 1. Lack of proper documentation.
 2. JSX is making html not clean.
 
+
+## Doordash
+1. should data fetching do at parent or component itself?
+* Data Fetching at the Parent Level: 
+1. Centralized Control, Easier State Management
+2. Enables optimizations such as caching, memoization, and avoiding redundant API calls
+* Data Fetching at the Component Level:
+1. Component more independent, can be reusable
+
+
+
 Angular (framework)
 * Advantages:
 1. angular is using typescript,  which will reduce the runtime error and is great for growing teams.
@@ -167,3 +178,4 @@ Angular (framework)
 * Chrome Dev tools to check the network.
 * Lighthouse to generate the report.
 * React profiler components to wrap the components that we want to test on. To check the render time of these components.
+
