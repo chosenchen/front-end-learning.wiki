@@ -1,6 +1,7 @@
 # Javascript
 ### Marketing questions:
-#### what's prototype
+#### what's prototype?
+In JavaScript, a prototype is an internal object from which other objects inherit properties and methods.
 
 ### Topic sheet:
 #### 1. JavaScript equality: == vs ===
