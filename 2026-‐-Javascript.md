@@ -47,9 +47,3 @@ async/await and then/catch are ways to handle asynchronous operations with Promi
 #### 10.Promise concurrency: Promise.all, allSettled, race
 promise.all: run multiple promise in parallel and reject if any promise fails
 
-Marketing questions:
-
-
-
-
-# React
