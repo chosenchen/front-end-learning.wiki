@@ -2,7 +2,7 @@
 ### Marketing questions:
 #### what's prototype
 
-
+### Topic sheet:
 #### 1. JavaScript equality: == vs ===
  "==" checks the equality after the type coercion, === check the equality without type coercion
 
