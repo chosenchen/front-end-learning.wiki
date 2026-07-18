@@ -6,16 +6,27 @@
 undefined means a variable exists but not been assigned and null means the developer intentionally assigned nothing
 
 #### 3. var vs let vs const, scope, hoisting
-var is function scope while let and const are block scope, all hoisted, but var is initialized with undefined, others not.
+var is function scope
+let and const are block scope 
+all hoisted, but var is initialized with undefined, others not.
 
 #### 4.regular function vs arrow function, this binding
-regular function get this from how they are called. Arrow function get this from the outer scope
+regular function get this from how they are called. Can be used as object method. hoisted, can be called before it's been defined.
+Arrow function get this from the outer scope. no hoisted, only variable is hoisted.
 
 #### 5.call / apply / bind
-call, apply, and bind are all related to controlling the this keyword in JavaScript. call and apply are similar because they both immediately call the function with a specific this value. The difference is that call passes arguments one by one, while apply passes arguments as an array. bind does not call the function immediately. Instead, it creates a new function with this already bound.
+bind → Return a new function with this permanently bound
+call → Invoke a function immediately, passing arguments one by one
+apply → Invoke a function immediately, passing arguments as an array
+`
+fn.call(thisArg, arg1, arg2)
+fn.apply(thisArg, [arg1, arg2])
+const newFn = fn.bind(thisArg, arg1, arg2)`
+
 
 #### 6.lexical scope, closure, memory implications
 lexical scope: a function can access variable based on where the function is written not where it's called
+closure: The inner function can access variables from the outer function, this creates closure.
 
 #### 7.higher-order function, pure function, currying
 high-order function: either takes another function as argument or return another function. 
