@@ -15,13 +15,13 @@ regular function get this from how they are called. Can be used as object method
 Arrow function get this from the outer scope. no hoisted, only variable is hoisted.
 
 #### 5.call / apply / bind
-bind → Return a new function with this permanently bound
-call → Invoke a function immediately, passing arguments one by one
-apply → Invoke a function immediately, passing arguments as an array
+bind → Return a new function with this permanently bound<br>
+call → Invoke a function immediately, passing arguments one by one<br>
+apply → Invoke a function immediately, passing arguments as an array<br>
 `
-fn.call(thisArg, arg1, arg2)
-fn.apply(thisArg, [arg1, arg2])
-const newFn = fn.bind(thisArg, arg1, arg2)`
+fn.call(thisArg, arg1, arg2)<br>
+fn.apply(thisArg, [arg1, arg2])<br>
+const newFn = fn.bind(thisArg, arg1, arg2)<br>`
 
 
 #### 6.lexical scope, closure, memory implications
