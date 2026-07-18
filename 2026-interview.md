@@ -1,4 +1,8 @@
 # Javascript
+Marketing questions:
+#### what's prototype
+
+
 #### 1. JavaScript equality: == vs ===
  "==" checks the equality after the type coercion, === check the equality without type coercion
 
@@ -41,6 +45,9 @@ async/await and then/catch are ways to handle asynchronous operations with Promi
 
 #### 10.Promise concurrency: Promise.all, allSettled, race
 promise.all: run multiple promise in parallel and reject if any promise fails
+
+Marketing questions:
+
 
 
 
