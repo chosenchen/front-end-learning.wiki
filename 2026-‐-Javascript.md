@@ -39,7 +39,7 @@ apply → Invoke a function immediately, passing arguments as an array<br>
 
 #### 7.higher-order function, pure function, currying
 * high-order function: either takes another function as argument or return another function. 
-* Pure function: always five same output for same input.
+* Pure function: always give same output for same input.
 * currying: converting a multi-argument function into nested single argument functions
 
 #### 8.callback hell, promise-based refactor
