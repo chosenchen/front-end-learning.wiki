@@ -34,8 +34,8 @@ apply → Invoke a function immediately, passing arguments as an array<br>
 
 
 #### 6.lexical scope, closure, memory implications
-lexical scope: a function can access variable based on where the function is written not where it's called
-closure: The inner function can access variables from the outer function, this creates closure.
+* lexical scope: a function can access variable based on where the function is written not where it's called
+* closure: The inner function can access variables from the outer function, this creates closure.
 
 #### 7.higher-order function, pure function, currying
 high-order function: either takes another function as argument or return another function. 
