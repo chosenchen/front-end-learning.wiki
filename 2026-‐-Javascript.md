@@ -34,7 +34,7 @@ apply → Invoke a function immediately, passing arguments as an array<br>
 
 
 #### 6.lexical scope, closure, memory implications
-* lexical scope: a function can access variable based on where the function is written not where it's called
+* lexical scope: In JavaScript, an inner function always has access to the variables declared in its outer (parent) function, but the reverse is not true
 * closure: The inner function can access variables from the outer function, this creates closure.
 
 #### 7.higher-order function, pure function, currying
