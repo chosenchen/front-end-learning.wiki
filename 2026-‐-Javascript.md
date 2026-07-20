@@ -1,7 +1,11 @@
 # Javascript
 ### Marketing questions:
 #### what's prototype?
-In JavaScript, a prototype is an internal object from which other objects inherit properties and methods.
+In JavaScript, a prototype is an internal object from which other objects inherit properties and methods. Every JavaScript object has an internal hidden property, that points to another object. When you try to access a property or a method on an object, JavaScript follows a specific lookup path:
+1. It looks for the property directly on the current object.
+1. If it is not found, it moves up to the object's prototype.
+1. It repeats this search up the prototype chain until it finds the property.
+1. If it reaches the end of the chain (null), it returns undefined
 
 ### Topic sheet:
 #### 1. JavaScript equality: == vs ===
