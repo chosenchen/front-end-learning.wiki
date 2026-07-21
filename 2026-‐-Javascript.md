@@ -50,5 +50,9 @@ callback hell: mean many nested callbacks, making async code hard to read and ma
 async/await and then/catch are ways to handle asynchronous operations with Promises in JavaScript， avoid callback hell, then/catch chainable, async/await makes promise read like synchronize code.
 
 #### 10.Promise concurrency: Promise.all, allSettled, race
-promise.all: run multiple promise in parallel and reject if any promise fails
+* promise.all: run multiple promise in parallel and reject if any promise fails
+* Promise.allSettled also waits for all of them but doesn't fail early, it just tells use which ones passed and which failed. 
+* Promise.race just returns whichever one finishes first, success or failed
+
+
 
