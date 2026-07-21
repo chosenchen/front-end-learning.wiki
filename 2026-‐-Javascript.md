@@ -54,5 +54,14 @@ async/await and then/catch are ways to handle asynchronous operations with Promi
 * Promise.allSettled also waits for all of them but doesn't fail early, it just tells use which ones passed and which failed. 
 * Promise.race just returns whichever one finishes first, success or failed
 
+#### 11. sequential vs parallel async execution
+* Sequential async execution means async tasks run one after another. The next task waits for the previous task to finish before it starts. * * Parallel async execution means multiple async tasks are started at the same time, so they can run together. T
 
+#### 12.JavaScript event loop model
+is the mechanism that allows JavaScript to handle asynchronous operations while still being single-threaded. 
+1. Execute call stack, synchronize code
+2. When stack is empty:
+   - run ALL microtasks, Promise callbacks (.then/.catch/.finally), async/await continuations
+3. Run ONE macrotasks, setTimeout, setInterval, DOM events
+4. Repeat
 
