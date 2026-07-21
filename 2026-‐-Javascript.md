@@ -65,3 +65,4 @@ is the mechanism that allows JavaScript to handle asynchronous operations while 
 3. Run ONE macrotasks, setTimeout, setInterval, DOM events
 4. Repeat
 
+#### 13.browser events: bubbling, capturing, delegation, propagation
