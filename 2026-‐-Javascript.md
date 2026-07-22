@@ -92,6 +92,6 @@ The prototype chain is the lookup path JavaScript uses when trying to find a pro
 * An object stores data as key-value pairs. It is good for representing one entity with properties, like a user or product.
 * An array stores an ordered list of values using numeric indexes. It is good when order matters or when you need to loop through items.
 * A Map also stores key-value pairs, but it is better when you need frequent adding, deleting, or looking up keys, and the keys can be any type, not just strings.
-*A Set stores unique values only. It is good when you want to remove duplicates or check if a value already exists.
+* A Set stores unique values only. It is good when you want to remove duplicates or check if a value already exists.
 
 
