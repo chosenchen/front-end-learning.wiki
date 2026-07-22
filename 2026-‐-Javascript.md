@@ -76,7 +76,7 @@ is the mechanism that allows JavaScript to handle asynchronous operations while 
 * A shallow copy duplicates only the top-level structure of an object or array, meaning nested objects or arrays still share the exact same memory references as the original. 
 * A deep copy fully clones the entire data structure recursively, creating completely independent copies of all nested values
 
-### 15.deep equality vs reference equality
+#### 15.deep equality vs reference equality
 * Reference equality checks whether two variables point to the exact same object in memory.
 * Deep equality checks whether two objects have the same values inside, even if they are different objects in memory.
 
