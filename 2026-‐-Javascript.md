@@ -67,3 +67,7 @@ is the mechanism that allows JavaScript to handle asynchronous operations while 
 4. Repeat
 
 #### 13.browser events: bubbling, capturing, delegation, propagation
+* Event Bubbling (default): The event starts at the specific target element and bubbles up to the outermost ancestor (e.g., window or document).
+* Event Capturing: The event starts at the outermost ancestor and trickles down to the specific target element
+* Event delegation is a JavaScript design pattern used to manage events efficiently by attaching a single event listener to a parent element instead of adding separate listeners to multiple individual child elements. It relies entirely on event bubbling, a process where an event triggered on a child element propagates (bubbles) up through its ancestors in the DOM tree.
+* Event propagation is how an event (like click, keydown, submit) travels through the DOM tree.
