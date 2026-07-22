@@ -71,3 +71,27 @@ is the mechanism that allows JavaScript to handle asynchronous operations while 
 * Event Capturing: The event starts at the outermost ancestor and trickles down to the specific target element
 * Event delegation: is a JavaScript design pattern used to manage events efficiently by attaching a single event listener to a parent element instead of adding separate listeners to multiple individual child elements. It relies entirely on event bubbling, a process where an event triggered on a child element propagates (bubbles) up through its ancestors in the DOM tree.
 * Event propagation: is how an event (like click, keydown, submit) travels through the DOM tree.
+
+#### 14. object / array shallow copy vs deep copy
+* A shallow copy duplicates only the top-level structure of an object or array, meaning nested objects or arrays still share the exact same memory references as the original. 
+* A deep copy fully clones the entire data structure recursively, creating completely independent copies of all nested values
+
+### 15.deep equality vs reference equality
+* Reference equality checks whether two variables point to the exact same object in memory.
+* Deep equality checks whether two objects have the same values inside, even if they are different objects in memory.
+
+#### 16.prototype chain, prototypal inheritance
+The prototype chain is the lookup path JavaScript uses when trying to find a property or method. If the object does not have it, JavaScript looks at its prototype, then that prototype’s prototype, and keeps going until it finds it or reaches null. Prototypal inheritance is how objects inherit properties and methods from another object through the prototype chain.
+
+#### 17. instance methods vs prototype methods vs static methods
+* An instance method is created for every object, so each instance owns its own copy. 
+* A prototype method is shared by all instances through the prototype chain, making it much more memory efficient and the preferred choice for behaviors shared by all objects. Array.prototype.push
+* A static method belongs to the constructor or class itself rather than any instance, so it's called as Class.method() and is typically used for utility functions or factory methods, like Array.isArray() or Object.keys()
+
+#### 18.Object vs Array vs Map vs Set
+* An object stores data as key-value pairs. It is good for representing one entity with properties, like a user or product.
+* An array stores an ordered list of values using numeric indexes. It is good when order matters or when you need to loop through items.
+* A Map also stores key-value pairs, but it is better when you need frequent adding, deleting, or looking up keys, and the keys can be any type, not just strings.
+*A Set stores unique values only. It is good when you want to remove duplicates or check if a value already exists.
+
+
