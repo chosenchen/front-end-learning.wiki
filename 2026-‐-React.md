@@ -1,2 +1,6 @@
 # Marketing questions
 #### Redux 3 elements
+
+* Actions: Plain JavaScript objects that describe what happened in the application. They must include a type property and can optionally carry additional data.
+* Reducers: Pure functions that take the current state and an action as arguments, and return the new state. They determine how state changes in response to an action.
+* Store: The central object that holds the application's global state tree. It brings actions and reducers together, allows components to read state, and dispatches action
