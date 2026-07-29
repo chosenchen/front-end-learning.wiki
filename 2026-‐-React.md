@@ -5,12 +5,16 @@
 * Reducers: Pure functions that take the current state and an action as arguments, and return the new state. They determine how state changes in response to an action.
 * Store: The central object that holds the application's global state tree. It brings actions and reducers together, allows components to read state, and dispatches action
 
-React lifecycle method
+#### React lifecycle method
 * mounting:
 *  * constructor()
-*  * render()
-*  * componentDidMount()
+*  * render() return jsx
+*  * componentDidMount() => useEffect(()=> {}, [])
 
 
-* updating
+* updating(state, prop)
+* * shouldComponentUpdate: react.memo(component, comparisonFn)
+* * render function return jsx
+* * componentDidUpdate: => useEffect(()=> {}, [someState])
 * unmounting
+* * componentWillUnmount
