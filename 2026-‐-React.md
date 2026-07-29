@@ -10,11 +10,9 @@
 *  * constructor()
 *  * render() return jsx
 *  * componentDidMount() => useEffect(()=> {}, [])
-
-
 * updating(state, prop)
 * * shouldComponentUpdate: react.memo(component, comparisonFn)
 * * render function return jsx
 * * componentDidUpdate: => useEffect(()=> {}, [someState])
 * unmounting
-* * componentWillUnmount
+* * componentWillUnmount()
