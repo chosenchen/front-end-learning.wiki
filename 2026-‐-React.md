@@ -7,9 +7,9 @@
 
 React lifecycle method
 * mounting:
- * constructor()
- * render()
- * componentDidMount()
+*  * constructor()
+*  * render()
+*  * componentDidMount()
 
 
 * updating
