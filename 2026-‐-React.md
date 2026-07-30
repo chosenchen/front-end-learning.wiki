@@ -23,5 +23,5 @@
 * useMemo: cache the value/result
 * react.memo: React.memo skips re-rendering a child component if its props haven't changed.
 
-### JSX vs HTML differences
+#### JSX vs HTML differences
 * JSX is a JavaScript syntax extension used by React to describe UI. Although it looks like HTML, it's not HTML—it gets transpiled into JavaScript before running. JSX lets you embed JavaScript expressions with {}, uses JavaScript-style attribute names like className and htmlFor, requires camelCase event handlers such as onClick, and expects a single root element from a component. HTML is interpreted directly by the browser, while JSX must first be transformed into JavaScript.
