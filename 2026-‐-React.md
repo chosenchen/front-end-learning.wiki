@@ -15,4 +15,4 @@
 * * render function return jsx
 * * componentDidUpdate: => useEffect(()=> {}, [someState])
 * unmounting
-* * componentWillUnmount()
+* * componentWillUnmount() => cleanup function returned from useEffect
