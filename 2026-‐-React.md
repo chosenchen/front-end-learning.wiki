@@ -19,6 +19,6 @@
 
 
 #### useCallback vs useMemo vs React.memo
-useCallback: cache the function
-useMemo: cache the value/result
-react.memo: React.memo skips re-rendering a child component if its props haven't changed.
+* useCallback: cache the function
+* useMemo: cache the value/result
+* react.memo: React.memo skips re-rendering a child component if its props haven't changed.
